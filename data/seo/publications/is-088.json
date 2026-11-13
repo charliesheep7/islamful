@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "id": "is-088",
+  "action": "new_article",
+  "target_path": "/blog/how-to-do-ghusl-after-period",
+  "source_file": "data/blog/en/how-to-do-ghusl-after-period.mdx",
+  "assignment_sha256": "89b52473f47efebed10fff4311be32a9f70885789ab1f1e55e6a931bbb89fb2f",
+  "baseline_sha256": null,
+  "content_sha256": "5c3c6ae2f12769c15852db29734276ca8dfce8796f57ece6a27fae2aff345782",
+  "marker": "1d44e1b2a52cfddbab720cee",
+  "hero": {
+    "src": "/static/images/blog/how-to-do-ghusl-after-period.webp",
+    "alt": "Ghusl after your period title card on a soft cream and green background",
+    "sha256": "1821b5f41911a590a467747973f89c1e3df3063a34bcaa3f54f4489a276bf6cc"
+  },
+  "sources": [
+    {
+      "url": "https://quran.com/2/222",
+      "title": "Quran 2:222 (Al-Baqarah), Quran.com",
+      "supports": "Menstruation and the instruction not to approach wives until they are purified and have purified themselves.",
+      "checked_at": "2026-11-11T06:08:47.234Z",
+      "content_sha256": "3c99de3f5476a62c3803d63cfbbb4039ee327b34e6d528fa6a974ff184fa0833"
+    },
+    {
+      "url": "https://quran.com/5/6",
+      "title": "Quran 5:6 (Al-Ma'idah), Quran.com",
+      "supports": "Command to take a full bath when in major impurity, and tayammum with clean earth when water cannot be used.",
+      "checked_at": "2026-11-11T06:08:48.853Z",
+      "content_sha256": "98d336d937be99718d5c5a3dd40d117ae3db76e5b58468607c961780693ced68"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:320",
+      "title": "Sahih al-Bukhari 320, Sunnah.com",
+      "supports": "The Prophet told Fatimah bint Abi Hubaish to leave prayer during real menses and, when it finished, to take a bath and start praying.",
+      "checked_at": "2026-11-12T02:11:01.162Z",
+      "content_sha256": "0c551184867054aaed5f1cdebefb2ab50c4b2f138bdce705013e78f2dd2f5de7"
+    },
+    {
+      "url": "https://sunnah.com/muslim:316a",
+      "title": "Sahih Muslim 316a, Sunnah.com",
+      "supports": "Aishah's description of the Prophet's ghusl sequence: washing hands, private parts, wudu, wetting hair roots, three handfuls on head, whole body, feet.",
+      "checked_at": "2026-11-11T06:08:45.392Z",
+      "content_sha256": "97ccefe4b867a69af5d331a95cad3881a759b7e684baab6ac1cce82780b2f2c3"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:315",
+      "title": "Sahih al-Bukhari 315, Sunnah.com",
+      "supports": "An Ansari woman asked how to bathe after menses; told to use a cloth perfumed with musk; Aishah explained it to her.",
+      "checked_at": "2026-11-12T02:07:47.453Z",
+      "content_sha256": "9332b2de79369b5bea8e875e2f29a4bc74aa6b02cc4f581b3102c0877f048788"
+    },
+    {
+      "url": "https://sunnah.com/muslim:332a",
+      "title": "Sahih Muslim 332a, Sunnah.com",
+      "supports": "Chapter states using musk-scented cloth after menstruation is recommended; Aishah told the woman to apply it to traces of blood.",
+      "checked_at": "2026-11-12T02:07:46.852Z",
+      "content_sha256": "fef7b60d955940684572780b4e6cd08f797b1e1ef1ac9c754947dfd4099d9c1e"
+    },
+    {
+      "url": "https://sunnah.com/muslim:330a",
+      "title": "Sahih Muslim 330a, Sunnah.com",
+      "supports": "Umm Salamah need not undo her plaits; three handfuls on the head and pouring water over herself suffices.",
+      "checked_at": "2026-11-11T06:08:44.023Z",
+      "content_sha256": "caf548cd8df1218fd9ce3b210b43cacd113f6696d3d4accb7f3782a5a9dc3d87"
+    },
+    {
+      "url": "https://sunnah.com/muslim:330b",
+      "title": "Sahih Muslim 330b, Sunnah.com",
+      "supports": "Abd al-Razzaq's narration of the braids hadith mentions menstruation as well as sexual intercourse.",
+      "checked_at": "2026-11-11T06:08:44.818Z",
+      "content_sha256": "06e17fc966d0d5fcc3e41a55584164aed1de011058e91522ba99ab4008cddda7"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/?p=13339",
+      "title": "What are the Fardh and Sunnah of Ghusl? Darul Ifta Birmingham",
+      "supports": "Hanafi answer listing three compulsory acts of ghusl (mouth, nose, whole body), that ghusl remains due if one is missing, and the Sunnah acts.",
+      "checked_at": "2026-11-12T02:07:49.178Z",
+      "content_sha256": "a988d49ef4c1e0b115b1f2e6e2962cb13222c7bab45a28cf7d5121848d5f8ce7"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/what-is-the-correct-procedure-to-perform-ghusl/",
+      "title": "What is the Correct Procedure to Perform Ghusl, Darul Ifta Birmingham",
+      "supports": "Sunnah procedure of ghusl, delaying feet when standing in used water, and braids need not be opened if water reaches roots.",
+      "checked_at": "2026-11-12T02:10:10.780Z",
+      "content_sha256": "3d4c433f61898cdb4bb3821877d7dc894168c64df8760b6084350d5294154119"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/yellow-discharge-after-a-menstrual-period/",
+      "title": "Yellow Discharge After A Menstrual Period, Darul Ifta Birmingham",
+      "supports": "Hanafi minimum three and maximum ten days of haidh; coloured discharge within ten days is haidh; beyond ten days or after purity is istihada with ghusl then wudu per prayer.",
+      "checked_at": "2026-11-12T02:10:11.461Z",
+      "content_sha256": "db447a6b74153c19f74e00995f1065c146d5d6b99f2f39b8dd0493f42b197365"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/how-to-perform-the-ghusl-when-the-hair-is-tangled/",
+      "title": "How to Perform the Ghusl when the Hair is Tangled, Darul Ifta Birmingham",
+      "supports": "Braids need not be opened individually if water reaches scalp roots; tangled-hair ghusl valid provided water reached the roots.",
+      "checked_at": "2026-11-12T02:10:10.073Z",
+      "content_sha256": "1f3b21465bc2d1f6342ff6f98bd80b355f6d3c59f27004253a19e4961172d3d1"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Every ruling and quotation was checked against the saved captures from Quran.com, Sunnah.com and Darul Ifta Birmingham (Hanafi). Madhhab-specific claims (three fard acts, ten-day maximum, discharge treatment) are attributed to the Hanafi answers and the article says other schools differ. No universal fatwa is asserted; irregular cycles are referred to a scholar. Only real Islamful routes are linked; no app CTA.",
+    "claim_checks": [
+      {
+        "claim": "When the menses has finished, take a bath and start praying.",
+        "source_url": "https://sunnah.com/bukhari:320",
+        "explanation": "Bukhari 320 quotes the Prophet telling Fatimah bint Abi Hubaish to give up prayers during real menses and when it has finished, take a bath and start praying.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafi ghusl has three compulsory acts: rinsing mouth, nose, and washing whole body; if any is missing the obligation remains.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/?p=13339",
+        "explanation": "The fatwa lists exactly these three Fardh actions and states the obligation of ghusl remains if any is not found.",
+        "supported": true
+      },
+      {
+        "claim": "In Hanafi fiqh haidh is minimum three and maximum ten days, coloured discharge within ten days is haidh and beyond ten days is istihada requiring ghusl then wudu per prayer.",
+        "source_url": "https://daruliftabirmingham.co.uk/yellow-discharge-after-a-menstrual-period/",
+        "explanation": "The answer states min three days, max ten days, coloured discharge within ten days without clear purity is haidh, beyond ten or after white discharge is istihada, then ghusl and wudu for every prayer.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet washed hands, private parts, made wudu, moistened hair roots, poured three handfuls on his head, then water over his body, then washed his feet.",
+        "source_url": "https://sunnah.com/muslim:316a",
+        "explanation": "Aishah's narration in Muslim 316a gives this exact sequence.",
+        "supported": true
+      },
+      {
+        "claim": "A woman asking about the bath after menses was told to use a musk-perfumed cloth, and Aishah explained it was for the traces of blood.",
+        "source_url": "https://sunnah.com/muslim:332a",
+        "explanation": "Muslim 332a narrates this, under a chapter saying it is recommended; Aishah says apply it to the trace of blood.",
+        "supported": true
+      },
+      {
+        "claim": "An Ansari woman was told to take a cloth perfumed with musk and clean herself, and Aishah explained it privately.",
+        "source_url": "https://sunnah.com/bukhari:315",
+        "explanation": "Bukhari 315 narrates the Ansari woman, the musk cloth and Aishah pulling her aside to explain.",
+        "supported": true
+      },
+      {
+        "claim": "Umm Salamah did not need to undo her plaits; three handfuls on her head sufficed.",
+        "source_url": "https://sunnah.com/muslim:330a",
+        "explanation": "Muslim 330a records the Prophet saying no, three handfuls on the head and pouring water over herself is enough.",
+        "supported": true
+      },
+      {
+        "claim": "Abd al-Razzaq's narration mentions menstruation as well as sexual intercourse.",
+        "source_url": "https://sunnah.com/muslim:330b",
+        "explanation": "Muslim 330b states that in the hadith narrated by Abd al-Razzaq there is mention of menstruation and of sexual intercourse.",
+        "supported": true
+      },
+      {
+        "claim": "Tangled-hair ghusl is valid provided water reached the roots of the hair.",
+        "source_url": "https://daruliftabirmingham.co.uk/how-to-perform-the-ghusl-when-the-hair-is-tangled/",
+        "explanation": "The fatwa says such a woman's ghusl is valid provided the water reached the roots, citing al-Fatawa al-Hindiyyah.",
+        "supported": true
+      },
+      {
+        "claim": "Feet may be delayed to the end when standing where used water gathers.",
+        "source_url": "https://daruliftabirmingham.co.uk/what-is-the-correct-procedure-to-perform-ghusl/",
+        "explanation": "The procedure answer explains the Prophet delayed washing his feet because they stand in the gathered used water.",
+        "supported": true
+      },
+      {
+        "claim": "Women should not be approached in menstruation until purified; after they purify themselves the restriction ends.",
+        "source_url": "https://quran.com/2/222",
+        "explanation": "Quran 2:222 translation contains these phrases.",
+        "supported": true
+      },
+      {
+        "claim": "Major impurity requires a full bath, with tayammum with clean earth if water cannot be used.",
+        "source_url": "https://quran.com/5/6",
+        "explanation": "Quran 5:6 translation: if in a state of full impurity take a full bath; if ill or without water purify with clean earth.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "1bfbb57a046ec2a8343613ef292cc657038131a05971a94d0308247c79f595b8"
+  },
+  "prepared_at": "2026-11-13T02:09:08.021Z",
+  "state": "awaiting_release"
+}

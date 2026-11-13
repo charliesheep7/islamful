@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "is-089",
+  "action": "new_article",
+  "target_path": "/blog/do-you-have-to-make-ghusl-after-touching-yourself-female",
+  "source_file": "data/blog/en/do-you-have-to-make-ghusl-after-touching-yourself-female.mdx",
+  "assignment_sha256": "1519d92d5f3f6d71faaf3e3ea80c3b0191def7995fc6cacf6e62caa4e495653f",
+  "baseline_sha256": null,
+  "content_sha256": "aecd5203014543deb337998ea352ddc6770dd3d9328414c42e777ae305bf1444",
+  "marker": "93469bad78499161fa50a478",
+  "hero": {
+    "src": "/static/images/blog/do-you-have-to-make-ghusl-after-touching-yourself-female.webp",
+    "alt": "Is ghusl required after touching title card on a deep green background",
+    "sha256": "fc239e9fa66716f4d8e038990e4b9399f9c26d87188f825d2fb3debe880ec5c0"
+  },
+  "sources": [
+    {
+      "url": "https://sunnah.com/abudawud:181",
+      "title": "Sunan Abi Dawud 181, Sunnah.com",
+      "supports": "Busrah bint Safwan's report that whoever touches his private part should perform ablution.",
+      "checked_at": "2026-11-12T02:10:20.509Z",
+      "content_sha256": "1ceaca0aac2903167d80550975ec16ee9272d337bc7234bdeb52a228dd5d4b0d"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:182",
+      "title": "Sunan Abi Dawud 182, Sunnah.com",
+      "supports": "Talq's report that touching one's private part after wudu is only touching a part of the body.",
+      "checked_at": "2026-11-12T02:10:20.875Z",
+      "content_sha256": "1fe98939791eb03565a8d06266aa1233b0919c97501296928eccb04806dc02d4"
+    },
+    {
+      "url": "https://sunnah.com/muslim:313a",
+      "title": "Sahih Muslim 313a, Sunnah.com",
+      "supports": "Umm Sulaim's question; a woman must bathe after a sexual dream when she sees the liquid.",
+      "checked_at": "2026-11-12T02:10:19.019Z",
+      "content_sha256": "afb21dc9bc2bbc7d4f64485bee64b3eee602dec8b61b5b5fbc10ac23cf2fd004"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/is-ghusl-obligatory-if-a-woman-experiences-orgasm/",
+      "title": "Is Ghusl Obligatory if a Woman Experiences Orgasm? Darul Ifta Birmingham",
+      "supports": "Hanafi answer citing Abu Dawud that women must bathe on finding wetness as women are partners of men; erotic dream needs ghusl only if fluid comes out.",
+      "checked_at": "2026-11-12T02:10:12.478Z",
+      "content_sha256": "ce18b7f5aa92df792a0149697f74f19bde70961219d515389a3473a59f679561"
+    },
+    {
+      "url": "https://quran.com/5/6",
+      "title": "Quran 5:6 (Al-Ma'idah), Quran.com",
+      "supports": "Command to take a full bath when in a state of full impurity before prayer.",
+      "checked_at": "2026-11-12T02:10:22.733Z",
+      "content_sha256": "edbad48a6f53142729755b3e3cc75ff1bcfb2fca44b5e9b774a9e2e4b52ddb3d"
+    },
+    {
+      "url": "https://sunnah.com/muslim:303a",
+      "title": "Sahih Muslim 303a, Sunnah.com",
+      "supports": "Ali's madhi: wash the private part and perform ablution.",
+      "checked_at": "2026-11-12T02:10:20.091Z",
+      "content_sha256": "50494e16262c4e27f772704203eea21f5473d9260e68e82b0f35e04e59da9990"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/rulings-on-non-ejaculatory-orgasms/",
+      "title": "Rulings on Non-Ejaculatory Orgasms, Darul Ifta Birmingham",
+      "supports": "Hanafi: ghusl only with ejaculation or penetration; wudu if pre-seminal fluid; masturbation impermissible even without ejaculation.",
+      "checked_at": "2026-11-12T02:10:15.428Z",
+      "content_sha256": "918d6e0a7574d1912edfbd5100f4b6cc4056b206079c70b9705aba4ea011cf5b"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/women-having-lustful-discharge/",
+      "title": "Women Having Lustful Discharge, Darul Ifta Birmingham",
+      "supports": "Female mani thin and yellow with orgasm or wet dream requires ghusl; madhi on arousal requires wudu; other discharge pure; thoughts alone are not masturbation.",
+      "checked_at": "2026-11-12T02:10:14.292Z",
+      "content_sha256": "46b193d24ac468e603a4b36930280a6ab589dc295dec7549e025a4e128ebb992"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/if-an-unmarried-woman-masturbates-during-menstruation-does-she-have-to-perform-two-ghusls/",
+      "title": "If an Unmarried Woman Masturbates During Menstruation, Does She Have to Perform Two Ghusls? Darul Ifta Birmingham",
+      "supports": "One ghusl intended for both menstruation and janabah suffices, per Ibn Qudamah reporting most scholars incl. Malik, al-Shafi'i and Hanafis.",
+      "checked_at": "2026-11-12T02:10:16.824Z",
+      "content_sha256": "5bed71bb5d6b0c934d3ace030827cde6e92743ca941c3d00935bb68e56da55ac"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "All rulings were checked against saved captures from Sunnah.com, Quran.com and Darul Ifta Birmingham. Hanafi-specific rulings are attributed and the article states other schools differ; the wudu disagreement on touching is shown from both narrations. Content is kept modest and non-explicit; no universal fatwa is claimed, doubtful cases are referred to a scholar. Internal links point to existing Islamful pages; no app CTA.",
+    "claim_checks": [
+      {
+        "claim": "Whoever touches his private part should perform ablution.",
+        "source_url": "https://sunnah.com/abudawud:181",
+        "explanation": "Abu Dawud 181 quotes Busrah bint Safwan hearing the Prophet say: He who touches his penis should perform ablution.",
+        "supported": true
+      },
+      {
+        "claim": "Touching one's private part after wudu is only touching a part of the body.",
+        "source_url": "https://sunnah.com/abudawud:182",
+        "explanation": "Abu Dawud 182 narrates Talq: the Prophet replied that it is only a part of his body.",
+        "supported": true
+      },
+      {
+        "claim": "A woman must bathe after a sexual dream when she sees the liquid.",
+        "source_url": "https://sunnah.com/muslim:313a",
+        "explanation": "Muslim 313a: Yes, when she sees the liquid.",
+        "supported": true
+      },
+      {
+        "claim": "Women must bathe when they find wetness because women are partners of men; erotic dreams require ghusl only if fluid comes out.",
+        "source_url": "https://daruliftabirmingham.co.uk/is-ghusl-obligatory-if-a-woman-experiences-orgasm/",
+        "explanation": "The answer quotes Abu Dawud with 'women are the partners of men' and states ghusl is obligatory for an erotic dream only if fluid comes out.",
+        "supported": true
+      },
+      {
+        "claim": "Madhi requires washing the private part and wudu.",
+        "source_url": "https://sunnah.com/muslim:303a",
+        "explanation": "Muslim 303a: He should wash his male organ and perform ablution.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafi: ghusl only with ejaculation or intercourse; wudu if pre-seminal fluid; masturbation impermissible even without ejaculation.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/rulings-on-non-ejaculatory-orgasms/",
+        "explanation": "The answer states these points explicitly in its Hanafi ruling and summary.",
+        "supported": true
+      },
+      {
+        "claim": "Female mani is thin and yellow with orgasm or wet dream requiring ghusl; madhi on arousal requires wudu; other discharge is pure; thoughts alone are not masturbation.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/women-having-lustful-discharge/",
+        "explanation": "The answer states each of these points.",
+        "supported": true
+      },
+      {
+        "claim": "One ghusl intended for both menstruation and janabah suffices, the view of most scholars including Malik, al-Shafi'i and the Hanafis.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/if-an-unmarried-woman-masturbates-during-menstruation-does-she-have-to-perform-two-ghusls/",
+        "explanation": "The answer quotes Ibn Qudamah's al-Mughni listing these scholars and says one ghusl suffices.",
+        "supported": true
+      },
+      {
+        "claim": "The Quran commands a full bath for major impurity before prayer.",
+        "source_url": "https://quran.com/5/6",
+        "explanation": "Quran 5:6: if you are in a state of full impurity, then take a full bath.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "b2af49b923c23676db47866af841d4666b64458fd0d20c9985632a26cfef1a8d"
+  },
+  "prepared_at": "2026-11-13T02:10:18.263Z",
+  "state": "awaiting_release"
+}
