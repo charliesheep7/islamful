@@ -6493,7 +6493,7 @@
       "target_path": "/blog/can-you-fast-without-ghusl",
       "source_file": "data/blog/en/can-you-fast-without-ghusl.mdx",
       "action": "new_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer can you fast without ghusl. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/prayer-times",
@@ -6512,7 +6512,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -6542,7 +6542,17 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "e6569c7cdbe05431406f9543897482f3f719b9603a8fb868b8db1a83191de1f1",
+        "marker": "c1a352d8a243035623e16f43",
+        "audit_file": "data/seo/publications/is-090.json",
+        "hero": {
+          "src": "/static/images/blog/can-you-fast-without-ghusl.webp",
+          "alt": "Can You Fast Without Ghusl title card on a soft cream and green background",
+          "sha256": "bc55025da8106fba2a6b47c7c78ff84b366b6340b01cc7b87957512dfa753960"
+        }
+      }
     },
     {
       "id": "is-091",
@@ -6554,7 +6564,7 @@
       "target_path": "/blog/does-ghusl-count-as-wudu",
       "source_file": "data/blog/en/does-ghusl-count-as-wudu.mdx",
       "action": "new_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer does ghusl count as wudu. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/prayer-times",
@@ -6585,7 +6595,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -6615,7 +6625,17 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "45cd24fa1c7147556eed83055f6781b24ab214e5e68f005e161ec3775f8bfb32",
+        "marker": "f06d433f5b975537a798a3bd",
+        "audit_file": "data/seo/publications/is-091.json",
+        "hero": {
+          "src": "/static/images/blog/does-ghusl-count-as-wudu.webp",
+          "alt": "Does Ghusl Count as Wudu title card on a deep green background",
+          "sha256": "c1c8a6cc921b90968881a18712efc356991048caa8a2a6e2ad71217548510d4f"
+        }
+      }
     },
     {
       "id": "is-092",

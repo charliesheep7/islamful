@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "is-091",
+  "action": "new_article",
+  "target_path": "/blog/does-ghusl-count-as-wudu",
+  "source_file": "data/blog/en/does-ghusl-count-as-wudu.mdx",
+  "assignment_sha256": "9cc867591a1513e3a87bf6a9631438740ad9c09db0b0dbe387815400c9e30826",
+  "baseline_sha256": null,
+  "content_sha256": "45cd24fa1c7147556eed83055f6781b24ab214e5e68f005e161ec3775f8bfb32",
+  "marker": "f06d433f5b975537a798a3bd",
+  "hero": {
+    "src": "/static/images/blog/does-ghusl-count-as-wudu.webp",
+    "alt": "Does Ghusl Count as Wudu title card on a deep green background",
+    "sha256": "c1c8a6cc921b90968881a18712efc356991048caa8a2a6e2ad71217548510d4f"
+  },
+  "sources": [
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/24065/praying-without-making-ablution-after-taking-a-purificatory-bath",
+      "title": "Dar al-Ifta fatwa 24065",
+      "supports": "Ablution included within the purificatory bath; Ibn Umar's comment",
+      "checked_at": "2026-12-01T02:08:48.599Z",
+      "content_sha256": "1b7ce30eb869a16cfa702fe5209d28d08b00dfedbabccd0f676e3ede87134efd"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:250",
+      "title": "Sunan Abi Dawud 250",
+      "supports": "No fresh ablution after the bath, sahih (Al-Albani)",
+      "checked_at": "2026-12-01T02:08:11.832Z",
+      "content_sha256": "e1783d40eb3cfd9c95ad6ffe1b216c435c543e2363021ca07b3b4cb55ab043e8"
+    },
+    {
+      "url": "https://sunnah.com/nasai:252",
+      "title": "Sunan an-Nasa'i 252",
+      "supports": "The Prophet did not perform wudu after ghusl, hasan",
+      "checked_at": "2026-12-01T02:08:10.975Z",
+      "content_sha256": "aba3dcb2df000cbccba9790013369a05957720e1aacf4117c183a6b5895788e5"
+    },
+    {
+      "url": "https://sunnah.com/ibnmajah:579",
+      "title": "Sunan Ibn Majah 579",
+      "supports": "Similar report with a weak grade from Darussalam",
+      "checked_at": "2026-12-01T02:08:11.498Z",
+      "content_sha256": "3d5cbc94d81505545d27176b5b8621bd5733a2db4d6bc870d9355f1fa5eb2b28"
+    },
+    {
+      "url": "https://sunnah.com/muslim:316a",
+      "title": "Sahih Muslim 316a",
+      "supports": "Order of the Prophet's ghusl, with wudu inside it",
+      "checked_at": "2026-12-01T02:08:12.233Z",
+      "content_sha256": "68d90f92c06e944fa4c03a3636bacc13b7e777f4b98cd3479da2fe902bfa91ee"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/?p=13339",
+      "title": "What are the Fardh and Sunnah of Ghusl?",
+      "supports": "Three Hanafi obligatory acts; wudu listed as Sunnah",
+      "checked_at": "2026-12-01T02:08:14.828Z",
+      "content_sha256": "c8f7d2f39c9d9487b270255c653c65f5ae2b4e525ecc6001a573fa3294c26916"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/the-effect-of-passing-wind-during-ghusl-on-the-validity-of-ghusl-wudhu/",
+      "title": "The Effect of Passing Wind During Ghusl",
+      "supports": "Ghusl unaffected, wudu must be renewed",
+      "checked_at": "2026-12-01T02:08:35.323Z",
+      "content_sha256": "16dae9d25b38a4554071b8cd2b1055896472cb2775c8cd334bd2698e63dee59e"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/discharge-during-ghusl-does-ghusl-need-to-be-repeated/",
+      "title": "Discharge During Ghusl",
+      "supports": "Slow fluid during ghusl treated as madhi; redo wudu and continue",
+      "checked_at": "2026-12-01T02:08:36.139Z",
+      "content_sha256": "a0a16090eb8cd2f418f4c6827c210ae86a54f50f05c6a8ff3b047e7dfdbab358"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:269",
+      "title": "Sahih al-Bukhari 269",
+      "supports": "Wash and perform ablution for emotional urethral discharge",
+      "checked_at": "2026-12-01T02:08:12.586Z",
+      "content_sha256": "f8ffe7f13d6bea4bbbbb1d05fd8e4a377950ce683c4953593ae77fb1a39b1dbe"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Each quotation and grade was compared with its saved capture. The article overlaps the live shower guide on the core ruling, so it focuses on interrupted ghusl and grading differences and links to that guide. It makes no ruling on Sunnah baths.",
+    "claim_checks": [
+      {
+        "claim": "Ablution is included in the purificatory bath",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/24065/praying-without-making-ablution-after-taking-a-purificatory-bath",
+        "explanation": "The captured fatwa states this, its reasoning, the Ibn Umar remark and the funeral ruling.",
+        "supported": true
+      },
+      {
+        "claim": "Abi Dawud 250 wording and sahih grade",
+        "source_url": "https://sunnah.com/abudawud:250",
+        "explanation": "Quotation and Al-Albani grade match the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Nasa'i 252 wording and hasan grade",
+        "source_url": "https://sunnah.com/nasai:252",
+        "explanation": "Quotation and Darussalam grade match the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Ibn Majah 579 graded weak",
+        "source_url": "https://sunnah.com/ibnmajah:579",
+        "explanation": "The capture shows Da'if (Darussalam) and the janabah wording.",
+        "supported": true
+      },
+      {
+        "claim": "Order of the bath with wudu after washing private parts",
+        "source_url": "https://sunnah.com/muslim:316a",
+        "explanation": "The captured narration gives this exact sequence ending with the feet.",
+        "supported": true
+      },
+      {
+        "claim": "Three obligatory acts and wudu as Sunnah",
+        "source_url": "https://daruliftabirmingham.co.uk/home/?p=13339",
+        "explanation": "Both lists appear in the captured Hanafi answer.",
+        "supported": true
+      },
+      {
+        "claim": "Passing wind mid-ghusl breaks wudu and not ghusl",
+        "source_url": "https://daruliftabirmingham.co.uk/the-effect-of-passing-wind-during-ghusl-on-the-validity-of-ghusl-wudhu/",
+        "explanation": "The answer says this explicitly, including renewing the wiping of the head.",
+        "supported": true
+      },
+      {
+        "claim": "Slow discharge mid-ghusl requires renewed wudu only",
+        "source_url": "https://daruliftabirmingham.co.uk/discharge-during-ghusl-does-ghusl-need-to-be-repeated/",
+        "explanation": "The answer treats it as madhi and says to wash, renew wudu and continue.",
+        "supported": true
+      },
+      {
+        "claim": "Ablution is prescribed for this discharge",
+        "source_url": "https://sunnah.com/bukhari:269",
+        "explanation": "The quotation matches the captured reply to Ali's question.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "89c1721f11818e8ea40b0b7a2f08216dd034dcb0382be5d7f8589e057f411a9e"
+  },
+  "prepared_at": "2026-12-01T02:12:24.259Z",
+  "state": "awaiting_release"
+}

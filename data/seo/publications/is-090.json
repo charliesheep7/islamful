@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "id": "is-090",
+  "action": "new_article",
+  "target_path": "/blog/can-you-fast-without-ghusl",
+  "source_file": "data/blog/en/can-you-fast-without-ghusl.mdx",
+  "assignment_sha256": "e191f2eaf45827a51e9cefe88fda71453dc3b8c4b0a9c4b24d54d39687e0130a",
+  "baseline_sha256": null,
+  "content_sha256": "e6569c7cdbe05431406f9543897482f3f719b9603a8fb868b8db1a83191de1f1",
+  "marker": "c1a352d8a243035623e16f43",
+  "hero": {
+    "src": "/static/images/blog/can-you-fast-without-ghusl.webp",
+    "alt": "Can You Fast Without Ghusl title card on a soft cream and green background",
+    "sha256": "bc55025da8106fba2a6b47c7c78ff84b366b6340b01cc7b87957512dfa753960"
+  },
+  "sources": [
+    {
+      "url": "https://sunnah.com/bukhari:1931",
+      "title": "Sahih al-Bukhari 1931, 1932",
+      "supports": "Aishah and Umm Salamah on the Prophet fasting after waking in janabah",
+      "checked_at": "2026-12-01T02:08:06.137Z",
+      "content_sha256": "cf7afcfc92da88b45966d5616ef1472a4988c738f854b79fb138687625557c46"
+    },
+    {
+      "url": "https://sunnah.com/muslim:1109b",
+      "title": "Sahih Muslim 1109b",
+      "supports": "Dawn in Ramadan in janabah, then bathing and fasting",
+      "checked_at": "2026-12-01T02:08:07.675Z",
+      "content_sha256": "0ac927be12ad1c66119452d05612677db036fdf92e036de9c3f0edabf3334b37"
+    },
+    {
+      "url": "https://sunnah.com/muslim:1109a",
+      "title": "Sahih Muslim 1109a",
+      "supports": "Abu Hurairah's earlier opinion and his retraction",
+      "checked_at": "2026-12-01T02:08:06.318Z",
+      "content_sha256": "5ef909dcba3dc3b401a8e393301d900fe09b95df90d9de323f52a6fe17743805"
+    },
+    {
+      "url": "https://quran.com/2/187",
+      "title": "Quran 2:187",
+      "supports": "Intimacy, eating and drinking permitted in the nights until dawn",
+      "checked_at": "2026-12-01T02:08:03.921Z",
+      "content_sha256": "6a9a21d6d29f5f908f242fabfc98b76219f50071704e1910d9a42747fc67dc07"
+    },
+    {
+      "url": "https://quran.com/5/6",
+      "title": "Quran 5:6",
+      "supports": "Full bath required of the junub before prayer",
+      "checked_at": "2026-12-01T02:08:05.095Z",
+      "content_sha256": "c36eee1d3c5397a1c34b4846e41a1833e1a1e8b8f90fbc9075ee0aa374f06999"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/fasting-and-praying-salah-without-ghusl/",
+      "title": "Fasting and Praying Salah without Ghusl",
+      "supports": "Prayers after incomplete ghusl are repeated, fasts are not (Hanafi)",
+      "checked_at": "2026-12-01T02:08:29.327Z",
+      "content_sha256": "102f126bd8a2bad2f9ae1b74bb20196348903b19231431d2c2231d629bb292b1"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/in-the-state-of-janabat-whilst-fasting/",
+      "title": "In the state of Janabat whilst fasting",
+      "supports": "Ghusl not necessary before suhoor ends; Nur al-Idah quotation",
+      "checked_at": "2026-12-01T02:08:30.614Z",
+      "content_sha256": "bcdb8c3c9a68b79f42101877aa6392cb2af58959e14c0f52cd27d87b855df54e"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/starting-an-optional-fast-in-the-state-of-janabah/",
+      "title": "Starting an Optional Fast in the State of Janabah",
+      "supports": "Optional fast begun in janabah is accepted (Hanafi)",
+      "checked_at": "2026-12-01T02:08:29.980Z",
+      "content_sha256": "d1938ee0b39663523f4f9dff2df8cd6c3c7e9dd45d2572f2489127bd996fe6a4"
+    },
+    {
+      "url": "https://sunnah.com/nasai:2318",
+      "title": "Sunan an-Nasa'i 2318",
+      "supports": "Menstruating women make up fasts and not prayers",
+      "checked_at": "2026-12-01T02:08:55.975Z",
+      "content_sha256": "de47c9ae603ef4820309c71d4cc473365c14c60f4c7c81dd16fa2ec8de4fb3ab"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1930",
+      "title": "Sahih al-Bukhari 1930",
+      "supports": "The Prophet bathing in the morning in Ramadan and continuing the fast",
+      "checked_at": "2026-12-01T02:08:05.811Z",
+      "content_sha256": "016ee7af84197ee66dab86c6591469abd34e415202767a6b9f9373c2c5db1fce"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/doing-fardh-ghusl-whilst-fasting/",
+      "title": "Doing Fardh Ghusl whilst Fasting",
+      "supports": "Ghusl does not affect the fast without swallowing; gentle rinsing",
+      "checked_at": "2026-12-01T02:08:31.445Z",
+      "content_sha256": "36d949233b95a9317b312bac75820bff47f5acb2ceb586201c4baa64993e4bc2"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/wet-dream-whilst-fasting/",
+      "title": "Wet Dream Whilst Fasting",
+      "supports": "No repeat rinse at iftar; make up the fast if water goes down the throat",
+      "checked_at": "2026-12-01T02:08:32.092Z",
+      "content_sha256": "47951d528ce0e29a762c66efcb9da68c8456186c6d44f2c7978877454d5d2157"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Each quotation was compared with its saved capture. Rulings are attributed to the Hanafi answers. The period-ending-near-dawn case is deliberately left to a scholar because no captured source covers it. The worked example is marked illustrative.",
+    "claim_checks": [
+      {
+        "claim": "The Prophet woke in janabah and fasted that day",
+        "source_url": "https://sunnah.com/bukhari:1931",
+        "explanation": "The captured text has this testimony from Aishah and the same from Umm Salamah.",
+        "supported": true
+      },
+      {
+        "claim": "Abu Hurairah retracted his contrary view",
+        "source_url": "https://sunnah.com/muslim:1109a",
+        "explanation": "The capture records They have better knowledge, the Fadl attribution and the retraction.",
+        "supported": true
+      },
+      {
+        "claim": "He bathed and fasted after dawn in Ramadan",
+        "source_url": "https://sunnah.com/muslim:1109b",
+        "explanation": "The capture quotes that he washed himself and observed fast.",
+        "supported": true
+      },
+      {
+        "claim": "Prayers after incomplete ghusl are repeated but fasts are not",
+        "source_url": "https://daruliftabirmingham.co.uk/fasting-and-praying-salah-without-ghusl/",
+        "explanation": "The fatwa states both halves of this ruling explicitly.",
+        "supported": true
+      },
+      {
+        "claim": "Ghusl is not necessary before suhoor ends",
+        "source_url": "https://daruliftabirmingham.co.uk/in-the-state-of-janabat-whilst-fasting/",
+        "explanation": "The fatwa says so and quotes Nur al-Idah on remaining junub all day.",
+        "supported": true
+      },
+      {
+        "claim": "Menstruating women make up the fasts and not the prayers",
+        "source_url": "https://sunnah.com/nasai:2318",
+        "explanation": "The quotation matches the capture, which shows Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "Optional fast begun in janabah is valid",
+        "source_url": "https://daruliftabirmingham.co.uk/starting-an-optional-fast-in-the-state-of-janabah/",
+        "explanation": "The answer accepts the optional fast and says ghusl may be done afterward.",
+        "supported": true
+      },
+      {
+        "claim": "Gentle rinsing while fasting without swallowing",
+        "source_url": "https://daruliftabirmingham.co.uk/doing-fardh-ghusl-whilst-fasting/",
+        "explanation": "The answer says bathing does not affect the fast and limits rinsing to wetting the mouth and nose.",
+        "supported": true
+      },
+      {
+        "claim": "Swallowed water requires qada and no repeat rinse at iftar",
+        "source_url": "https://daruliftabirmingham.co.uk/wet-dream-whilst-fasting/",
+        "explanation": "Answer to question 1 states both points directly.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "7be484880668b166b1cf8fb5422868f28bfdc126145c6a9c84644bd92c7d80b4"
+  },
+  "prepared_at": "2026-12-01T02:11:43.732Z",
+  "state": "awaiting_release"
+}
