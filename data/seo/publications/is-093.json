@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "id": "is-093",
+  "action": "new_article",
+  "target_path": "/blog/does-precum-require-ghusl",
+  "source_file": "data/blog/en/does-precum-require-ghusl.mdx",
+  "assignment_sha256": "c196630d85a19974a40e39a8d88df2a737b1a78065c45882da02f9fc7eb6ebfd",
+  "baseline_sha256": null,
+  "content_sha256": "ea1a3af45a887bd404a679dbeaf46600d690254ed90d5c2dcd3be0982ff70e51",
+  "marker": "3e7df7c911ada9f56e2d6ca9",
+  "hero": {
+    "src": "/static/images/blog/does-precum-require-ghusl.webp",
+    "alt": "Does Precum Require Ghusl? title card on a dark green background",
+    "sha256": "ed5fa6a156f1f3c5fc8f021603b7be3c384ec7debcce9486421bdb9d691d0120"
+  },
+  "sources": [
+    {
+      "url": "https://sunnah.com/bukhari:269",
+      "title": "Sahih al-Bukhari 269",
+      "supports": "Madhi: perform ablution after washing the organ",
+      "checked_at": "2026-12-04T06:12:16.612Z",
+      "content_sha256": "9ed555d91e4c8659fe35abea944c3ffb1fdeabe5f3f21328558de6fe43c16d8e"
+    },
+    {
+      "url": "https://sunnah.com/muslim:303a",
+      "title": "Sahih Muslim 303a",
+      "supports": "Madhi: wash the male organ and perform ablution",
+      "checked_at": "2026-12-04T06:12:37.305Z",
+      "content_sha256": "5ce5f85357ac56bbc950bba33efe68ebb9fb3aecbfd99001204e38ac561db426"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:210",
+      "title": "Sunan Abi Dawud 210",
+      "supports": "Ablution sufficient for madhi instead of frequent baths (hasan)",
+      "checked_at": "2026-12-04T06:12:18.921Z",
+      "content_sha256": "efc984328c7852fc6d3b28e3c21805b363c8e5d6c3556b00438736437b600fde"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:114",
+      "title": "Jami at-Tirmidhi 114",
+      "supports": "Wudu for madhi, ghusl for mani; graded da'if by Darussalam",
+      "checked_at": "2026-12-04T06:12:37.925Z",
+      "content_sha256": "3d73b00de60df7ba96a40cbec048513a99230df846de3594ed30e400cc7c22a4"
+    },
+    {
+      "url": "https://sunnah.com/muslim:343",
+      "title": "Sahih Muslim 343a",
+      "supports": "Bath obligatory with seminal emission; earlier rule later abrogated",
+      "checked_at": "2026-12-04T06:12:18.136Z",
+      "content_sha256": "4163c704187be72941f4fdafbc8dc4e0a1db7a6d5285d93ee25742f5f3d28d6a"
+    },
+    {
+      "url": "https://sunnah.com/muslim:348",
+      "title": "Sahih Muslim 348a",
+      "supports": "Intercourse requires bath for both even without orgasm",
+      "checked_at": "2026-12-04T06:12:17.907Z",
+      "content_sha256": "cea388d2ea88a86230d38e02fbce7cf89285068a8ba76f325759b37f7f85292c"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:236",
+      "title": "Sunan Abi Dawud 236",
+      "supports": "Wetness after sleep without remembered dream: bathe; dream without wetness: no bath",
+      "checked_at": "2026-12-04T06:12:17.166Z",
+      "content_sha256": "f9fd57bf54e7cc00866eb28993edffe0f48cf096274874b0787e6bdb7084c9ff"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:113",
+      "title": "Jami at-Tirmidhi 113",
+      "supports": "Same wetness report, graded da'if by Darussalam",
+      "checked_at": "2026-12-04T06:12:17.546Z",
+      "content_sha256": "f54442bd4090a240f9c713eadf87716f48909f7c4b2a07a0fc3c95cb32d710a1"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/definition-of-mazi-mani-and-wadi/",
+      "title": "Darul Ifta Birmingham: Definition of mazi, mani and wadi",
+      "supports": "Definitions of mani, madhi, wadi; ghusl not compulsory without mani features or with illness/cold; madhi impure",
+      "checked_at": "2026-12-04T06:12:19.936Z",
+      "content_sha256": "d3a89534a078bf7c5339a892a3b163077d758ac3546a2925fa879960a80ed967"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/discharge-of-mazi-after-sexual-thoughts/",
+      "title": "Darul Ifta Birmingham: Discharge of Mazi after sexual thoughts",
+      "supports": "Mani requires ghusl, madhi and wadi require wudu; wash body and clothing",
+      "checked_at": "2026-12-04T06:12:20.626Z",
+      "content_sha256": "e09f1dc07f350d12ea269a599c729dadbd7733bbee1811b021cb70657ec252c4"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/finding-wetness-on-front-passage-after-salah/",
+      "title": "Darul Ifta Birmingham: Finding wetness after salah",
+      "supports": "Hanafi principle: assume purity unless certain; do not act on doubts",
+      "checked_at": "2026-12-04T06:12:22.479Z",
+      "content_sha256": "f4584dc4a8576c588a5ee063d68897fdc64f40cc4fd247d390c8438340098472"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "All sources were captured during this run, and each quotation was compared with its capture. Sunan Abi Dawud 206 returned HTTP 403 twice and is not cited. The weak gradings of Tirmidhi 113 and 114 are stated, and the missing grade on Abu Dawud 236 is disclosed. The article avoids ruling on the waking-wetness case and refers the reader to a scholar. It differentiates from the live precum-and-wudu guide by focusing on telling the fluids apart and on when ghusl is still due, and it links to that guide.",
+    "claim_checks": [
+      {
+        "claim": "Perform ablution after washing your organ (penis)",
+        "source_url": "https://sunnah.com/bukhari:269",
+        "explanation": "Exact wording, with Ali's request via a man, in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "He should wash his male organ and perform ablution",
+        "source_url": "https://sunnah.com/muslim:303a",
+        "explanation": "Exact wording in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Sahl used to bathe often; ablution sufficient; hasan by Al-Albani",
+        "source_url": "https://sunnah.com/abudawud:210",
+        "explanation": "Wording and grade match the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Tirmidhi 114: wudu for madhi, ghusl for mani, da'if",
+        "source_url": "https://sunnah.com/tirmidhi:114",
+        "explanation": "The capture states this and shows Da'if (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "It is with the seminal emission that bath becomes obligatory; later abrogated",
+        "source_url": "https://sunnah.com/muslim:343",
+        "explanation": "Exact wording and the chapter heading on abrogation appear in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Intercourse requires bath for both, even without orgasm",
+        "source_url": "https://sunnah.com/muslim:348",
+        "explanation": "Exact wording in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Abu Dawud 236 wording on wetness and dreams; no grade shown",
+        "source_url": "https://sunnah.com/abudawud:236",
+        "explanation": "The quoted wording matches, and the capture's grade field is empty.",
+        "supported": true
+      },
+      {
+        "claim": "Tirmidhi 113 graded da'if by Darussalam",
+        "source_url": "https://sunnah.com/tirmidhi:113",
+        "explanation": "The capture shows Da'if (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "Definitions of mani and madhi, unawareness, illness or cold exception, unanimity on impurity",
+        "source_url": "https://daruliftabirmingham.co.uk/definition-of-mazi-mani-and-wadi/",
+        "explanation": "The quoted phrases appear verbatim in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Wadi before or after urinating requires wudu; wash body part and clothing touched by madhi",
+        "source_url": "https://daruliftabirmingham.co.uk/discharge-of-mazi-after-sexual-thoughts/",
+        "explanation": "Both points are stated in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafi principle of assuming purity; doubts not acted upon",
+        "source_url": "https://daruliftabirmingham.co.uk/home/finding-wetness-on-front-passage-after-salah/",
+        "explanation": "The capture states this principle.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "d8cf35854084dad1fe82565a1332366abc8b12904e77677bb0bc359c0d33c2ea"
+  },
+  "prepared_at": "2026-12-04T06:14:42.055Z",
+  "state": "awaiting_release"
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "id": "is-092",
+  "action": "new_article",
+  "target_path": "/blog/when-is-ghusl-required",
+  "source_file": "data/blog/en/when-is-ghusl-required.mdx",
+  "assignment_sha256": "66ce5cc1bfe66dbe8db898629a3c5fa17cd105fdec5035f54e2e41489970c525",
+  "baseline_sha256": null,
+  "content_sha256": "b60c1a97ed81977011700aefddb970c3d2da8613ab417534a2128ed29ba1dcea",
+  "marker": "42932d0b0c4c7bf11c61412b",
+  "hero": {
+    "src": "/static/images/blog/when-is-ghusl-required.webp",
+    "alt": "When Is Ghusl Required? title card on a green background",
+    "sha256": "5d0e5b36c19cc3ab4ce634d5e58ba02440e82674e5b8a6be26bc16946c5d5fd2"
+  },
+  "sources": [
+    {
+      "url": "https://quran.com/5/6",
+      "title": "Quran 5:6 (Quran.com)",
+      "supports": "Full bath when in major impurity; tayammum when no water",
+      "checked_at": "2026-12-03T06:26:48.891Z",
+      "content_sha256": "a4a8ca644a76937993a34013297cbff7d24aa7b2ecc6974e327d53625e4d1554"
+    },
+    {
+      "url": "https://quran.com/4/43",
+      "title": "Quran 4:43 (Quran.com)",
+      "supports": "No prayer in major impurity until bathing; clean earth when no water",
+      "checked_at": "2026-12-03T06:26:49.950Z",
+      "content_sha256": "0addf90a99f034c17ca14ce21ee4abccdf9457e547b2d57699031406a6796ef4"
+    },
+    {
+      "url": "https://quran.com/2/222",
+      "title": "Quran 2:222 (Quran.com)",
+      "supports": "Menstruation: keep away until purified",
+      "checked_at": "2026-12-03T06:26:51.066Z",
+      "content_sha256": "8b6e927631daa6219013cfe54f7c8d978323b85c310bb76b8296a29c690e1bf6"
+    },
+    {
+      "url": "https://sunnah.com/muslim:348",
+      "title": "Sahih Muslim 348a",
+      "supports": "Bath obligatory after intercourse, even without orgasm",
+      "checked_at": "2026-12-03T06:26:51.997Z",
+      "content_sha256": "9ad5ab90bf302093e58b47274afc5a5632b2a3446ec21cdc5858cbf4e3a6d8a5"
+    },
+    {
+      "url": "https://sunnah.com/muslim:343",
+      "title": "Sahih Muslim 343a",
+      "supports": "Earlier rule tied to emission; chapter heading on abrogation",
+      "checked_at": "2026-12-03T06:26:52.631Z",
+      "content_sha256": "6c513a9f0931a5b9979080e5e3c48156d57b6dd939ec3a9fff13c839941f8356"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:282",
+      "title": "Sahih al-Bukhari 282",
+      "supports": "Wet dream: bath if discharge is noticed",
+      "checked_at": "2026-12-03T06:26:53.207Z",
+      "content_sha256": "e391c7803cecec3eb9df4ab37e5b16dd35ebed27b0aa071766af6ff2993d4fd7"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:320",
+      "title": "Sahih al-Bukhari 320",
+      "supports": "Bath when menses ends, then pray",
+      "checked_at": "2026-12-03T06:26:53.296Z",
+      "content_sha256": "6d437908136f813b8fa59045a5264d1f2d04a7a88a6392cf0c14328f6bf98437"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:879",
+      "title": "Sahih al-Bukhari 879",
+      "supports": "Friday bath described as compulsory for adult males",
+      "checked_at": "2026-12-03T06:26:53.390Z",
+      "content_sha256": "367eee6ff853afaa731f2ddb98756ecb8b422406d25965af74fc3f41d752112e"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:354",
+      "title": "Sunan Abi Dawud 354",
+      "supports": "Friday: ablution suffices, bath is better (hasan)",
+      "checked_at": "2026-12-03T06:26:53.999Z",
+      "content_sha256": "d5ea610dd39b0a8ce96e27b641f2725ff93c6cd5534518ce9a74a314fb0c1236"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:355",
+      "title": "Sunan Abi Dawud 355",
+      "supports": "Convert commanded to bathe (sahih)",
+      "checked_at": "2026-12-03T06:26:54.555Z",
+      "content_sha256": "5f76dd88e08680913d1505b1e4c74dc7293ab8787fc984ab8f266b75ea2500a9"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1253",
+      "title": "Sahih al-Bukhari 1253",
+      "supports": "Washing the deceased with water and Sidr",
+      "checked_at": "2026-12-03T06:26:55.055Z",
+      "content_sha256": "096be630c122ee7c4e8eaac411f804c75f1cbba0ffa37f5cf1a52aedca3699b4"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/types-of-ghusls/",
+      "title": "Darul Ifta Birmingham: Types of ghusls",
+      "supports": "Compulsory and sunnah ghusl list including childbirth bleeding, converts, deceased",
+      "checked_at": "2026-12-03T06:26:56.420Z",
+      "content_sha256": "68c328b60a8a1f8e8677975ff0a741d4b9af722506796b30fd3525e014c99606"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/is-friday-ghusl-sunnah-or-fardh/",
+      "title": "Darul Ifta Birmingham fatwa 03792",
+      "supports": "Friday ghusl is sunnah (Hanafi answer)",
+      "checked_at": "2026-12-03T06:26:57.218Z",
+      "content_sha256": "28a7cb51d1e0e18e46a22ad0bd9046d75f6d4725cfd3785ca0a2d523f3159503"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Every quotation was compared with its saved capture. Sources were captured on 2026-12-03 and are within the seven-day window. Bukhari 291 returned HTTP 403 and is not cited. The superseded emission-only rule is presented as abrogated, following the Sahih Muslim chapter headings. Friday reports are shown side by side with an attributed Hanafi answer. The article makes no ruling on precum or other discharges; it links to the existing guides.",
+    "claim_checks": [
+      {
+        "claim": "5:6 full bath when in major impurity, clean earth when no water",
+        "source_url": "https://quran.com/5/6",
+        "explanation": "The captured translation contains both phrases verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "4:43 no prayer in full impurity until bathing",
+        "source_url": "https://quran.com/4/43",
+        "explanation": "The captured translation contains the quoted words; the ellipsis replaces the passing-through clause.",
+        "supported": true
+      },
+      {
+        "claim": "2:222 keep away until they are purified",
+        "source_url": "https://quran.com/2/222",
+        "explanation": "The capture reads 'do not have intercourse with your wives during their monthly cycles until they are purified'.",
+        "supported": true
+      },
+      {
+        "claim": "Intercourse requires bath for both, even without orgasm",
+        "source_url": "https://sunnah.com/muslim:348",
+        "explanation": "The quoted wording and Matar's addition match the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Emission-only rule was early and abrogated",
+        "source_url": "https://sunnah.com/muslim:343",
+        "explanation": "The capture has the quoted wording and a chapter heading stating that rule was abrogated.",
+        "supported": true
+      },
+      {
+        "claim": "Wet dream: yes if she notices a discharge",
+        "source_url": "https://sunnah.com/bukhari:282",
+        "explanation": "Exact wording in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Bath when menses has finished, then pray",
+        "source_url": "https://sunnah.com/bukhari:320",
+        "explanation": "Exact wording in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Friday bath compulsory for adult males (wording)",
+        "source_url": "https://sunnah.com/bukhari:879",
+        "explanation": "Exact wording in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Friday: ablution all right, bath better; hasan by Al-Albani",
+        "source_url": "https://sunnah.com/abudawud:354",
+        "explanation": "Wording and grade match the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Convert commanded to bathe with lote-tree water; sahih by Al-Albani",
+        "source_url": "https://sunnah.com/abudawud:355",
+        "explanation": "Wording and grade match the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Wash her thrice or five times with water and Sidr",
+        "source_url": "https://sunnah.com/bukhari:1253",
+        "explanation": "Exact wording in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Compulsory list: mani asleep or awake, childbirth bleeding, converts, washing the dead by consensus; sunnah baths for Friday, Eids, Arafah, ihram citing Hidaya",
+        "source_url": "https://daruliftabirmingham.co.uk/types-of-ghusls/",
+        "explanation": "All items and quoted phrases appear in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "It is sunnah to perform ghusl on Jummah; checked by Mufti Mohammed Tosir Miah",
+        "source_url": "https://daruliftabirmingham.co.uk/is-friday-ghusl-sunnah-or-fardh/",
+        "explanation": "The answer text and approval line match the capture.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "4d857877d07a965980b5ceef9026758c864fc6f91b42da6aea637ae7e89b1e62"
+  },
+  "prepared_at": "2026-12-04T06:11:50.869Z",
+  "state": "awaiting_release"
+}
