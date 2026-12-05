@@ -6795,7 +6795,7 @@
       "target_path": "/blog/how-to-pray-isha",
       "source_file": "data/blog/en/how-to-pray-isha.mdx",
       "action": "update_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer how many rakats in isha salah. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/prayer-times",
@@ -6820,7 +6820,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -6850,7 +6850,12 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "5c783065bc189b2be50d9b6ac81893ce9f569f2ed36540c546dcc4983b211704",
+        "marker": "d56b82f0d554436d123e6ae0",
+        "audit_file": "data/seo/publications/is-094.json"
+      }
     },
     {
       "id": "is-095",
@@ -6862,7 +6867,7 @@
       "target_path": "/blog/how-to-pray-maghrib",
       "source_file": "data/blog/en/how-to-pray-maghrib.mdx",
       "action": "update_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer how many rakats in maghrib salah. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/prayer-times",
@@ -6899,7 +6904,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -6929,7 +6934,12 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "281cb8fae074293ee1c3ad387441f62761c9a4a47d8ccfef69743c837d5ce58a",
+        "marker": "9f110434152ae69e4573d7f7",
+        "audit_file": "data/seo/publications/is-095.json"
+      }
     },
     {
       "id": "is-096",

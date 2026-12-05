@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "is-094",
+  "action": "update_article",
+  "target_path": "/blog/how-to-pray-isha",
+  "source_file": "data/blog/en/how-to-pray-isha.mdx",
+  "assignment_sha256": "a38467db306010ff5b3cfda15a269f53734d6d917742674938df574d072be8f4",
+  "baseline_sha256": "ccdf59801d6f72b921ce281bb21317bb66ceba578c5f733b5564329bb9ab11c3",
+  "content_sha256": "5c783065bc189b2be50d9b6ac81893ce9f569f2ed36540c546dcc4983b211704",
+  "marker": "d56b82f0d554436d123e6ae0",
+  "sources": [
+    {
+      "url": "https://sunnah.com/muslim:656a",
+      "title": "Sahih Muslim 656a: virtue of Isha and Fajr in congregation",
+      "supports": "Uthman heard the Prophet say whoever observed Isha in congregation, it was as if he prayed up to midnight.",
+      "checked_at": "2026-12-05T02:09:53.689Z",
+      "content_sha256": "f1d6fae0598ebe3d775194996d2f8c2f2ae357272706010919eea7fcdb53ad27"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:350",
+      "title": "Sahih al-Bukhari 350: prayer first prescribed as two rak'at",
+      "supports": "Aisha: prayer was enjoined as two rak'at at home and on a journey; travel prayer stayed the same, the residents' prayers were increased.",
+      "checked_at": "2026-12-05T02:09:51.264Z",
+      "content_sha256": "6ac8200e8d470aa4b1330872688019beeea389b2a134a708842f0ea9f834971e"
+    },
+    {
+      "url": "https://sunnah.com/muslim:687b",
+      "title": "Sahih Muslim 687b: four rak'ahs for the resident, two for the traveller",
+      "supports": "Ibn Abbas: Allah prescribed the prayer as two rak'ahs for the traveller, four for the resident, and one in danger.",
+      "checked_at": "2026-12-05T02:11:13.251Z",
+      "content_sha256": "8692cb5869f453e9b01cf91765b3e97c7aa001f8d8f6b0ae415a08ad214fe503"
+    },
+    {
+      "url": "https://quran.com/4/101",
+      "title": "Quran 4:101: shortening prayer when travelling",
+      "supports": "When you travel through the land, it is permissible for you to shorten the prayer.",
+      "checked_at": "2026-12-05T02:09:55.441Z",
+      "content_sha256": "1ead3a0f1978618d18d53a5ff758998760574c774c7af5379762cb7ea31a9aaa"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1091",
+      "title": "Sahih al-Bukhari 1091: Maghrib three rak'at and Isha two on a journey",
+      "supports": "Ibn Umar: when in a hurry on a journey the Prophet prayed Maghrib three rak'at, then after a short while Isha, offering two rak'at.",
+      "checked_at": "2026-12-05T02:09:52.869Z",
+      "content_sha256": "63162616409a198a8538d96c1985c70aaa2a70ce4d1ab62e1f2be68ce0c24c64"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1180",
+      "title": "Sahih al-Bukhari 1180: ten regular rak'at including two after Isha",
+      "supports": "Ibn Umar remembered ten rak'at including two after Maghrib and two after Isha in his house.",
+      "checked_at": "2026-12-05T02:09:50.382Z",
+      "content_sha256": "1e74e65c460a0551f45d3c503ff9bd96a0e68b072892efb0bd50a04a0b2f7afb"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:415",
+      "title": "Jami at-Tirmidhi 415: twelve sunnah rak'ah daily",
+      "supports": "Umm Habibah: twelve rak'ah a day earn a house in Paradise: four before Zuhr, two after, two after Maghrib, two after Isha, two before Fajr. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-05T02:09:50.909Z",
+      "content_sha256": "a855633cb00a2e034f56dde9b14e129d3f3d145d8e1cfef20489bf613a3cecba"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:627",
+      "title": "Sahih al-Bukhari 627: a prayer between every adhan and iqamah",
+      "supports": "There is a prayer between the two adhans, and the third time: for the one who wants to (pray).",
+      "checked_at": "2026-12-05T02:09:51.636Z",
+      "content_sha256": "18a28628a2bbb5c46c8e2ed1bbb81c42bddf83f50e32c52f092c4451f972f396"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:998",
+      "title": "Sahih al-Bukhari 998: make Witr the last prayer at night",
+      "supports": "The Prophet said: Make witr as your last prayer at night.",
+      "checked_at": "2026-12-05T02:09:52.048Z",
+      "content_sha256": "b3a59223f3efd43fece068a5728aba94319904d58447d1f49bd78c9ffd39e5b9"
+    },
+    {
+      "url": "https://sunnah.com/muslim:752a",
+      "title": "Sahih Muslim 752a: Witr is one rak'ah at the end of the night",
+      "supports": "Ibn Umar reported the Prophet saying: Witr is a rak'ah at the end of the prayer.",
+      "checked_at": "2026-12-05T02:09:52.459Z",
+      "content_sha256": "9a35f06dbd8f28da326e520e23c5a23d02ae7f6be21800df46eb592afb55498f"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/witr-salah/",
+      "title": "Darul Ifta Birmingham fatwa 07445: Is Witr wajib and should qadha be done",
+      "supports": "Hanafi: Witr is wajib on every mature male and female daily; three rakat with qunoot in the third and one salam; prayed after Isha, valid until sehri ends; missed Witr is made up.",
+      "checked_at": "2026-12-05T02:10:57.896Z",
+      "content_sha256": "ff2d77a9541c7c58f77d2fe5f992737c0d16a93da6ad115cbf77eaedfed0413f"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/witr-salah-according-to-the-four-madhab/",
+      "title": "Darul Ifta Birmingham fatwa 01969: Witr according to the four madhabs",
+      "supports": "Hanafi Witr is three rakaats with one salaam; Imams Malik, Shafi'i and Ahmad say one to seven rakaats, commonly prayed as two with a salaam then one separately.",
+      "checked_at": "2026-12-05T02:10:57.208Z",
+      "content_sha256": "23a89600d6665ab4b41300066875633b255e1a48aa9bdf5d8565c86b02def106"
+    },
+    {
+      "url": "https://sunnah.com/muslim:612a",
+      "title": "Sahih Muslim 612a: times of the five prayers",
+      "supports": "When you pray Isha, its time is until half of the night has passed; Maghrib's time is until the twilight has disappeared.",
+      "checked_at": "2026-12-05T02:10:30.868Z",
+      "content_sha256": "401e4c4bd87ef119ab6ba6ca91135eafbb143b1da5329842117015f94826c26e"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Update rewrites the body around the assigned question (how many rakats in Isha), preserving title, date, author and hero. The four fard count is sourced to Muslim 687b and Bukhari 350, the travel count to Quran 4:101 and Bukhari 1091, sunnah after Isha to Bukhari 1180 and Tirmidhi 415, optional prayer before Isha to Bukhari 627, and Witr rulings to two named Darul Ifta Birmingham fatwas. The previous unsourced four-madhab table and aloud/silent recitation claims were removed rather than carried forward; recitation detail is deferred to the existing beginners guide. Travel-distance rules are explicitly left to the travel guide. The 7:45 pm worked example is illustrative, not a timetable. Sources fetched this run; Muslim 687a returned HTTP 403 and was replaced by 687b.",
+    "claim_checks": [
+      {
+        "claim": "Prayer was prescribed as four rakats for the resident and two for the traveller.",
+        "source_url": "https://sunnah.com/muslim:687b",
+        "explanation": "Captured text: Allah has prescribed the prayer ... as two rak'ahs for the traveller, four for the resident, and one in danger.",
+        "supported": true
+      },
+      {
+        "claim": "Prayer was first two rakats; the travel prayer stayed and the residents' prayers were increased.",
+        "source_url": "https://sunnah.com/bukhari:350",
+        "explanation": "Captured narration of Aisha states this directly.",
+        "supported": true
+      },
+      {
+        "claim": "On a journey the Prophet prayed Maghrib as three rakats and Isha as two.",
+        "source_url": "https://sunnah.com/bukhari:1091",
+        "explanation": "Captured text: offer three rak'at (of the Maghrib) ... Iqama for the Isha prayer when he would offer two rak'at.",
+        "supported": true
+      },
+      {
+        "claim": "The Quran permits travellers to shorten the prayer.",
+        "source_url": "https://quran.com/4/101",
+        "explanation": "Captured translation: When you travel through the land, it is permissible for you to shorten the prayer.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet regularly prayed two rakats after Isha in his house.",
+        "source_url": "https://sunnah.com/bukhari:1180",
+        "explanation": "Captured text lists two Rakat after Isha prayer in his house among ten remembered rak'at.",
+        "supported": true
+      },
+      {
+        "claim": "Twelve daily sunnah rakats include two after Isha and none listed before Isha.",
+        "source_url": "https://sunnah.com/tirmidhi:415",
+        "explanation": "Captured list: four before Zuhr, two after, two after Maghrib, two after Isha, two before Fajr; graded Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "There is a voluntary prayer between adhan and iqamah for whoever wants it.",
+        "source_url": "https://sunnah.com/bukhari:627",
+        "explanation": "Captured text repeats the statement and adds: For the one who wants to.",
+        "supported": true
+      },
+      {
+        "claim": "Whoever prays Isha in congregation, it is as if he prayed up to midnight.",
+        "source_url": "https://sunnah.com/muslim:656a",
+        "explanation": "Quoted wording matches the captured translation.",
+        "supported": true
+      },
+      {
+        "claim": "Make witr the last prayer at night; Witr is a rak'ah at the end of the prayer.",
+        "source_url": "https://sunnah.com/bukhari:998",
+        "explanation": "Captured Bukhari 998 wording matches the quote; Muslim 752a separately captured with the second quote.",
+        "supported": true
+      },
+      {
+        "claim": "Witr is a rak'ah at the end of the prayer.",
+        "source_url": "https://sunnah.com/muslim:752a",
+        "explanation": "Captured Muslim 752a translation matches the quoted words.",
+        "supported": true
+      },
+      {
+        "claim": "In the Hanafi school Witr is wajib daily, three rakats with qunut in the third and one salam, valid after Isha until sehri ends, and missed Witr is made up.",
+        "source_url": "https://daruliftabirmingham.co.uk/witr-salah/",
+        "explanation": "Captured fatwa 07445 states each point.",
+        "supported": true
+      },
+      {
+        "claim": "Malik, Shafi'i and Ahmad hold Witr is one to seven rakats, often prayed as two then one.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/witr-salah-according-to-the-four-madhab/",
+        "explanation": "Captured fatwa 01969 states this and attributes it to Dars Tirmizi.",
+        "supported": true
+      },
+      {
+        "claim": "Isha's time lasts until half of the night has passed.",
+        "source_url": "https://sunnah.com/muslim:612a",
+        "explanation": "Quoted wording matches the captured translation.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "e75ac5d753054afb14d5be50b35bd5981af844e750ce2b9b8d3643ac578c00d4"
+  },
+  "prepared_at": "2026-12-05T02:12:35.749Z",
+  "state": "awaiting_release"
+}

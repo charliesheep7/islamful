@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "id": "is-095",
+  "action": "update_article",
+  "target_path": "/blog/how-to-pray-maghrib",
+  "source_file": "data/blog/en/how-to-pray-maghrib.mdx",
+  "assignment_sha256": "14149a5d8eead7e46545aafc30982c60871903ac92453401f6161cfb89fb9ca4",
+  "baseline_sha256": "99d768aa192eaf175b79e23cd1cb635d573dfd6d20369e786785ee2188f5d964",
+  "content_sha256": "281cb8fae074293ee1c3ad387441f62761c9a4a47d8ccfef69743c837d5ce58a",
+  "marker": "9f110434152ae69e4573d7f7",
+  "sources": [
+    {
+      "url": "https://sunnah.com/bukhari:1180",
+      "title": "Sahih al-Bukhari 1180: ten regular rak'at including two after Maghrib",
+      "supports": "Ibn Umar remembered ten rak'at including two after Maghrib in his house and two after Isha in his house.",
+      "checked_at": "2026-12-05T02:09:50.382Z",
+      "content_sha256": "1e74e65c460a0551f45d3c503ff9bd96a0e68b072892efb0bd50a04a0b2f7afb"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:415",
+      "title": "Jami at-Tirmidhi 415: twelve sunnah rak'ah daily",
+      "supports": "Umm Habibah: twelve rak'ah a day earn a house in Paradise, including two after Maghrib. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-05T02:09:50.909Z",
+      "content_sha256": "a855633cb00a2e034f56dde9b14e129d3f3d145d8e1cfef20489bf613a3cecba"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1183",
+      "title": "Sahih al-Bukhari 1183: optional prayer before Maghrib",
+      "supports": "Pray before the Maghrib prayer, said thrice; the third time: whoever wants to offer it can do so, as he did not want it taken as a tradition.",
+      "checked_at": "2026-12-05T02:09:53.278Z",
+      "content_sha256": "f676e02b6c3b20fdb0110d680eab6a8a97d682170701588ca71f62552067128e"
+    },
+    {
+      "url": "https://quran.com/4/101",
+      "title": "Quran 4:101: shortening prayer when travelling",
+      "supports": "When you travel through the land, it is permissible for you to shorten the prayer.",
+      "checked_at": "2026-12-05T02:09:55.441Z",
+      "content_sha256": "1ead3a0f1978618d18d53a5ff758998760574c774c7af5379762cb7ea31a9aaa"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1091",
+      "title": "Sahih al-Bukhari 1091: Maghrib three rak'at on a journey",
+      "supports": "Ibn Umar: on a journey the Prophet delayed Maghrib, offered three rak'at, then after a short while Isha with two rak'at; he combined them when in a hurry.",
+      "checked_at": "2026-12-05T02:09:52.869Z",
+      "content_sha256": "63162616409a198a8538d96c1985c70aaa2a70ce4d1ab62e1f2be68ce0c24c64"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/witr-salah-according-to-the-four-madhab/",
+      "title": "Darul Ifta Birmingham fatwa 01969: Witr according to the four madhabs",
+      "supports": "Witr salah is like the three rakaats of Maghrib: one sits for tashahhud after two rakaats and stands up for the third.",
+      "checked_at": "2026-12-05T02:10:57.208Z",
+      "content_sha256": "23a89600d6665ab4b41300066875633b255e1a48aa9bdf5d8565c86b02def106"
+    },
+    {
+      "url": "https://sunnah.com/muslim:612a",
+      "title": "Sahih Muslim 612a: times of the five prayers",
+      "supports": "When you pray Maghrib, its time is until the twilight has disappeared.",
+      "checked_at": "2026-12-05T02:10:30.868Z",
+      "content_sha256": "401e4c4bd87ef119ab6ba6ca91135eafbb143b1da5329842117015f94826c26e"
+    },
+    {
+      "url": "https://sunnah.com/nasai:522",
+      "title": "Sunan an-Nasa'i 522: the end of the time for Maghrib",
+      "supports": "The time for Maghrib is until the twilight disappears. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-05T02:10:30.319Z",
+      "content_sha256": "2f0581987ccecb8e335c17e45881c888c11e87a86b323d668865144cd4f78e33"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Update rewrites the body around the assigned question (how many rakats in Maghrib), preserving title, date, author and hero. Three fard and no shortening on a journey are sourced to Bukhari 1091; the middle tashahhud pattern to Darul Ifta Birmingham fatwa 01969; two sunnah after to Bukhari 1180 and Tirmidhi 415; optional prayer before to Bukhari 1183; time to Muslim 612a and Nasa'i 522. The previous unsourced four-madhab twilight table and aloud/silent recitation claims were removed rather than carried forward; recitation detail is deferred to the beginners guide and travel distances to the travel guide. The 4:05 pm worked example is illustrative. Captures fetched this run.",
+    "claim_checks": [
+      {
+        "claim": "On a journey the Prophet prayed Maghrib as three rakats and Isha as two, combining them when in a hurry.",
+        "source_url": "https://sunnah.com/bukhari:1091",
+        "explanation": "Captured text: delay the Maghrib prayer and then offer three rak'at ... Isha prayer when he would offer two rak'at.",
+        "supported": true
+      },
+      {
+        "claim": "The Quran permits travellers to shorten the prayer.",
+        "source_url": "https://quran.com/4/101",
+        "explanation": "Captured translation states it is permissible to shorten the prayer when travelling.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet regularly prayed two rakats after Maghrib in his house.",
+        "source_url": "https://sunnah.com/bukhari:1180",
+        "explanation": "Captured text: two Rakat after Maghrib prayer in his house.",
+        "supported": true
+      },
+      {
+        "claim": "The twelve daily sunnah rakats include two after Maghrib.",
+        "source_url": "https://sunnah.com/tirmidhi:415",
+        "explanation": "Captured list includes two Rak'ah after Maghrib; graded Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "Prayer before Maghrib is optional, for whoever wants it, not a fixed tradition.",
+        "source_url": "https://sunnah.com/bukhari:1183",
+        "explanation": "Quoted wording matches the captured translation.",
+        "supported": true
+      },
+      {
+        "claim": "Witr is like the three rakats of Maghrib, sitting after two and standing for the third.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/witr-salah-according-to-the-four-madhab/",
+        "explanation": "Captured fatwa: the Witr salah is like the three rakaats of Maghrib, therefore the same way one sits for tashuud after two rakaats and stands up for the third.",
+        "supported": true
+      },
+      {
+        "claim": "Maghrib's time is until the twilight has disappeared.",
+        "source_url": "https://sunnah.com/muslim:612a",
+        "explanation": "Quoted wording matches the captured translation.",
+        "supported": true
+      },
+      {
+        "claim": "The time for Maghrib is until the twilight disappears.",
+        "source_url": "https://sunnah.com/nasai:522",
+        "explanation": "Quoted wording matches the captured translation; graded Sahih (Darussalam).",
+        "supported": true
+      }
+    ],
+    "article_sha256": "3873bea6804cdedf8620e99572e6bf6cceec273767dc6ce07bd72cb3d581ec0a"
+  },
+  "prepared_at": "2026-12-05T02:13:26.993Z",
+  "state": "awaiting_release"
+}
