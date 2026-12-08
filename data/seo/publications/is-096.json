@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "id": "is-096",
+  "action": "update_article",
+  "target_path": "/blog/how-to-pray-asr",
+  "source_file": "data/blog/en/how-to-pray-asr.mdx",
+  "assignment_sha256": "d67d3c05678abfd320aca53d3d47918b5fefb52e86314013e21694310441fd40",
+  "baseline_sha256": "479e108aae370b1587966313d958db998c1b82be7136eded0ffb2d784a7c65c1",
+  "content_sha256": "5afaa034eaae10c0f1072e61bcdde2a5bbf11b12aa36d3e5374e9523f87894d3",
+  "marker": "ad6837e448b1edc7039a701b",
+  "sources": [
+    {
+      "url": "https://sunnah.com/muslim:687b",
+      "title": "Sahih Muslim 687b: two rak'ahs for the traveller, four for the resident",
+      "supports": "Ibn Abbas: the prayer was prescribed as two rak'ahs for the traveller, four for the resident, and one in danger.",
+      "checked_at": "2026-12-08T02:08:12.256Z",
+      "content_sha256": "70af66cd6971192c52e62352f35c02977100491e72e673d7bb42a44b3e5b9404"
+    },
+    {
+      "url": "https://sunnah.com/muslim:690a",
+      "title": "Sahih Muslim 690a: afternoon prayer two rak'ahs at Dhu'l-Hulaifa",
+      "supports": "Anas: the Prophet prayed four rak'ahs in the noon prayer at Medina and two rak'ahs in the afternoon prayer at Dhu'l-Hulaifa.",
+      "checked_at": "2026-12-08T02:08:18.506Z",
+      "content_sha256": "07a43bfd22c5f6513b73041cb2e8f42e1c6d4f45a2c83cc60f01d6ccd3bcf245"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1089",
+      "title": "Sahih al-Bukhari 1089: shortening after leaving Medina",
+      "supports": "Anas offered four rak'at of Zuhr with the Prophet at Medina and two rak'at at Dhul-Hulaifa (i.e. shortened the Asr prayer).",
+      "checked_at": "2026-12-08T02:08:18.311Z",
+      "content_sha256": "8638f7eb89e56613737551a839ab0a6efa0a17db7395ff1cc287ff72e6272232"
+    },
+    {
+      "url": "https://quran.com/4/101",
+      "title": "Quran 4:101: shortening prayer when travelling",
+      "supports": "When you travel through the land, it is permissible for you to shorten the prayer.",
+      "checked_at": "2026-12-08T02:08:13.943Z",
+      "content_sha256": "e45759c120aa308699a2758e6a77b73e454909d25f8428e0ec7bb0e5d86dded1"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:430",
+      "title": "Jami at-Tirmidhi 430: four before Asr",
+      "supports": "May Allah have mercy upon a man who prays four before Al-Asr. Graded Hasan (Darussalam).",
+      "checked_at": "2026-12-08T02:08:14.527Z",
+      "content_sha256": "d9544b3e03a283428eddcebe5663491e5c1c2868bcd23097489e5d3500246ed2"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1271",
+      "title": "Sunan Abi Dawud 1271: four rak'ahs before the afternoon prayer",
+      "supports": "May Allah show mercy to a man who prays four rak'ahs before the afternoon prayer. Graded Hasan (Al-Albani).",
+      "checked_at": "2026-12-08T02:08:14.733Z",
+      "content_sha256": "94882cb7526dcd88ed2237481cf544ec24d36ba022679f0b5ff3710affb931c5"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1180",
+      "title": "Sahih al-Bukhari 1180: ten regular voluntary rak'at",
+      "supports": "Ibn Umar remembered ten rak'at: two before and two after Zuhr, two after Maghrib, two after Isha, two before Fajr. Asr is not listed.",
+      "checked_at": "2026-12-08T06:09:04.252Z",
+      "content_sha256": "af9906dde4de3931435fc9b76f99c1e915a57b15eda03e49e90c49162f531928"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:586",
+      "title": "Sahih al-Bukhari 586: no prayer after Asr till sunset",
+      "supports": "There is no prayer after the morning prayer till the sun rises, and no prayer after the Asr prayer till the sun sets.",
+      "checked_at": "2026-12-08T02:08:15.163Z",
+      "content_sha256": "92fccbfcc999db0ceaf224b5b6bb35c1ccb8e8e73745304bffdaae6ea07f84c9"
+    },
+    {
+      "url": "https://sunnah.com/muslim:827",
+      "title": "Sahih Muslim 827: times when prayer is forbidden",
+      "supports": "Abu Sa'id al-Khudri: no prayer is valid after the Asr prayer till the sun sets.",
+      "checked_at": "2026-12-08T02:08:15.550Z",
+      "content_sha256": "7398046502644ecda437fa4c2e2b2c256c4895801750786890573a68042e738f"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1224",
+      "title": "Sahih al-Bukhari 1224: standing after two rak'at without sitting",
+      "supports": "The Prophet got up after two rak'at without sitting and performed two prostrations before the taslim.",
+      "checked_at": "2026-12-08T02:08:18.928Z",
+      "content_sha256": "72bd3cbaa30f655ea89c37c72734d92410e1ded264a0d463b166e0a0117161c3"
+    },
+    {
+      "url": "https://sunnah.com/nasai:502",
+      "title": "Sunan an-Nasa'i 502: Jibril teaching the prayer times",
+      "supports": "Jibril prayed Asr when the shadow of a thing was equal to its height, and the next day when it was twice its height. Graded Hasan (Darussalam).",
+      "checked_at": "2026-12-08T06:09:04.983Z",
+      "content_sha256": "aa88bba96cb2b0d0fe8db4f2795b4a04193f726eae02d688b809ac7f2af3ad93"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/asr-time/",
+      "title": "Darul Ifta Birmingham fatwa 07927: Asr timings",
+      "supports": "Two Hanafi opinions on the start of Asr; official fatwa on Abu Hanifah's mithl al-thani; praying at mithl al-awwal is permissible per Abu Yusuf and Muhammad.",
+      "checked_at": "2026-12-08T06:09:01.607Z",
+      "content_sha256": "fe7874b82e6766084e4b9c276665090d9c6896097527a9e2f032c52c5340b9f6"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/asr-salah-being-prayed-earlier-than-mithl-thaani/",
+      "title": "Darul Ifta Birmingham fatwa 04027: Asr earlier than mithl thaani",
+      "supports": "The relied upon Hanafi opinion is that Asr is prayed in mithl al-thani; one who follows it should do so consistently.",
+      "checked_at": "2026-12-08T06:09:03.034Z",
+      "content_sha256": "319a7fda28940d9c10f84f30918ee9c90167ff136033ffd1f6f21c3c6603e691"
+    },
+    {
+      "url": "https://sunnah.com/muslim:612a",
+      "title": "Sahih Muslim 612a: times of the five prayers",
+      "supports": "When you pray Asr, its time is until the sun turns yellow.",
+      "checked_at": "2026-12-08T02:08:16.277Z",
+      "content_sha256": "53f593ba13655e279be78e1370019eff65bb4af386ae91ed414308e812de8145"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:579",
+      "title": "Sahih al-Bukhari 579: catching one rak'a before sunset",
+      "supports": "Whoever could get one rak'a of the Asr prayer before sunset has got the Asr prayer.",
+      "checked_at": "2026-12-08T02:08:15.889Z",
+      "content_sha256": "450119357a941ad5171d249ba663a4ca2f9001c95aee7d56181fb9e37084a35c"
+    },
+    {
+      "url": "https://quran.com/2/238",
+      "title": "Quran 2:238: the middle prayer",
+      "supports": "Observe the prayers, especially the middle prayer, and stand in true devotion to Allah.",
+      "checked_at": "2026-12-08T02:08:17.818Z",
+      "content_sha256": "177dbd4a267844b0bf2b8255adbf04c6ac7847c26fe6045be31b725cd04555dd"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:2931",
+      "title": "Sahih al-Bukhari 2931: Asr missed at al-Ahzab",
+      "supports": "Ali: on the day of al-Ahzab they were busied so that they did not perform the prayer (i.e. Asr) till the sun set.",
+      "checked_at": "2026-12-08T02:08:16.629Z",
+      "content_sha256": "1f817f9fe84d2aaf5cab3d16249b98d3aacd78156c89c211f44265aa0574b149"
+    },
+    {
+      "url": "https://sunnah.com/muslim:628",
+      "title": "Sahih Muslim 628: the middle prayer is the Asr prayer",
+      "supports": "Ibn Mas'ud: They have diverted us from the middle prayer, i.e. the Asr prayer. Chapter: evidence for those who say the middle prayer is Asr.",
+      "checked_at": "2026-12-08T06:09:03.731Z",
+      "content_sha256": "be39f4cd32400ad0dcfc1ba6febdc847ebdc6fcf343eb0cd6aa5ea72662041f8"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:552",
+      "title": "Sahih al-Bukhari 552: missing the Asr prayer",
+      "supports": "Whoever misses the Asr prayer (intentionally), it is as if he lost his family and property.",
+      "checked_at": "2026-12-08T02:08:20.170Z",
+      "content_sha256": "34dcfcd205891f3f1f40c826bad7a2d436fea39b2b0c6c3dc6ab6b0e8fdb5154"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:574",
+      "title": "Sahih al-Bukhari 574: the two cool prayers",
+      "supports": "Whoever prays the two cool prayers (Asr and Fajr) will go to Paradise.",
+      "checked_at": "2026-12-08T06:08:33.415Z",
+      "content_sha256": "1e9bb196cc155d864a1ee87906c9d3b040b206d65b184e674dcad62291986f20"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Update rewrites the body around the assigned question (how many rakats in Asr), preserving title, date, author and hero. Four fard for a resident and two for a traveller rest on Muslim 687b, 690a and Bukhari 1089; four recommended before on Tirmidhi 430 and Abu Dawud 1271; nothing after on Bukhari 586 and Muslim 827. Corrections to the previous version: the middle-prayer wording was attributed to Bukhari 2931, whose captured text does not contain it, and is now attributed to Muslim 628; the Bukhari 553 claim was removed because that page returned HTTP 403 and was never read; the Hanafi start time was described as a minority view but Darul Ifta Birmingham states it is the school's official fatwa; the unsourced four-madhab table and silent-recitation claims were removed. The 2:10 pm example is illustrative. Captures fetched 8 December 2026.",
+    "claim_checks": [
+      {
+        "claim": "The prayer was prescribed as two rak'ahs for the traveller and four for the resident.",
+        "source_url": "https://sunnah.com/muslim:687b",
+        "explanation": "Captured text: prescribed the prayer ... as two rak'ahs for the traveller, four for the resident, and one in danger.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet prayed two rak'ahs of the afternoon prayer at Dhu'l-Hulaifa after four of the noon prayer in Medina.",
+        "source_url": "https://sunnah.com/muslim:690a",
+        "explanation": "Captured text: four rak'ahs in the noon prayer while at Medina, but he offered two rak'ahs in the afternoon prayer at Dhu'l-Hulaifa.",
+        "supported": true
+      },
+      {
+        "claim": "Four voluntary rakats before Asr are encouraged by a hasan hadith.",
+        "source_url": "https://sunnah.com/tirmidhi:430",
+        "explanation": "Captured text: May Allah have mercy upon a man who prays four before Al-Asr. Grade: Hasan (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "Ibn Umar's ten regular rakats do not include any attached to Asr.",
+        "source_url": "https://sunnah.com/bukhari:1180",
+        "explanation": "Captured list names two before and after Zuhr, two after Maghrib, two after Isha and two before Fajr only; Asr is absent.",
+        "supported": true
+      },
+      {
+        "claim": "There is no prayer after the Asr prayer until the sun sets.",
+        "source_url": "https://sunnah.com/bukhari:586",
+        "explanation": "Captured text: there is no prayer after the Asr prayer till the sun sets.",
+        "supported": true
+      },
+      {
+        "claim": "Jibril prayed Asr at one shadow length on the first day and at twice the height on the second.",
+        "source_url": "https://sunnah.com/nasai:502",
+        "explanation": "Captured text: shadow of a thing was equal to its height ... then equal to twice its height ... The prayer is between the times.",
+        "supported": true
+      },
+      {
+        "claim": "The Hanafi official fatwa is that Asr begins at the second shadow length, while praying at the first is permissible following Abu Yusuf and Muhammad.",
+        "source_url": "https://daruliftabirmingham.co.uk/asr-time/",
+        "explanation": "Captured text: official fatwa of the school is on the opinion of Imam Abu Hanifah ... it will be permissible to pray the Asr salah at mithl al-awwal.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet said the Muslims were diverted from the middle prayer, explained as the Asr prayer.",
+        "source_url": "https://sunnah.com/muslim:628",
+        "explanation": "Captured text: They have diverted us from (offering) the middle prayer. i. e. the Asr prayer; chapter heading on evidence that the middle prayer is Asr.",
+        "supported": true
+      },
+      {
+        "claim": "Asr time is until the sun turns yellow, and one rakat before sunset catches the prayer.",
+        "source_url": "https://sunnah.com/bukhari:579",
+        "explanation": "Captured text: whoever could get one rak'a of the Asr prayer before sunset, he has got the Asr prayer.",
+        "supported": true
+      },
+      {
+        "claim": "Standing after two rakats without sitting was followed by two prostrations before the salam.",
+        "source_url": "https://sunnah.com/bukhari:1224",
+        "explanation": "Captured text: offered two rak'at and got up without sitting ... said Takbir before Taslim and performed two prostrations while sitting.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "73cdd939ae6a797f8a5da2ddf90caab994220e81c02578282dad1114d64a74d3"
+  },
+  "prepared_at": "2026-12-08T06:12:00.641Z",
+  "state": "awaiting_release"
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "id": "is-097",
+  "action": "update_article",
+  "target_path": "/blog/how-to-pray-dhuhr",
+  "source_file": "data/blog/en/how-to-pray-dhuhr.mdx",
+  "assignment_sha256": "ac6e62d02f9d22b2441675d2c9f3c5b7d72a6151a4e2d4eefa01552ef87fada5",
+  "baseline_sha256": "2a22376f4795f4d1a6e2bd69dd8e48a4bb0fbd60542c81de3dc39e3d50546c9b",
+  "content_sha256": "ec2d34aeea5f7662401e2c33b236ecb083159821fe12fec491a02986978f0b40",
+  "marker": "5a6fb48715e14399e58c4c04",
+  "sources": [
+    {
+      "url": "https://sunnah.com/muslim:687b",
+      "title": "Sahih Muslim 687b: two rak'ahs for the traveller, four for the resident",
+      "supports": "Ibn Abbas: the prayer was prescribed as two rak'ahs for the traveller, four for the resident, and one in danger.",
+      "checked_at": "2026-12-08T02:08:12.256Z",
+      "content_sha256": "70af66cd6971192c52e62352f35c02977100491e72e673d7bb42a44b3e5b9404"
+    },
+    {
+      "url": "https://sunnah.com/muslim:690a",
+      "title": "Sahih Muslim 690a: four rak'ahs of the noon prayer at Medina",
+      "supports": "Anas: the Prophet said four rak'ahs in the noon prayer while at Medina and two rak'ahs in the afternoon prayer at Dhu'l-Hulaifa.",
+      "checked_at": "2026-12-08T06:12:22.672Z",
+      "content_sha256": "edf1ea2b2c7d6062dc794ea1d473c2523529d6021f91db963d13c191b543ef85"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1182",
+      "title": "Sahih al-Bukhari 1182: four rak'at before Zuhr",
+      "supports": "Aisha: the Prophet never missed four rak'at before the Zuhr prayer and two rak'at before the Fajr prayer.",
+      "checked_at": "2026-12-08T06:12:26.133Z",
+      "content_sha256": "99019e9cd79925d42fdb2f8dac7ca418f7d8a50a1e9c49338a053217d2d5d9f5"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1180",
+      "title": "Sahih al-Bukhari 1180: ten regular voluntary rak'at",
+      "supports": "Ibn Umar remembered ten rak'at including two before the Zuhr prayer and two after it.",
+      "checked_at": "2026-12-08T06:12:24.738Z",
+      "content_sha256": "4910b2fee5379d8e3a0a877bd2bc971e0fe2f634fa9af7fce68cf6b811610f6f"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/should-a-musalli-commence-his-zuhr-four-rakat-sunnah-muakkadah-or-should-he-join-the-congregation/",
+      "title": "Darul Ifta Birmingham fatwa 05013: the four sunnah muakkadah before Zuhr",
+      "supports": "Refers to the four Sunnah Muakkadah of Zuhr; one who joins the congregation makes them up after the fard before the two rakats sunnah.",
+      "checked_at": "2026-12-08T06:12:43.860Z",
+      "content_sha256": "837e35a73538bf340c229925e4c56b38918cc901af2f4fad9301aac690455dd3"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:415",
+      "title": "Jami at-Tirmidhi 415: twelve sunnah rak'ah daily",
+      "supports": "Umm Habibah: twelve rak'ah a day earn a house in Paradise, four before Zuhr and two after it. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-08T06:12:25.545Z",
+      "content_sha256": "fe501dcea9a491faf8418b6b7af1dafe460b0cd3bedc63d772a1b642730c2f92"
+    },
+    {
+      "url": "https://sunnah.com/muslim:728a",
+      "title": "Sahih Muslim 728a: twelve rak'ahs in a day and a night",
+      "supports": "A house will be built in Paradise for anyone who prays twelve rak'ahs in a day and a night.",
+      "checked_at": "2026-12-08T06:12:25.801Z",
+      "content_sha256": "08cc87fb2e0883537ec87389bfaa6decec770292fcebc4599e4d1e589074da63"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:428",
+      "title": "Jami at-Tirmidhi 428: four before Zuhr and four after",
+      "supports": "Whoever maintains four rak'ah before Zuhr and four after it, Allah makes him prohibited for the Fire. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-08T06:12:28.605Z",
+      "content_sha256": "f4f1539a2f1c74248777e210337b6eb6e9142bccad19d0e286ee25fab22503a5"
+    },
+    {
+      "url": "https://quran.com/4/101",
+      "title": "Quran 4:101: shortening prayer when travelling",
+      "supports": "When you travel through the land, it is permissible for you to shorten the prayer.",
+      "checked_at": "2026-12-08T06:12:24.539Z",
+      "content_sha256": "4159522d30aa0c72292ccc935bca0f2f6cccfe02c153bc528e15c11c4938a017"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/praying-zuhr-along-with-the-jummah-salah-on-friday/",
+      "title": "Darul Ifta Birmingham fatwa 01451: Zuhr and Jumuah on Friday",
+      "supports": "The Jummah Salah is a substitute for the Zuhr Salah on Friday; there is no need to pray Zuhr on Friday.",
+      "checked_at": "2026-12-08T06:12:45.195Z",
+      "content_sha256": "12f9d3e55c21ca920323e6a580e7c1226a93a7f8259b692af4b0e0db42980d76"
+    },
+    {
+      "url": "https://sunnah.com/nasai:1420",
+      "title": "Sunan an-Nasa'i 1420: number of rak'ahs in Jumu'ah",
+      "supports": "Umar: Jumu'ah prayer is two rak'ahs, and the prayer when travelling is two rak'ahs. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-08T06:12:29.060Z",
+      "content_sha256": "e1efe456f78aca45483eb4ce13ed1be465772bab700ca008e454ec3c2885f6db"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1224",
+      "title": "Sahih al-Bukhari 1224: standing after two rak'at without sitting",
+      "supports": "The Prophet got up after two rak'at without sitting and performed two prostrations before the taslim.",
+      "checked_at": "2026-12-08T06:12:28.240Z",
+      "content_sha256": "71585e3c99cac70628eeac2b33b2440caeae67da76c04eb123b0ca9eda70b690"
+    },
+    {
+      "url": "https://quran.com/17/78",
+      "title": "Quran 17:78: prayer from the decline of the sun",
+      "supports": "Observe the prayer from the decline of the sun until the darkness of the night and the dawn prayer.",
+      "checked_at": "2026-12-08T06:12:28.051Z",
+      "content_sha256": "513bdae572b423f712b7ad066d6a5b51fc318eec14ecb305f4e1141bd3e2887f"
+    },
+    {
+      "url": "https://sunnah.com/muslim:612d",
+      "title": "Sahih Muslim 612d: times of the five prayers",
+      "supports": "The time of the noon prayer is when the sun passes the meridian, as long as the time for the afternoon prayer has not come.",
+      "checked_at": "2026-12-08T06:12:26.673Z",
+      "content_sha256": "abc0638010e907c443753a5c0fe549f8aeae92d9803c42543568baa66c60394d"
+    },
+    {
+      "url": "https://sunnah.com/muslim:612a",
+      "title": "Sahih Muslim 612a: Zuhr until Asr comes",
+      "supports": "When you pray Zuhr, its time is until Asr comes.",
+      "checked_at": "2026-12-08T06:12:26.315Z",
+      "content_sha256": "ee1eb86b4a69cc1bebb40b7d68cba2658787ec2241a906ca7b82d747bf3e96ff"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/asr-time/",
+      "title": "Darul Ifta Birmingham fatwa 07927: end of Dhuhr and start of Asr",
+      "supports": "Abu Hanifah: Dhuhr ends at double shadow; Abu Yusuf and Muhammad: at one shadow length; one should pray Dhuhr in mithl al-awwal.",
+      "checked_at": "2026-12-08T06:12:29.937Z",
+      "content_sha256": "fe7874b82e6766084e4b9c276665090d9c6896097527a9e2f032c52c5340b9f6"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Update rewrites the body around the assigned question (how many rakats in Zuhr), preserving title, date, author and hero. Four fard for a resident and two for a traveller rest on Muslim 687b and 690a; the two reports on the sunnah before Zuhr on Bukhari 1182 and 1180; two after on Tirmidhi 415; four after on Tirmidhi 428; Friday on Darul Ifta Birmingham fatwa 01451 and Nasa'i 1420. Changes from the previous version: the twelve-rakat breakdown was attributed to Muslim 728, whose captured text gives no breakdown, and is now quoted from Tirmidhi 415; the unsourced four-madhab sunnah table and silent-recitation claims were removed; the statement that the first-day shadow marks the end of Zuhr for everyone was replaced by the two Hanafi positions in fatwa 07927. The 12:05 pm example is illustrative. Muslim 687b returned HTTP 403 on this afternoon's refetch, so the capture read at 02:08 UTC today is used. Captures fetched 8 December 2026.",
+    "claim_checks": [
+      {
+        "claim": "The prayer was prescribed as two rak'ahs for the traveller and four for the resident.",
+        "source_url": "https://sunnah.com/muslim:687b",
+        "explanation": "Captured text: prescribed the prayer ... as two rak'ahs for the traveller, four for the resident, and one in danger.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet prayed four rak'ahs in the noon prayer at Medina.",
+        "source_url": "https://sunnah.com/muslim:690a",
+        "explanation": "Captured text: said four rak'ahs in the noon prayer while at Medina.",
+        "supported": true
+      },
+      {
+        "claim": "Aisha said the Prophet never missed four rak'at before Zuhr.",
+        "source_url": "https://sunnah.com/bukhari:1182",
+        "explanation": "Captured text: The Prophet never missed four rak'at before the Zuhr prayer and two rak'at before the Fajr prayer.",
+        "supported": true
+      },
+      {
+        "claim": "Ibn Umar remembered two rakats before Zuhr and two after it.",
+        "source_url": "https://sunnah.com/bukhari:1180",
+        "explanation": "Captured text: ten Rakat of Nawafil from the Prophet, two Rakat before the Zuhr prayer and two after it.",
+        "supported": true
+      },
+      {
+        "claim": "Twelve daily rakats including four before Zuhr and two after earn a house in Paradise.",
+        "source_url": "https://sunnah.com/tirmidhi:415",
+        "explanation": "Captured text lists Four Rak'ah before Zuhr, two Rak'ah after it, with grade Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "Four before Zuhr and four after it are also reported.",
+        "source_url": "https://sunnah.com/tirmidhi:428",
+        "explanation": "Captured text: Whoever maintains four Rak'ah before Az-Zuhr and four after it, Allah makes him prohibited for the Fire. Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "Jumuah substitutes for Zuhr on Friday.",
+        "source_url": "https://daruliftabirmingham.co.uk/praying-zuhr-along-with-the-jummah-salah-on-friday/",
+        "explanation": "Captured answer: The Jummah Salah is a substitute for the Zuhr Salah on Friday. There is no need to pray Zuhr on Friday.",
+        "supported": true
+      },
+      {
+        "claim": "The Jumuah prayer is two rakats.",
+        "source_url": "https://sunnah.com/nasai:1420",
+        "explanation": "Captured text: Jumu'ah prayer is two rak'ahs ... and the prayer when traveling is two rak'ahs.",
+        "supported": true
+      },
+      {
+        "claim": "The Hanafi school treats four rakats before Zuhr as sunnah muakkadah, made up after the fard if missed.",
+        "source_url": "https://daruliftabirmingham.co.uk/should-a-musalli-commence-his-zuhr-four-rakat-sunnah-muakkadah-or-should-he-join-the-congregation/",
+        "explanation": "Captured answer: he will not commence his four Sunnah Muakkadah ... make up the Sunnah after the Fard prayer before the two rakats sunnah.",
+        "supported": true
+      },
+      {
+        "claim": "Abu Hanifah held Dhuhr ends at double shadow length while Abu Yusuf and Muhammad held one; pray Dhuhr within the first.",
+        "source_url": "https://daruliftabirmingham.co.uk/asr-time/",
+        "explanation": "Captured answer states both opinions and: one should pray the Dhuhr salah in mithl al-awwal.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "fbab4b27d9452bedec43e387111a74ed6c831ced63c0f7499108f36eefd35e45"
+  },
+  "prepared_at": "2026-12-08T06:13:57.912Z",
+  "state": "awaiting_release"
+}
