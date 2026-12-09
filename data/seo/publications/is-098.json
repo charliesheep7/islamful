@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "id": "is-098",
+  "action": "update_article",
+  "target_path": "/blog/how-to-pray-fajr",
+  "source_file": "data/blog/en/how-to-pray-fajr.mdx",
+  "assignment_sha256": "dfc6fc62651ae00e812d52ff547cd152916aa54cc0c4f31a80dc3128e5926d70",
+  "baseline_sha256": "94d4b10466a38ed7e06864ce1b408178674f6ce55be8060c57a6c4080954fd7d",
+  "content_sha256": "3686c13793d4341a4e7a50ea784af1aae07954dd01f7864d750618d1eb20218e",
+  "marker": "5a5363328740ee56363ac4e5",
+  "sources": [
+    {
+      "url": "https://sunnah.com/muslim:685a",
+      "title": "Sahih Muslim 685a: the prayer first prescribed as two rak'ahs",
+      "supports": "Aisha: the prayer was prescribed as two rak'ahs at home and on a journey; the travel prayer remained and an addition was made at residence.",
+      "checked_at": "2026-12-09T02:08:23.680Z",
+      "content_sha256": "ccaca55aafeccb5b044f9e606b32b2301b9aa46324b3a4d1ace3758535d9781a"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:3935",
+      "title": "Sahih al-Bukhari 3935: four rak'at enjoined after the migration",
+      "supports": "Aisha: originally two rak'at were prescribed; after the migration four were enjoined while the journey prayer remained two.",
+      "checked_at": "2026-12-09T02:09:48.749Z",
+      "content_sha256": "cb846a61639f69c4ba1a1c8b712588b883df9bb3c1ecfdd553a3833894c6c732"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1163",
+      "title": "Sahih al-Bukhari 1163: regularity in the two rak'at of Fajr",
+      "supports": "Aisha: the Prophet was never more regular in any nawafil than the two rak'at (Sunna) of the Fajr prayer.",
+      "checked_at": "2026-12-09T02:09:49.366Z",
+      "content_sha256": "df01fb70a79b25fb5d36d7e257b8bafc2453ca6d2ac0bd11b32db9fadacbaba6"
+    },
+    {
+      "url": "https://sunnah.com/muslim:725a",
+      "title": "Sahih Muslim 725a: better than this world",
+      "supports": "The two rak'ahs at dawn are better than this world and what it contains.",
+      "checked_at": "2026-12-09T02:08:26.771Z",
+      "content_sha256": "3354eb568e75bc2d3290a4e9ac98a3b2e71622edeba52690fe372f51f0c7272e"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:415",
+      "title": "Jami at-Tirmidhi 415: twelve sunnah rak'ah daily",
+      "supports": "The twelve rak'ah include two rak'ah before Fajr; graded Sahih (Darussalam).",
+      "checked_at": "2026-12-09T02:08:33.357Z",
+      "content_sha256": "11be5ec554bb0678c58d42dc28fa31c7357f00dd01d1f4031a057dd3e758779d"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1180",
+      "title": "Sahih al-Bukhari 1180: two rak'at after the adhan at dawn",
+      "supports": "Hafsa: the Prophet offered two rak'at after the call maker made the adhan and the day had dawned.",
+      "checked_at": "2026-12-09T02:08:26.207Z",
+      "content_sha256": "053f25b17a7865a674543e5c77d2b6640bc2ab8eb8d22e38b9191696a2ad8f18"
+    },
+    {
+      "url": "https://sunnah.com/muslim:724a",
+      "title": "Sahih Muslim 724a: the Fajr sunnah kept short",
+      "supports": "Aisha: the Prophet observed two rak'ahs of sunnah when he heard the adhan and shortened them.",
+      "checked_at": "2026-12-09T02:09:03.417Z",
+      "content_sha256": "32f41f68dc1426071c999665aeaa47854685b0d596b98e449204e7c18e7ae163"
+    },
+    {
+      "url": "https://sunnah.com/muslim:726",
+      "title": "Sahih Muslim 726: recitation in the Fajr sunnah",
+      "supports": "The Prophet recited Al-Kafirun and Al-Ikhlas in the two supererogatory rak'ahs of dawn.",
+      "checked_at": "2026-12-09T02:08:27.327Z",
+      "content_sha256": "36e0a42309610fd20618a105e77f1c60c37987f5f658b23ee009c85eb301a0e9"
+    },
+    {
+      "url": "https://sunnah.com/muslim:710a",
+      "title": "Sahih Muslim 710a: no prayer but the obligatory once it commences",
+      "supports": "When the prayer commences there is no prayer but the obligatory prayer.",
+      "checked_at": "2026-12-09T02:08:30.862Z",
+      "content_sha256": "2e4ff90aacbc8e114454c20592ae24276c1ae33dde872db049d152c6ba83cc18"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/?p=7990",
+      "title": "Darul Ifta Birmingham fatwa 01753: Fajr sunnah after the jamaat has started",
+      "supports": "Views of Shafi'i, Ahmad, Malik and Abu Hanifah on the Fajr sunnah when the congregation has begun; Hanafi rulings on making up the sunnah.",
+      "checked_at": "2026-12-09T02:09:21.815Z",
+      "content_sha256": "081e46833a9a3c3a15929d80be3067ecaed51750ea1df17055eab88abfc16b04"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:422",
+      "title": "Jami at-Tirmidhi 422: praying the two rak'ah after Subh",
+      "supports": "Qais prayed the two rak'ah after the fard; the Prophet said there was no harm. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-09T02:08:29.760Z",
+      "content_sha256": "166583838baddea35231ac6d2c864e4d30d65870e009c9124ab9f071d3b907cd"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:423",
+      "title": "Jami at-Tirmidhi 423: praying the two rak'ah after sunrise",
+      "supports": "Whoever did not pray the two rak'ah of Fajr should pray them after sunrise; graded Da'if (Darussalam); Tirmidhi names scholars who acted on it.",
+      "checked_at": "2026-12-09T02:08:29.194Z",
+      "content_sha256": "efb392d6b7674e9fbecdbe7cb5b00e4495c56ad5e147d7964fa4fcedf800e45f"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/?p=25711",
+      "title": "Darul Ifta Birmingham fatwa 06144: qunoot al-nazilah",
+      "supports": "In the Hanafi madhab qunoot nazilah is read specifically in Fajr; in the Shafi'i madhab it can be read in all prayers.",
+      "checked_at": "2026-12-09T02:09:23.021Z",
+      "content_sha256": "d56092a1c6f77615b1549d36ada7e91453c03c46885772cf087827fe235e0994"
+    },
+    {
+      "url": "https://quran.com/17/78",
+      "title": "Quran 17:78: the dawn prayer is witnessed",
+      "supports": "Observe the prayer ... and the dawn prayer, for certainly the dawn prayer is witnessed.",
+      "checked_at": "2026-12-09T02:08:32.804Z",
+      "content_sha256": "3a5bb4dc32070e31bbf1818ffa3720a860b2b873bd04212d83179fd534bb89b1"
+    },
+    {
+      "url": "https://sunnah.com/muslim:612a",
+      "title": "Sahih Muslim 612a: the times of the five prayers",
+      "supports": "When you pray Fajr, its time is until the first part of the sun appears.",
+      "checked_at": "2026-12-09T02:08:27.974Z",
+      "content_sha256": "ed4bbc2b3887b3579b31d226430cca3ea0d50bcd1d84f2439eb77aa9c7fa30e6"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:579",
+      "title": "Sahih al-Bukhari 579: one rak'a of Fajr before sunrise",
+      "supports": "Whoever could get one rak'a of the Fajr prayer before sunrise has got the morning prayer.",
+      "checked_at": "2026-12-09T02:09:49.915Z",
+      "content_sha256": "73ca563d6e1d1c867d9ba3e474324c7ba54dc5a97b4d29a7e0647065f55ce3da"
+    },
+    {
+      "url": "https://sunnah.com/muslim:684a",
+      "title": "Sahih Muslim 684a: praying a forgotten prayer when remembered",
+      "supports": "He who forgets the prayer should say it when he remembers it; there is no expiation except this.",
+      "checked_at": "2026-12-09T02:08:28.522Z",
+      "content_sha256": "9d54d2e3312e0dc7ec5a35c387253b36fd7ed05a2dfd18ef5a9e23ec58062ef6"
+    },
+    {
+      "url": "https://sunnah.com/muslim:657",
+      "title": "Sahih Muslim 657a: under the protection of Allah",
+      "supports": "He who prayed the morning prayer is under the protection of Allah.",
+      "checked_at": "2026-12-09T02:08:30.313Z",
+      "content_sha256": "4efcf21b4016764dd1cfc7c338ad0af6f9e74042cf400b09f6f0b321a7062631"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Update rewrites the body around the assigned question (how many rakats in Fajr), preserving title, date, author and hero. The two-sunnah evidence rests on Bukhari 1163, 1180, Muslim 725a, 724a, 726 and Tirmidhi 415; congregation and make-up differences on Muslim 710a, Tirmidhi 422/423 and Darul Ifta Birmingham fatwa 01753; qunoot on fatwa 06144; timing on Quran 17:78, Muslim 612a and Bukhari 579. No captured text states the Fajr fard count verbatim; the two fard rakats are stated as the agreed count of all schools without attributing that number to a quoted source, and Muslim 685a / Bukhari 3935 are cited only for the history of the residence addition. Changes from the previous version: removed the unsourced four-madhab qunoot and make-up table (the Hanafi make-up claim there contradicted fatwa 01753), removed an external third-party link and an off-site cross-promotion link, added the congregation/iqamah views and the da'if grading of Tirmidhi 423, and replaced the Bukhari 574 citation with captured sources. The 5:42 am timetable is illustrative. Muslim 657a's English translation adds '(in congregation)' in parentheses; it is quoted as given. Captures fetched 9 December 2026.",
+    "claim_checks": [
+      {
+        "claim": "Aisha: the prayer while travelling remained as originally prescribed and an addition was made at residence.",
+        "source_url": "https://sunnah.com/muslim:685a",
+        "explanation": "Captured text: The prayer was prescribed as two rak'ahs ... The prayer while travelling remained as it was (originally prescribed), but an addition was made in the prayer (observed) at the place of residence.",
+        "supported": true
+      },
+      {
+        "claim": "Four rakats were prescribed after the migration to Medina.",
+        "source_url": "https://sunnah.com/bukhari:3935",
+        "explanation": "Captured text: When the Prophet migrated (to Medina) four rak`at were enjoined, while the journey prayer remained unchanged.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet was never more regular in any nawafil than the two rakats of Fajr.",
+        "source_url": "https://sunnah.com/bukhari:1163",
+        "explanation": "Captured text matches the quotation verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "The two rak'ahs at dawn are better than this world and what it contains.",
+        "source_url": "https://sunnah.com/muslim:725a",
+        "explanation": "Captured text matches the quotation verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "The twelve daily sunnah rakats include two before Fajr, graded sahih by Darussalam.",
+        "source_url": "https://sunnah.com/tirmidhi:415",
+        "explanation": "Captured text: two Rak'ah before Fajr in the morning Salat; Grade: Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "Hafsa: the Prophet prayed two rakats after the adhan when the day had dawned.",
+        "source_url": "https://sunnah.com/bukhari:1180",
+        "explanation": "Captured text: used to offer two Rakat after the call maker had made the Adhan and the day had dawned.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet kept the Fajr sunnah short.",
+        "source_url": "https://sunnah.com/muslim:724a",
+        "explanation": "Captured text: used to observe two rak'ahs of Sunnah (prayer) when he heard the Adhan and shortened them.",
+        "supported": true
+      },
+      {
+        "claim": "He recited Al-Kafirun and Al-Ikhlas in the Fajr sunnah.",
+        "source_url": "https://sunnah.com/muslim:726",
+        "explanation": "Captured text: recited in the two (supererogatory) rak'ahs of the dawn: Say: O unbelievers, and Say: Allah is one.",
+        "supported": true
+      },
+      {
+        "claim": "When the prayer commences there is no prayer but the obligatory prayer.",
+        "source_url": "https://sunnah.com/muslim:710a",
+        "explanation": "Captured text matches the quotation verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "Shafi'i and Ahmad: join the congregation and pray the sunnah after the fard; Malik and Abu Hanifah: may pray the sunnah first if expecting at least one rakat; another Hanafi opinion allows it if expecting the salam, away from the congregation.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/?p=7990",
+        "explanation": "Fatwa 01753 states each of these positions with references to Dars Tirmizi and Hidayah.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafi: no make-up of the sunnah once the fard was prayed without it; make up the sunnah with a missed fard before midday.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/?p=7990",
+        "explanation": "Fatwa 01753: qadha of the Fajr sunnah along with the fardh before zawaal; no qadha of the sunnah after the fardh was read without it.",
+        "supported": true
+      },
+      {
+        "claim": "Qais prayed the sunnah after the fard and the Prophet said there was no harm; graded sahih.",
+        "source_url": "https://sunnah.com/tirmidhi:422",
+        "explanation": "Captured text: I did not perform the two Rak'ah (before) Fajr. He said: Then there is no harm. Grade: Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "The after-sunrise report is graded da'if, and at-Tirmidhi names Sufyan al-Thawri, Ibn al-Mubarak, al-Shafi'i, Ahmad and Ishaq as acting on it.",
+        "source_url": "https://sunnah.com/tirmidhi:423",
+        "explanation": "Captured text includes Grade: Da'if (Darussalam) and the Arabic naming Sufyan al-Thawri, Ibn al-Mubarak, al-Shafi'i, Ahmad and Ishaq.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafi: qunoot nazilah only in Fajr; Shafi'i: in all prayers.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/?p=25711",
+        "explanation": "Fatwa 06144: In the Hanafi Madhab, it is read specifically in Fajr Salah. According to the Shaf'ee Madhab, Qunoot Naazilah can be read in all prayers.",
+        "supported": true
+      },
+      {
+        "claim": "The dawn prayer is witnessed.",
+        "source_url": "https://quran.com/17/78",
+        "explanation": "Captured translation: for certainly the dawn prayer is witnessed.",
+        "supported": true
+      },
+      {
+        "claim": "Fajr's time lasts until the first part of the sun appears.",
+        "source_url": "https://sunnah.com/muslim:612a",
+        "explanation": "Captured text matches the quotation verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "Catching one rak'a before sunrise counts as getting the prayer.",
+        "source_url": "https://sunnah.com/bukhari:579",
+        "explanation": "Captured text matches the quotation verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "A forgotten prayer is prayed when remembered.",
+        "source_url": "https://sunnah.com/muslim:684a",
+        "explanation": "Captured text: He who forgets the prayer should say it when he remembers it.",
+        "supported": true
+      },
+      {
+        "claim": "Whoever prays the morning prayer is under the protection of Allah.",
+        "source_url": "https://sunnah.com/muslim:657",
+        "explanation": "Captured text: He who prayed the morning prayer (in congregation) he is in fact under the protection of Allah.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "c44ccc03e7d51e9ed7743c4a91f74c7988ef95b3e5efb83d80db5cc84470cd40"
+  },
+  "prepared_at": "2026-12-09T02:13:00.864Z",
+  "state": "awaiting_release"
+}

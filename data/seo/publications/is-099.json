@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "id": "is-099",
+  "action": "update_article",
+  "target_path": "/blog/how-to-pray-eid-salah",
+  "source_file": "data/blog/en/how-to-pray-eid-salah.mdx",
+  "assignment_sha256": "7ff4aa9d02fd7f552be21a309dfa4d70044761537aa7424ca680dc1d32aaaab4",
+  "baseline_sha256": "0007e793fe96334c9f87219a01fc4bbf6f726f2369471d547edba1ed29283be9",
+  "content_sha256": "51ed36861ffa03a1d1be3594ed8eec9309fde231723b686a0d55d42544542a41",
+  "marker": "59890e24d47ea8ba50cc7d1f",
+  "sources": [
+    {
+      "url": "https://sunnah.com/nasai:1566",
+      "title": "Sunan an-Nasa'i 1566: the Eid prayers are two rak'ahs",
+      "supports": "Umar: the prayer of Al-Adha is two rak'ahs, the prayer of Al-Fitr is two rak'ahs, complete and not shortened. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-09T02:13:27.858Z",
+      "content_sha256": "d8a454e92d34dd1e82c99e88e89b999c8d391b868963980f07a2c53f5eb5951f"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:964",
+      "title": "Sahih al-Bukhari 964: two rak'at with nothing before or after",
+      "supports": "Ibn Abbas: the Prophet offered a two rak'at prayer on Eid al-Fitr and did not pray before or after it.",
+      "checked_at": "2026-12-09T02:13:26.952Z",
+      "content_sha256": "b533b4753046b2f6e46d2f498c10afed8020de3baee3e9ced8ad166fa00885ab"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/will-jumuah-salah-be-necessary-if-eid-falls-on-a-friday/",
+      "title": "Darul Ifta Birmingham fatwa 09214: Jumuah when Eid falls on a Friday",
+      "supports": "Confirms that Jumuah is fard and Eid is wajib, and that both are performed when Eid falls on a Friday.",
+      "checked_at": "2026-12-09T02:14:05.979Z",
+      "content_sha256": "42b32db8bb35d744d32cb6f209f7f64471cad87d5725356465b0f59d3b4a10c0"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:971",
+      "title": "Sahih al-Bukhari 971: women and girls brought out on Eid",
+      "supports": "Umm Atiya: we were ordered to come out on the Day of Eid, bringing virgin girls and menstruating women to say takbir with the people.",
+      "checked_at": "2026-12-09T02:13:30.097Z",
+      "content_sha256": "c9cb3b880a46d5f58801d9e2b8c6eeb1c207ec6f372a5c3eee2002fcfafda04c"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/?p=7483",
+      "title": "Darul Ifta Birmingham fatwa 01581: the extra takbeers of Eid salah",
+      "supports": "Malik: six and five; Shafi'i and Ahmad: seven and five; Abu Hanifah: three at the start of the first rakat and three at the end of the second; Hanafi evidence.",
+      "checked_at": "2026-12-09T02:13:36.537Z",
+      "content_sha256": "814bd8ebb31f90ae9a8774246d3de50438dd5603449dc9b52182626c02172f78"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1149",
+      "title": "Sunan Abi Dawud 1149: seven and five takbirs",
+      "supports": "Aisha: the Prophet would say the takbir seven times in the first rak'ah and five in the second on both Eids. Graded Sahih (al-Albani).",
+      "checked_at": "2026-12-09T02:13:19.876Z",
+      "content_sha256": "f84c9600ad1268c2d634c2a626f11e017517cfcb53246c7ec8eecfbcd658080a"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:536",
+      "title": "Jami at-Tirmidhi 536: takbirs before the recitation",
+      "supports": "Seven takbirs before the recitation in the first rak'ah and five before the recitation in the last. Graded Hasan (Darussalam).",
+      "checked_at": "2026-12-09T02:13:22.957Z",
+      "content_sha256": "fbe1e3923741b2e1b5a7adff3c3a07eeb2ec64a22e3e11bc65de8c9c48d6a359"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1153",
+      "title": "Sunan Abi Dawud 1153: four takbirs as at funerals",
+      "supports": "Abu Musa: the Prophet uttered takbir four times as he did at funerals; Hudhaifah confirmed. Graded Hasan Sahih (al-Albani).",
+      "checked_at": "2026-12-09T02:13:21.654Z",
+      "content_sha256": "658cf487b976ea7d59a7a79eea39de2c34ef56c96850f80618176003549a8f2d"
+    },
+    {
+      "url": "https://sunnah.com/muslim:878a",
+      "title": "Sahih Muslim 878a: Al-A'la and Al-Ghashiyah on the two Eids",
+      "supports": "The Prophet recited Al-A'la and Al-Ghashiyah on the two Eids and in the Friday prayer.",
+      "checked_at": "2026-12-09T02:13:26.320Z",
+      "content_sha256": "44c8f46b158c6f21724cbcfe106dc315dc5eee92094a1d82f4186fa0081b1eea"
+    },
+    {
+      "url": "https://sunnah.com/muslim:891",
+      "title": "Sahih Muslim 891a: Qaf and Al-Qamar on the Eids",
+      "supports": "Abu Waqid: the Prophet recited Qaf and Al-Qamar on Eid al-Adha and Eid al-Fitr.",
+      "checked_at": "2026-12-09T02:13:25.689Z",
+      "content_sha256": "94fbee8581ba9e6896a55209d43bec36d5c1173b1d61c187d91596cccfa8b101"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:956",
+      "title": "Sahih al-Bukhari 956: prayer first, then the khutbah",
+      "supports": "Abu Sa'id: on both Eids the first thing was the prayer, then he stood before the seated people and preached.",
+      "checked_at": "2026-12-09T02:13:19.199Z",
+      "content_sha256": "6845c02d0df7832440deba636269c1fa1c1353a1ce0b4a5db0b75559451c4119"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:953",
+      "title": "Sahih al-Bukhari 953: dates before Eid al-Fitr",
+      "supports": "Anas: the Prophet never went out on Eid al-Fitr until he had eaten dates, and he ate an odd number.",
+      "checked_at": "2026-12-09T02:13:23.574Z",
+      "content_sha256": "6feecb93134c031238d8dd68534eaad82935ff89dfabed0b2aa1471a272bd1bf"
+    },
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/6538/the-ruling-for-reciting-the-takbirs-during-the-%E2%80%98eid-prayer",
+      "title": "Dar al-Ifta fatwa 6538: the takbirs of Eid",
+      "supports": "The wording God is great ... and to God belongs all praise was mentioned by many companions and followers; no single litany is required.",
+      "checked_at": "2026-12-09T02:14:07.014Z",
+      "content_sha256": "b3c9457b9b4dcc8b074e7aaf6f33aa7ab7fd21d1dab1ece5dee68d1ffb37cc89"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:986",
+      "title": "Sahih al-Bukhari 986: returning by a different way",
+      "supports": "Jabir: on the Day of Eid the Prophet returned through a way different from that by which he went.",
+      "checked_at": "2026-12-09T02:13:24.188Z",
+      "content_sha256": "4e1dcd44bc3132b82cb02d07d182f8ef2edfac72fa7b463f1f8ec3b205952f79"
+    },
+    {
+      "url": "https://quran.com/108/2",
+      "title": "Quran 108:2: pray and sacrifice",
+      "supports": "So pray and sacrifice to your Lord alone.",
+      "checked_at": "2026-12-09T02:13:29.497Z",
+      "content_sha256": "19421904947b36735291ca1a48b5f2714255ac461f532f744fed45e614576fa2"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/?p=30720",
+      "title": "Darul Ifta Birmingham fatwa 07128: takbeer of tashreeq after Eid salah",
+      "supports": "The takbeer of tashreeq is wajib after every salah from Fajr on 9 Dhul Hijjah to Asr on the 13th, including the Eid salah.",
+      "checked_at": "2026-12-09T02:13:38.225Z",
+      "content_sha256": "47d38b7c9186008a8aec10c065e61d0bc6a2550f26fd972e2bedd487ee271fea"
+    },
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/1402/the-ruling-for-friday-prayer-when-the-eid-falls-on-a-friday",
+      "title": "Dar al-Ifta fatwa 1401: Friday prayer when Eid falls on a Friday",
+      "supports": "Hanafis and Malikis: Friday prayer not waived; Ahmad and one opinion of al-Shafi'i: waived for those who prayed Eid provided they pray Zuhr; a legitimate scholarly debate.",
+      "checked_at": "2026-12-09T02:14:04.884Z",
+      "content_sha256": "971223482282e3861a455231f1744c2ce061e98f38a35927ec2126dbc49274bc"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Update rewrites the body around the three assigned questions (how to pray Eid salah, is it fard, how many takbeers), preserving title, date, author and hero. Two rakats rest on Nasa'i 1566 and Bukhari 964; the ruling on Darul Ifta Birmingham fatwa 09214 (Hanafi wajib), with other schools explicitly not characterised because no approved-source capture states them; takbeer counts for all four schools on fatwa 01581, with hadith evidence from Abu Dawud 1149, 1153 and Tirmidhi 536; recitation on Muslim 878a and 891a; khutbah order on Bukhari 956; Friday overlap on Dar al-Ifta fatwa 1401 and Darul Ifta Birmingham 09214. The Hanafi hand-raising steps and the 'three extra = four minus one' explanation describe the standard Hanafi method consistent with fatwa 01581 and Abu Dawud 1153. Changes from the previous version: removed the unsourced claims that the seven/five count excludes the normal takbirs (not in Abu Dawud 1149's captured text), the precise 15-20 minute start time, the Maliki/Hanbali obligation labels and the claim that a missed Eid can be prayed at home; Bukhari 958 returned HTTP 403 so Bukhari 956 is cited instead. The Dar al-Ifta Friday fatwa URL carries id 1402 while the page labels itself 1401; the label shown on the page is used. The 7:10 am timings are illustrative. Captures fetched 9 December 2026.",
+    "claim_checks": [
+      {
+        "claim": "The prayer of Al-Adha and of Al-Fitr is two rak'ahs, complete and not shortened.",
+        "source_url": "https://sunnah.com/nasai:1566",
+        "explanation": "Captured text: The prayer of Al-Adha is two rak'ahs, the prayer of Al-Fitr is two rak'ahs ... complete and not shortened, upon the tongue of the Prophet. Grade: Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet prayed two rakats on Eid al-Fitr and nothing before or after.",
+        "source_url": "https://sunnah.com/bukhari:964",
+        "explanation": "Captured text matches the quotation verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "In the Hanafi school Eid is wajib and Jumuah fard; both are prayed when Eid is on a Friday.",
+        "source_url": "https://daruliftabirmingham.co.uk/will-jumuah-salah-be-necessary-if-eid-falls-on-a-friday/",
+        "explanation": "Fatwa 09214: question states Jumuah is Fardh & Eid is wajib; answer: Correct. Eid and Jumu'ah occur at different times.",
+        "supported": true
+      },
+      {
+        "claim": "Women, girls and menstruating women were ordered to come out on Eid and say takbir.",
+        "source_url": "https://sunnah.com/bukhari:971",
+        "explanation": "Captured text matches the quotation verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "Takbeer counts: Shafi'i and Ahmad 7 and 5, Malik 6 and 5, Abu Hanifah 3 at the start of the first rakat and 3 at the end of the second.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/?p=7483",
+        "explanation": "Fatwa 01581 states each count and placement, and cites Abu Musa's report and the practice of Ibn Abbas, Mughirah bin Shubah and Ibn Masood.",
+        "supported": true
+      },
+      {
+        "claim": "Aisha: seven takbirs in the first rak'ah and five in the second on both Eids, graded sahih by al-Albani.",
+        "source_url": "https://sunnah.com/abudawud:1149",
+        "explanation": "Captured text: would say the takbir ... seven times in the first rak'ah and five times in the second rak'ah; Grade: Sahih (Al-Albani).",
+        "supported": true
+      },
+      {
+        "claim": "Seven before the recitation in the first and five before the recitation in the last; graded hasan.",
+        "source_url": "https://sunnah.com/tirmidhi:536",
+        "explanation": "Captured text: said the Takbir in the first (Rak'ah) sever (times) before the recitation, and in the last, five (times) before the recitation; Grade: Hasan (Darussalam). The article corrects the source typo sever to seven.",
+        "supported": true
+      },
+      {
+        "claim": "Abu Musa: four takbirs as at funerals, confirmed by Hudhaifah; graded hasan sahih.",
+        "source_url": "https://sunnah.com/abudawud:1153",
+        "explanation": "Captured text: He uttered takbir four times as he did at funerals. Hudhaifah said: He is correct. Grade: Hasan Sahih (Al-Albani).",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet recited Al-A'la and Al-Ghashiyah on the two Eids.",
+        "source_url": "https://sunnah.com/muslim:878a",
+        "explanation": "Captured text matches the quoted surah descriptions verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "He recited Qaf and Al-Qamar on the Eids.",
+        "source_url": "https://sunnah.com/muslim:891",
+        "explanation": "Captured text: He used to recite in them: Qaf. By the Glorious Qur'an, The Hour drew near.",
+        "supported": true
+      },
+      {
+        "claim": "On Eid the prayer came first, then he preached to the seated people.",
+        "source_url": "https://sunnah.com/bukhari:956",
+        "explanation": "Captured text matches the quotation verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "He ate dates, an odd number, before going out on Eid al-Fitr.",
+        "source_url": "https://sunnah.com/bukhari:953",
+        "explanation": "Captured text: never proceeded ... unless he had eaten some dates ... used to eat odd number of dates.",
+        "supported": true
+      },
+      {
+        "claim": "The common takbir wording was used by many companions and no single litany is required.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/6538/the-ruling-for-reciting-the-takbirs-during-the-%E2%80%98eid-prayer",
+        "explanation": "Fatwa 6538: the version God is great ... and to God belongs all praise was mentioned by many of the companions and their followers; no text restricts the command to a certain necessary litany.",
+        "supported": true
+      },
+      {
+        "claim": "He returned from Eid by a different way.",
+        "source_url": "https://sunnah.com/bukhari:986",
+        "explanation": "Captured text matches the quotation verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "So pray and sacrifice to your Lord alone.",
+        "source_url": "https://quran.com/108/2",
+        "explanation": "Captured translation: So pray and sacrifice to your Lord (alone).",
+        "supported": true
+      },
+      {
+        "claim": "Hanafi: takbir of tashreeq wajib from Fajr on the 9th to Asr on the 13th of Dhul Hijjah, including after Eid salah.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/?p=30720",
+        "explanation": "Fatwa 07128 states this directly.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafis and Malikis keep Jumuah obligatory on Eid; Ahmad and one opinion of al-Shafi'i waive it for those who prayed Eid provided they pray Zuhr.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/1402/the-ruling-for-friday-prayer-when-the-eid-falls-on-a-friday",
+        "explanation": "Fatwa text: this is the opinion of Hanifis and Malikis ... Imam Ahmed maintained, as did Imam al-Shafi'i in one of his opinions, that the obligation of the Friday Prayer is waived ... provided they pray the Noon Prayer; legitimate scholarly debate.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "82a8cb7920a458616983f17128e67da057e7c4d7a2e8e2b4e9b7d63e8391c66c"
+  },
+  "prepared_at": "2026-12-09T02:15:47.385Z",
+  "state": "awaiting_release"
+}
