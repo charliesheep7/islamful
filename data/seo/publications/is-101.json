@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "id": "is-101",
+  "action": "update_article",
+  "target_path": "/blog/how-to-pray-witr",
+  "source_file": "data/blog/en/how-to-pray-witr.mdx",
+  "assignment_sha256": "e01fc2460f48898df6b7245955d32168ce958ca833c59e3c641bf343672d60cc",
+  "baseline_sha256": "dc0cf2be2929ca29fcaa6e3d5d0003c02ff54a42abbea55e28167525d4368474",
+  "content_sha256": "1d455856384ccc60302eb9e30277152bbedeb735ff1794ddb3bfe543a7d16ccc",
+  "marker": "c0dd020642b89285b9b3559b",
+  "sources": [
+    {
+      "url": "https://sunnah.com/bukhari:998",
+      "title": "Sahih al-Bukhari 998: make witr your last prayer at night",
+      "supports": "Ibn Umar: the Prophet said, Make witr as your last prayer at night.",
+      "checked_at": "2026-12-10T02:20:04.758Z",
+      "content_sha256": "6bf550cd63b386d1c934c8221941a15e6bfebe33f6d9a8c960d933e3f8e44793"
+    },
+    {
+      "url": "https://sunnah.com/muslim:755a",
+      "title": "Sahih Muslim 755a: witr early or late in the night",
+      "supports": "Jabir: whoever fears not waking should pray witr in the first part of the night; whoever will wake should pray it at the end, which is witnessed and preferable.",
+      "checked_at": "2026-12-10T02:20:06.004Z",
+      "content_sha256": "72d07fe11f18e7825802f2f4033cb4a70797f5f5cde3192b6cbf765ec6a20519"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1178",
+      "title": "Sahih al-Bukhari 1178: Abu Huraira advised to pray witr before sleeping",
+      "supports": "The Prophet advised Abu Huraira to fast three days a month, pray Duha and offer witr before sleeping.",
+      "checked_at": "2026-12-10T02:20:11.297Z",
+      "content_sha256": "efeb01e4622f1d99ee24c83e8d1371b8bb245622b53650ff2e3ab43dc35e196c"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1422",
+      "title": "Sunan Abi Dawud 1422: witr with five, three or one",
+      "supports": "Abu Ayyub: witr is a duty for every Muslim and may be observed with five, three or one rak'ah. Graded Sahih (al-Albani).",
+      "checked_at": "2026-12-10T02:20:06.208Z",
+      "content_sha256": "29efa9d05e72e494a1d1c77d032faffe53b06a20cee9d975360f58dfa28dfd56"
+    },
+    {
+      "url": "https://sunnah.com/muslim:749a",
+      "title": "Sahih Muslim 749a: night prayer in pairs, then one rak'ah",
+      "supports": "Ibn Umar: night prayer is in pairs, and one who fears morning is near prays one rak'ah to make it odd.",
+      "checked_at": "2026-12-10T02:20:05.349Z",
+      "content_sha256": "228e41ad21a3eee4fe33ad386e054bc3bf1b12998c26e9daf9d6171ba38281fa"
+    },
+    {
+      "url": "https://sunnah.com/muslim:752",
+      "title": "Sahih Muslim 752a: witr is a rak'ah at the end of the prayer",
+      "supports": "Ibn Umar reported the Prophet as saying witr is a rak'ah at the end of the prayer.",
+      "checked_at": "2026-12-10T02:20:05.805Z",
+      "content_sha256": "3e5570c1425cf37a0490790625de7edc006aa63e9a24ed65761daa260de43ce4"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1147",
+      "title": "Sahih al-Bukhari 1147: Aisha on the Prophet's night prayer",
+      "supports": "Aisha: he never exceeded eleven rak'at, praying four, then four, then three.",
+      "checked_at": "2026-12-10T02:20:37.264Z",
+      "content_sha256": "7b1fc31042231cbe8f89100aa380f08d40d52dc47b290840c550e294d25888ff"
+    },
+    {
+      "url": "https://sunnah.com/nasai:1699",
+      "title": "Sunan an-Nasa'i 1699: three rak'ahs, the surahs, Qunut before bowing",
+      "supports": "Ubayy ibn Ka'b: the Prophet prayed witr with three rak'ahs, reciting Al-A'la, Al-Kafirun and Al-Ikhlas, said Qunut before bowing, and said Subhanal-Malikil-Quddus three times afterwards. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-10T02:20:06.587Z",
+      "content_sha256": "81a7577093614145aade4dbb57daed851a3b7188d36709a382429b6fa0f82244"
+    },
+    {
+      "url": "https://sunnah.com/nasai:1714",
+      "title": "Sunan an-Nasa'i 1714: witr with five and seven rak'ahs",
+      "supports": "Umm Salamah: the Prophet prayed witr with five and seven rak'ahs without separating them with taslim or talk. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-10T02:20:11.089Z",
+      "content_sha256": "4d433e9542f8934d99be44776c517806ebc95eee057b36e37763fc9b050e7ba1"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1425",
+      "title": "Sunan Abi Dawud 1425: the Qunut taught to al-Hasan ibn Ali",
+      "supports": "Arabic text and English translation of the Qunut of witr taught by the Prophet to al-Hasan ibn Ali. Graded Sahih (al-Albani).",
+      "checked_at": "2026-12-10T02:20:06.391Z",
+      "content_sha256": "6a8c6fca70cdfa24d9a8b2ef5cdff71c67cd3813ccf37b56f3b5290245761329"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1002",
+      "title": "Sahih al-Bukhari 1002: Anas on Qunut before and after bowing",
+      "supports": "Anas said Qunut was before bowing and that the Prophet recited it after bowing for one month.",
+      "checked_at": "2026-12-10T02:20:09.718Z",
+      "content_sha256": "b3f2fd0b740de05eb2b5734ff07aa104f8bc4d62f3ece4ce98842467a4c356fc"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1416",
+      "title": "Sunan Abi Dawud 1416: Allah is witr and loves witr",
+      "supports": "Ali: the Prophet said Allah is single and loves what is single, so observe the witr. Graded Sahih (al-Albani).",
+      "checked_at": "2026-12-10T02:20:07.382Z",
+      "content_sha256": "b78dc6be5cb18d8d735fa25409fb352ee8b2705f64ce4ab65e89f6290f4e12ea"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:453",
+      "title": "Jami at-Tirmidhi 453: Ali on witr not being like the obligatory prayers",
+      "supports": "Ali: witr is not incumbent like the obligatory prayers but is a sunnah of the Messenger. Graded Da'if (Darussalam).",
+      "checked_at": "2026-12-10T02:20:08.333Z",
+      "content_sha256": "83f4207f76236a1526205a02e2c3c81795874196f36f7d41472c034c6a926e5b"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1431",
+      "title": "Sunan Abi Dawud 1431: making up a missed witr",
+      "supports": "Abu Sa'id al-Khudri: whoever oversleeps and misses witr or forgets it should pray when he remembers. Graded Sahih (al-Albani).",
+      "checked_at": "2026-12-10T02:20:10.523Z",
+      "content_sha256": "0574e9e1a8ded7d385a94c519ae62ebcad6cb29bc79070f85bdf2cb8d0319b07"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/what-is-the-method-of-performing-witr-and-qunut/",
+      "title": "Darul Ifta Birmingham fatwa 03980: method of witr and Qunut",
+      "supports": "Hanafi method of three rak'ahs with one salam and Qunut before ruku after a takbir with raised hands; Shafi'i minimum of one, optimum of eleven, three prayed as two plus one with the named surahs and Qunut after ruku.",
+      "checked_at": "2026-12-10T02:20:32.380Z",
+      "content_sha256": "1346c0c2e6d8131da9423c3f1b016d809a57b0f1da13c54731636ddc4460446e"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/witr-salah/",
+      "title": "Darul Ifta Birmingham fatwa 07445: is witr wajib and must it be made up",
+      "supports": "Witr is wajib on every mature male and female all year; three rak'ahs with Qunut and one salam; prayed after Isha; qadha is required and abandoning it is sinful.",
+      "checked_at": "2026-12-10T02:20:33.183Z",
+      "content_sha256": "f3cc696bdf22fe46a015001e9314773171e4fd4e16c5e42751e086f0c0af060e"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/can-witr-salat-be-prayed-without-dua-qunoot/",
+      "title": "Darul Ifta Birmingham fatwa 03073: witr without Dua Qunoot",
+      "supports": "Qunoot is wajib in witr in Hanafi fiqh and missing it requires sajda sahw.",
+      "checked_at": "2026-12-10T02:20:33.772Z",
+      "content_sha256": "88b801d41d7ce86597ebaa036baea4e148b3f9c7181731c3cc62b66a3f0de759"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/what-can-a-person-say-if-they-do-not-know-duaa-qunoot/",
+      "title": "Darul Ifta Birmingham fatwa 04320: what to say if you do not know Dua Qunoot",
+      "supports": "Until one memorises Qunut, recite Rabbana atina or at least Allahumma-ghfir li three times.",
+      "checked_at": "2026-12-10T02:20:34.396Z",
+      "content_sha256": "fd1de232ae270b60ff6467da8d0b0e1af8428fc0052d3bba4818c68eb21d29f7"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/explaining-differences-between-hanafi-and-shafii-positions-in-common-acts-of-worship/",
+      "title": "Darul Ifta Birmingham fatwa 08842: Hanafi reasoning on three rak'ahs and Qunut before ruku",
+      "supports": "Hanafi jurists hold witr is three rak'ahs with one taslim and Qunut before ruku, citing Aisha's hadith and the early jurists of Madinah, and treat five rak'ahs as an earlier practice.",
+      "checked_at": "2026-12-10T02:20:35.040Z",
+      "content_sha256": "544ef890fb6d9eb437c64deaef768d1cd46b7bbe4ffb2d32700d9d08c52cfd74"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Update rewrites the body around the assigned question (how to perform witr salah), preserving title, date, author, tags and hero. Hadith quotations were compared with sunnah.com captures and fatwa quotations with Darul Ifta Birmingham captures, all fetched on 10 December 2026. Changes from the previous version: Qunoot is no longer described as merely recommended for everyone, since fatwa 03073 states it is wajib in the Hanafi school; the Maliki and Hanbali cells of the madhhab table and the labels sunnah mu'akkadah for the three non-Hanafi schools were removed because no captured source states them, and the article now says other schools grade witr differently and directs the reader to a scholar of their school; the 'no two witrs in one night' hadith was removed because Abu Dawud 1439 returned HTTP 403; Bukhari 990 also returned HTTP 403, so one-rakat witr is cited from Muslim 749a and 752a. The Shafi'i method is reported only as Darul Ifta Birmingham fatwa 03980 describes it. The Qunoot Arabic is copied from the Abu Dawud 1425 capture, which includes a phrase missing from the captured English; the article says so and translates that phrase itself. Transliterations are the author's. The 8:00 pm and 5:00 am times are labelled illustrative. Abu Dawud 1419 (graded da'if) and Nasa'i 1701 (graded da'if) were captured and deliberately not used; Tirmidhi 453 is used with its da'if grading stated. Bukhari 1002 concerns Qunut generally and is presented as Anas's answer, not as a witr-specific ruling. The mistake 'praying witr before Isha' rests on fatwa 07445 stating witr is prayed after Isha. This is agent source review, not independent scholar review.",
+    "claim_checks": [
+      {
+        "claim": "The Prophet said to make witr the last prayer at night.",
+        "source_url": "https://sunnah.com/bukhari:998",
+        "explanation": "The captured translation of Ibn Umar's hadith reads exactly this.",
+        "supported": true
+      },
+      {
+        "claim": "Pray witr early if you fear not waking, and at the end of the night if you will wake, which is preferable.",
+        "source_url": "https://sunnah.com/muslim:755a",
+        "explanation": "Jabir's hadith in the capture contains the quoted wording in full.",
+        "supported": true
+      },
+      {
+        "claim": "Abu Huraira was advised to offer witr before sleeping.",
+        "source_url": "https://sunnah.com/bukhari:1178",
+        "explanation": "The capture lists witr before sleeping among the three things the Prophet advised him.",
+        "supported": true
+      },
+      {
+        "claim": "Witr may be observed with five, three or one rak'ah.",
+        "source_url": "https://sunnah.com/abudawud:1422",
+        "explanation": "Abu Ayyub's hadith in the capture states this and shows the grade Sahih (Al-Albani).",
+        "supported": true
+      },
+      {
+        "claim": "One rak'ah at the end of the night prayer is witr.",
+        "source_url": "https://sunnah.com/muslim:749a",
+        "explanation": "Ibn Umar's hadith states that one who fears morning is near prays one rak'ah to make the prayer odd.",
+        "supported": true
+      },
+      {
+        "claim": "Witr is a rak'ah at the end of the prayer.",
+        "source_url": "https://sunnah.com/muslim:752",
+        "explanation": "The captured page for Sahih Muslim 752a carries this wording.",
+        "supported": true
+      },
+      {
+        "claim": "Aisha described four, four, then three rak'at.",
+        "source_url": "https://sunnah.com/bukhari:1147",
+        "explanation": "The capture contains her description ending 'and then three rak`at'.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet prayed witr with three rak'ahs reciting Al-A'la, Al-Kafirun and Al-Ikhlas, said Qunut before bowing and said Subhanal-Malikil-Quddus three times.",
+        "source_url": "https://sunnah.com/nasai:1699",
+        "explanation": "Ubayy ibn Ka'b's narration in the capture states each element and is graded Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet prayed witr with five and seven rak'ahs without separating them.",
+        "source_url": "https://sunnah.com/nasai:1714",
+        "explanation": "Umm Salamah's narration in the capture states this and is graded Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "The Qunut Arabic and translation are those taught to al-Hasan ibn Ali, and the Arabic has a phrase the translation omits.",
+        "source_url": "https://sunnah.com/abudawud:1425",
+        "explanation": "The capture contains the Arabic copied into the article, including wa la ya'izzu man 'adayt, and the quoted English which does not render that phrase.",
+        "supported": true
+      },
+      {
+        "claim": "Anas said Qunut was before bowing and that the Prophet recited it after bowing for one month.",
+        "source_url": "https://sunnah.com/bukhari:1002",
+        "explanation": "The capture records Anas's answers in these words and the context of the seventy men.",
+        "supported": true
+      },
+      {
+        "claim": "The Hanafi method is two rakats, tashahhud, a third rakat with Al-Fatiha and a surah, takbir with raised hands, Qunut, then ruku, with one salam; the Shafi'i method prays two with salam then one, with Qunut after ruku.",
+        "source_url": "https://daruliftabirmingham.co.uk/what-is-the-method-of-performing-witr-and-qunut/",
+        "explanation": "The fatwa sets out both methods, the Shafi'i minimum and optimum, and the surahs named.",
+        "supported": true
+      },
+      {
+        "claim": "Witr is wajib in the Hanafi school, is prayed after Isha, must be made up, and abandoning it is sinful.",
+        "source_url": "https://daruliftabirmingham.co.uk/witr-salah/",
+        "explanation": "The fatwa states each point in its answer.",
+        "supported": true
+      },
+      {
+        "claim": "Qunoot is wajib in Hanafi witr and missing it requires sajda sahw.",
+        "source_url": "https://daruliftabirmingham.co.uk/can-witr-salat-be-prayed-without-dua-qunoot/",
+        "explanation": "The fatwa answer states this directly.",
+        "supported": true
+      },
+      {
+        "claim": "Someone who has not memorised Qunut recites Rabbana atina or at least Allahumma-ghfir li three times.",
+        "source_url": "https://daruliftabirmingham.co.uk/what-can-a-person-say-if-they-do-not-know-duaa-qunoot/",
+        "explanation": "The fatwa gives these two alternatives in Arabic, citing Fatawa Darul Uloom.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafi jurists hold three rakats with one taslim and Qunut before ruku, citing Aisha and the jurists of Madinah, and treat five rakats as an earlier practice.",
+        "source_url": "https://daruliftabirmingham.co.uk/explaining-differences-between-hanafi-and-shafii-positions-in-common-acts-of-worship/",
+        "explanation": "The fatwa states the position, the reasoning and that the five-rakat practice was abrogated according to Fath al-Qadir.",
+        "supported": true
+      },
+      {
+        "claim": "Allah is witr and loves witr, so observe the witr.",
+        "source_url": "https://sunnah.com/abudawud:1416",
+        "explanation": "Ali's hadith in the capture has this wording and the grade Sahih (Al-Albani).",
+        "supported": true
+      },
+      {
+        "claim": "A report from Ali says witr is not incumbent like the obligatory prayers, graded da'if by Darussalam.",
+        "source_url": "https://sunnah.com/tirmidhi:453",
+        "explanation": "The capture contains the statement and shows the grade Da'if (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "Whoever oversleeps or forgets witr should pray it when he remembers.",
+        "source_url": "https://sunnah.com/abudawud:1431",
+        "explanation": "Abu Sa'id al-Khudri's hadith in the capture states this and is graded Sahih (Al-Albani).",
+        "supported": true
+      }
+    ],
+    "article_sha256": "194525fae911f3a047e67322efd8da0b390577a39391acae90090a9a50386bff"
+  },
+  "prepared_at": "2026-12-10T02:22:47.124Z",
+  "state": "awaiting_release"
+}

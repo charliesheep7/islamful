@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "id": "is-100",
+  "action": "update_article",
+  "target_path": "/blog/how-to-pray-janazah",
+  "source_file": "data/blog/en/how-to-pray-janazah.mdx",
+  "assignment_sha256": "9e550edf57838bb9340ffcb79bedc9a68b7847ab16d0d0fb8219440659b7f638",
+  "baseline_sha256": "44f2fb2ff1eb93a93a7b5d84b5ed103f25774c8c94af5aac92391ca46af91799",
+  "content_sha256": "b55ad6e54250470c8960884c5e0d6a3367adb5694985b6403ba1160077db3718",
+  "marker": "3098d51c6491081b4c9244ce",
+  "sources": [
+    {
+      "url": "https://sunnah.com/muslim:945a",
+      "title": "Sahih Muslim 945a: reward of attending the funeral prayer and burial",
+      "supports": "One qirat for attending until the prayer, two for staying until burial; the qirats are equivalent to two huge mountains.",
+      "checked_at": "2026-12-10T02:16:04.859Z",
+      "content_sha256": "ab90249c754589c619a200e697f1b6e4be6e32d8ada2f5bef637c3eee6530659"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1333",
+      "title": "Sahih al-Bukhari 1333: four takbirs in the funeral prayer for an-Najashi",
+      "supports": "The Prophet went out to the Musalla, the people aligned in rows, and he said four takbirs for an-Najashi's funeral prayer.",
+      "checked_at": "2026-12-10T02:16:01.880Z",
+      "content_sha256": "7443f2e10963a34f514693415e0e7eae422cfb67d1f4f8ed8b56df3b39fe9ded"
+    },
+    {
+      "url": "https://sunnah.com/muslim:957",
+      "title": "Sahih Muslim 957: Zaid said four takbirs and once five",
+      "supports": "Zaid used to say four takbirs at funerals and five at one funeral, and attributed this to the Prophet.",
+      "checked_at": "2026-12-10T02:16:04.661Z",
+      "content_sha256": "ade0bf024f3187c1b0c56ffa91e73526d18ff4f0e70f718f353da80cdd7c134a"
+    },
+    {
+      "url": "https://sunnah.com/nasai:1989",
+      "title": "Sunan an-Nasa'i 1989: Abu Umamah on the sunnah of the funeral prayer",
+      "supports": "The sunnah is to recite Umm al-Quran quietly in the first takbir, then say three more takbirs and the taslim after the last. Graded Sahih (Darussalam).",
+      "checked_at": "2026-12-10T02:16:05.774Z",
+      "content_sha256": "13bb6ec6fa45ae50fd963ab5f6b9e496c73dd4b55e6d86422dd5f18580474016"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1335",
+      "title": "Sahih al-Bukhari 1335: Ibn Abbas recited Al-Fatiha in the funeral prayer",
+      "supports": "Ibn Abbas recited Al-Fatiha in a funeral prayer and said it is the tradition of the Prophet.",
+      "checked_at": "2026-12-10T02:16:01.015Z",
+      "content_sha256": "511ef4c5203a115295209465f8d08e363178800d3ac0ea94751cdeb78768c6bd"
+    },
+    {
+      "url": "https://sunnah.com/muslim:963a",
+      "title": "Sahih Muslim 963a: the Prophet's dua for the deceased",
+      "supports": "Awf ibn Malik memorised the Prophet's funeral dua; Arabic text and English translation of the supplication for forgiveness, mercy and cleansing.",
+      "checked_at": "2026-12-10T02:16:01.205Z",
+      "content_sha256": "4abb32124c79dacc8cacc52807d098eb308024641881dd8eb24a5d4ac0592022"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:3201",
+      "title": "Sunan Abi Dawud 3201: general dua in the funeral prayer",
+      "supports": "Abu Hurayrah: the Prophet's dua forgiving the living and the dead, present and absent, young and old, male and female. Graded Sahih (al-Albani).",
+      "checked_at": "2026-12-10T02:16:04.264Z",
+      "content_sha256": "9f91eb46ad6481b5a95f83a3cda8de50df4a5b445fdf6db9e4987da8290287dc"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:3194",
+      "title": "Sunan Abi Dawud 3194: where Anas stood for a man and a woman",
+      "supports": "Anas stood near the head of a man and opposite the hips of a woman, said four takbirs, and confirmed the Prophet prayed this way.",
+      "checked_at": "2026-12-10T02:16:03.118Z",
+      "content_sha256": "f991b7e9d036c0033fd46850ca58f8e61a499e49bcadd084fd962de9440949a1"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1332",
+      "title": "Sahih al-Bukhari 1332: the Prophet stood by the middle for a woman",
+      "supports": "Samura ibn Jundab: the Prophet stood by the middle of the coffin for a woman who died in childbirth.",
+      "checked_at": "2026-12-10T02:16:02.535Z",
+      "content_sha256": "a0572c79b207d163da59a1c7d3c8e78339258024c012c3987a9aedb8681a942e"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1337",
+      "title": "Sahih al-Bukhari 1337: funeral prayer at the grave",
+      "supports": "The Prophet asked to be shown the grave of the person who cleaned the mosque and offered the funeral prayer there.",
+      "checked_at": "2026-12-10T02:16:06.585Z",
+      "content_sha256": "145b68542b130ddad2352fed310a4ffe21420e2ef05c8c9b1df978e4a2128432"
+    },
+    {
+      "url": "https://sunnah.com/muslim:973a",
+      "title": "Sahih Muslim 973a: Aisha and the bier of Sa'd ibn Abi Waqqas",
+      "supports": "Aisha had the bier brought into the mosque so that she could pray for him, and cited the Prophet's funeral prayer for Suhail ibn al-Baida' in a mosque.",
+      "checked_at": "2026-12-10T02:16:06.347Z",
+      "content_sha256": "c68291fa9d58cd05dfa3f4c47b2e756e758835235e58e0a799fb6453b24724ee"
+    },
+    {
+      "url": "https://quran.com/3/185",
+      "title": "Quran 3:185",
+      "supports": "Every soul will taste death (The Clear Quran translation as shown on Quran.com).",
+      "checked_at": "2026-12-10T02:16:08.060Z",
+      "content_sha256": "9ed34e7333d0d7d6c7b01a1de46dd83621cbc2ae02f7c2a66ba02ef6a2abd6c0"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/how-many-times-should-a-hanafi-raise-the-hand-in-janazah-salah/",
+      "title": "Darul Ifta Birmingham fatwa 07345: Hanafi method of janazah, hands and salam",
+      "supports": "Janazah is fard kifayah; Hanafi method of four takbirs with hands raised only at the first and salam on both sides; other schools raise hands at every takbir and give one salam to the right; cites at-Tirmidhi's note on the scholars' positions.",
+      "checked_at": "2026-12-10T02:16:58.248Z",
+      "content_sha256": "3cb5011605f443cebe57468f8589b6921272aee57565c5709fbed86d163e67ee"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/raising-the-hands-for-the-takbeer-of-the-janazah-salah/",
+      "title": "Darul Ifta Birmingham fatwa 06008: Hanafi janazah method with the Arabic texts",
+      "supports": "Hanafi order of Thana, durood, dua and salam with Arabic wording; the adult dua and the child dua; hands raised only at the first takbir.",
+      "checked_at": "2026-12-10T02:17:01.658Z",
+      "content_sha256": "8d6418047d00c27585bc026bbd07d4274b6cb03c3b1e7e65cb0c4aa1d19d5eb4"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/why-do-hanafis-say-thana-instead-of-fatiha-in-janaza/",
+      "title": "Darul Ifta Birmingham fatwa 03040: why Hanafis recite Thana and not Al-Fatiha",
+      "supports": "Hanafis, Malikis and many scholars hold that no Quran is recited in janazah; reports from Ibn Mas'ud, Ibn Umar and Abu Hurayrah.",
+      "checked_at": "2026-12-10T02:16:58.915Z",
+      "content_sha256": "95648dfd9d92d03af566555704a8b91d814570e793f313aeeae64044a5bec58e"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/how-would-a-masbooq-complete-his-janazah-salah/",
+      "title": "Darul Ifta Birmingham fatwa 01653: completing janazah after joining late",
+      "supports": "The latecomer says the remaining takbirs after the imam's salam, takbirs only, without the duas or durood.",
+      "checked_at": "2026-12-10T02:16:59.683Z",
+      "content_sha256": "6b46e5fff910ae32d6945ea41e01c6ca54ba29ebc81ec2d4d376c2a8f9281d82"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/salatul-janazah-when-the-body-is-absent/",
+      "title": "Darul Ifta Birmingham fatwa 07173: janazah when the body is absent",
+      "supports": "Hanafi position that janazah in absentia is not permissible because the body must be in front of the imam; the quoted Hanafi text records that ash-Shafi'i permitted it as a dua.",
+      "checked_at": "2026-12-10T02:17:00.392Z",
+      "content_sha256": "7c929e56a858f6eb65abe55a549a97a69a606f98b6852dbe0cc6f6c303f307f8"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Update rewrites the body around the assigned question (how to pray janazah salah), preserving title, date, author, tags and hero. Every hadith quotation was compared with the sunnah.com capture fetched on 10 December 2026; fatwa quotations with the Darul Ifta Birmingham captures. Changes from the previous version: Bukhari 1325 returned HTTP 403, so the qirat hadith is now quoted from Muslim 945a; the four-takbir report is cited to Bukhari 1333; removed the madhhab table's unsourced Maliki and Hanbali cells, the claim that all schools give one salam, the dua attributed to the fourth takbir, the three-rows recommendation (Abu Dawud 3166 was captured but shows no grading, so it is not cited), the claim that adding ruku invalidates the prayer and the claim that women historically prayed janazah in the Prophet's mosque beyond what Muslim 973a states. Added the Hanafi Thana and two-salam method, the child dua, the late-joiner ruling and the Hanafi position on janazah in absentia. Arabic dua texts are copied from the captures; transliterations and the English renderings of Thana and the child dua are the author's own. The Abu Umamah report is paraphrased because the captured translation contains typographical errors. The fatwa on Thana contains HTML entities, so it is paraphrased. The sentence that mosques often hold janazah after a congregational prayer is a practical observation, not a ruling. The statement that wudu is needed as for any salah is stated without a dedicated capture as an uncontested condition of prayer. The late-joiner example applies fatwa 01653 to a concrete case and is labelled Hanafi. This is agent source review, not independent scholar review.",
+    "claim_checks": [
+      {
+        "claim": "Janazah salah is fard kifayah and the community is sinful if no one performs it.",
+        "source_url": "https://daruliftabirmingham.co.uk/how-many-times-should-a-hanafi-raise-the-hand-in-janazah-salah/",
+        "explanation": "The fatwa states that performing janazah salah is fardh kifayah and that if no one from the community does it they will all be sinful.",
+        "supported": true
+      },
+      {
+        "claim": "Attending until the prayer earns one qirat and staying until burial two, equivalent to two huge mountains.",
+        "source_url": "https://sunnah.com/muslim:945a",
+        "explanation": "The captured English translation of Muslim 945a contains this wording verbatim.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet said four takbirs in the funeral prayer for an-Najashi with the people in rows.",
+        "source_url": "https://sunnah.com/bukhari:1333",
+        "explanation": "Abu Huraira's narration states they aligned in rows and he said four takbirs for an-Najashi's funeral prayer.",
+        "supported": true
+      },
+      {
+        "claim": "Zaid usually said four takbirs, once said five, and attributed it to the Prophet.",
+        "source_url": "https://sunnah.com/muslim:957",
+        "explanation": "The capture quotes Abd al-Rahman ibn Abi Layla reporting exactly this and Zaid's reply that the Messenger of Allah recited thus.",
+        "supported": true
+      },
+      {
+        "claim": "Ibn Abbas recited Al-Fatiha in a funeral prayer and called it the tradition of the Prophet.",
+        "source_url": "https://sunnah.com/bukhari:1335",
+        "explanation": "Talha ibn Abdullah's narration in the capture reports the recitation and Ibn Abbas's statement.",
+        "supported": true
+      },
+      {
+        "claim": "Abu Umamah described the sunnah as reciting the opening surah quietly after the first takbir, three more takbirs, then taslim.",
+        "source_url": "https://sunnah.com/nasai:1989",
+        "explanation": "The captured translation states this and shows the grade Sahih (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "The Arabic and English of the dua beginning Allahumma-ghfir lahu warhamhu are from the Prophet's funeral dua memorised by Awf ibn Malik.",
+        "source_url": "https://sunnah.com/muslim:963a",
+        "explanation": "The capture contains the Arabic wording copied into the article and the quoted English translation.",
+        "supported": true
+      },
+      {
+        "claim": "The general dua forgiving the living and the dead is reported from the Prophet's funeral prayer and graded sahih by al-Albani.",
+        "source_url": "https://sunnah.com/abudawud:3201",
+        "explanation": "The capture contains the Arabic, the quoted English and the grade Sahih (Al-Albani).",
+        "supported": true
+      },
+      {
+        "claim": "Anas stood near the head of a man and opposite the hips of a woman and confirmed the Prophet did the same.",
+        "source_url": "https://sunnah.com/abudawud:3194",
+        "explanation": "The narration in the capture uses these words and records Anas answering yes to the question.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet stood by the middle of the coffin for a woman who died in childbirth.",
+        "source_url": "https://sunnah.com/bukhari:1332",
+        "explanation": "Samura ibn Jundab's narration in the capture states this.",
+        "supported": true
+      },
+      {
+        "claim": "The Hanafi method is Thana, durood, dua, salam, with hands raised only at the first takbir, and a separate dua for a child.",
+        "source_url": "https://daruliftabirmingham.co.uk/raising-the-hands-for-the-takbeer-of-the-janazah-salah/",
+        "explanation": "The fatwa lays out this order with the Arabic Thana, the adult dua, the male and female child duas, and says hands are raised only in the first takbir.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafis give salam on both sides; the fatwa says other schools raise hands at every takbir and give one salam to the right, and cites at-Tirmidhi on the scholars' positions.",
+        "source_url": "https://daruliftabirmingham.co.uk/how-many-times-should-a-hanafi-raise-the-hand-in-janazah-salah/",
+        "explanation": "The answer states this and its reference quotes at-Tirmidhi's Arabic note naming Ibn al-Mubarak, ash-Shafi'i, Ahmad and Ishaq for every takbir and ath-Thawri and the people of Kufa for the first only.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafis and Malikis, with many scholars, hold that no Quran is recited in janazah.",
+        "source_url": "https://daruliftabirmingham.co.uk/why-do-hanafis-say-thana-instead-of-fatiha-in-janaza/",
+        "explanation": "The fatwa opens with this statement and lists reports from Ibn Mas'ud, Ibn Umar, Abu Hurayrah and Imam Malik.",
+        "supported": true
+      },
+      {
+        "claim": "A latecomer says the missed takbirs after the imam's salam without the duas.",
+        "source_url": "https://daruliftabirmingham.co.uk/how-would-a-masbooq-complete-his-janazah-salah/",
+        "explanation": "The fatwa states this in the quoted words, citing Durr al-Mukhtar.",
+        "supported": true
+      },
+      {
+        "claim": "The Hanafi school does not allow janazah in absentia because the body must be in front of the imam; ash-Shafi'i allowed it.",
+        "source_url": "https://daruliftabirmingham.co.uk/salatul-janazah-when-the-body-is-absent/",
+        "explanation": "The answer states the Hanafi ruling and its quoted Arabic from Fath Bab al-Inayah records ash-Shafi'i's contrary view that it is a dua.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet prayed the funeral prayer at the grave of the person who cleaned the mosque.",
+        "source_url": "https://sunnah.com/bukhari:1337",
+        "explanation": "Abu Huraira's narration in the capture ends with him going to the grave and offering the funeral prayer.",
+        "supported": true
+      },
+      {
+        "claim": "Aisha had Sa'd's bier brought into the mosque so she could pray for him.",
+        "source_url": "https://sunnah.com/muslim:973a",
+        "explanation": "The capture states this and her reminder about Suhail ibn al-Baida'.",
+        "supported": true
+      },
+      {
+        "claim": "Every soul will taste death.",
+        "source_url": "https://quran.com/3/185",
+        "explanation": "The captured Quran.com page shows this translation of 3:185.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "b29f95c3792cbd86ebb54345663aa1064fa08bffbcc997779301e51c770493ed"
+  },
+  "prepared_at": "2026-12-10T02:19:50.850Z",
+  "state": "awaiting_release"
+}
