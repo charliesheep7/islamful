@@ -7399,7 +7399,7 @@
       "target_path": "/blog/how-to-make-up-missed-prayers",
       "source_file": "data/blog/en/how-to-make-up-missed-prayers.mdx",
       "action": "update_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer how to pray qaza salah. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/prayer-times",
@@ -7418,7 +7418,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -7448,7 +7448,12 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "4e03ba28b995aa8bb1857fd65c896dfa45f07a78b4bf622392798b85a764ca73",
+        "marker": "4ffd860941bede6879b1c447",
+        "audit_file": "data/seo/publications/is-102.json"
+      }
     },
     {
       "id": "is-103",
@@ -7460,7 +7465,7 @@
       "target_path": "/blog/how-many-rakats-in-each-prayer",
       "source_file": "data/blog/en/how-many-rakats-in-each-prayer.mdx",
       "action": "new_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer how many rakats in each prayer. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/prayer-times",
@@ -7479,7 +7484,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -7509,7 +7514,17 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "5633d41d929da1bf05b7e7ec2baaad75752ebebe834326abde5fd3043b47bb9c",
+        "marker": "46d00dd76114d1ee666e4c93",
+        "audit_file": "data/seo/publications/is-103.json",
+        "hero": {
+          "src": "/static/images/blog/how-many-rakats-in-each-prayer.webp",
+          "alt": "How Many Rakats in Each Prayer? title card on a green background",
+          "sha256": "329921afc340d8ab3bb863120db86b8c76cd854e8a53a42261631b7788a3784d"
+        }
+      }
     },
     {
       "id": "is-104",

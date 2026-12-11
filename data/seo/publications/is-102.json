@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "id": "is-102",
+  "action": "update_article",
+  "target_path": "/blog/how-to-make-up-missed-prayers",
+  "source_file": "data/blog/en/how-to-make-up-missed-prayers.mdx",
+  "assignment_sha256": "01de8dd9ac0e6f4502e432978d644ef7ccdc479cafae2ce2d19dfbeb80d61595",
+  "baseline_sha256": "46698de091f92eba3d3779a76762f6b1de10a825992aef1490c2b32abf132243",
+  "content_sha256": "4e03ba28b995aa8bb1857fd65c896dfa45f07a78b4bf622392798b85a764ca73",
+  "marker": "4ffd860941bede6879b1c447",
+  "sources": [
+    {
+      "url": "https://sunnah.com/muslim:684a",
+      "title": "Sahih Muslim 684a: making up a forgotten prayer",
+      "supports": "Anas: the Prophet said whoever forgets a prayer should pray it when he remembers it; there is no expiation except that.",
+      "checked_at": "2026-12-11T06:10:22.272Z",
+      "content_sha256": "abd1c1b481648a68ac98cad8f4c034928b33fa6f0d4b7bfcffb618e300bf1b93"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:596",
+      "title": "Sahih al-Bukhari 596: Asr prayed after sunset at the Trench, then Maghrib",
+      "supports": "Jabir: on the day of al-Khandaq the Prophet and companions prayed Asr after sunset, then Maghrib.",
+      "checked_at": "2026-12-11T06:10:22.653Z",
+      "content_sha256": "070365f40e0b266c5d2d093b1c0620facfa9a6a463aa7fb42d018e556699d18e"
+    },
+    {
+      "url": "https://quran.com/4/103",
+      "title": "Quran 4:103: prayer is a duty at appointed times",
+      "supports": "Translation: Indeed, performing prayers is a duty on the believers at the appointed times.",
+      "checked_at": "2026-12-11T06:10:24.356Z",
+      "content_sha256": "f482b6f0cc55360accb984909e78db65666617b0f93e86b81b4a7b1b3553a6cc"
+    },
+    {
+      "url": "https://quran.com/39/53",
+      "title": "Quran 39:53: do not lose hope in Allah's mercy",
+      "supports": "Translation: Do not lose hope in Allah's mercy, for Allah certainly forgives all sins.",
+      "checked_at": "2026-12-11T06:10:25.584Z",
+      "content_sha256": "76a9aa842709d7e6ed6e0d4c473a1df475fd48f2432b8dfcdb603bb0ead574e3"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/how-to-make-up-my-missed-prayers/",
+      "title": "Darul Ifta Birmingham: How to make up my missed prayers",
+      "supports": "Make up all prayers since puberty; optional prayers do not expiate; five-or-fewer order rule with exceptions; more than five no sequence; one qada with each prayer; Ibn Taymiyyah view not Hanafi nor majority of other schools.",
+      "checked_at": "2026-12-11T06:10:26.380Z",
+      "content_sha256": "dd8d5c27fb82dc0b1f5e10baebf5275d3816c93cd5f5144cdf8886dbf2376929"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/how-to-do-qadha-of-the-five-daily-prayers/",
+      "title": "Darul Ifta Birmingham: How to do qadha of the five daily prayers",
+      "supports": "Fard rakat counts; only fard is made up, not sunnah or nafl, except Fajr sunnah before zawal the same day; missed witr must be made up.",
+      "checked_at": "2026-12-11T06:10:26.991Z",
+      "content_sha256": "d9b85ee51209c232abb781890f55b422ff96635fbd8d1cd489bc528bc9160192"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/can-you-do-qadha-of-missed-fajr-before-current-isha/",
+      "title": "Darul Ifta Birmingham: Can you do qadha of missed Fajr before current Isha?",
+      "supports": "Sahib al-tartib defined as not missing more than five prayers; order required; six or more, not counting witr, excuses the order.",
+      "checked_at": "2026-12-11T06:10:28.492Z",
+      "content_sha256": "f63a8b11157dc94bf93318a6ff115fd9d303ae0cb9753eb5b4b94ddbbe06d464"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/would-the-sunnah-and-nafl-prayers-compensate-the-fardh-prayers-which-were-missed/",
+      "title": "Darul Ifta Birmingham: Would sunnah and nafl compensate missed fardh?",
+      "supports": "A missed salah must be made up; optional salah cannot compensate; voluntary prayers perfect deficiencies in prayers performed.",
+      "checked_at": "2026-12-11T06:10:30.531Z",
+      "content_sha256": "c5895912e3396a6b3256a05b4ebe0a4c9409e79c16c64476d5fe1ad06842e806"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/making-up-missed-prayers-qada-and-managing-stress-from-waswasa/",
+      "title": "Darul Ifta Birmingham: Making up missed prayers and managing waswasa",
+      "supports": "Intention should identify which prayer is being made up; any order with more than five; qada allowed at prohibited times; not obligatory to spend all time on qada; balance.",
+      "checked_at": "2026-12-11T06:11:15.348Z",
+      "content_sha256": "b6c36ee458d873002152feacf7682baaf3f7f8ddb3805916f5a40141415c2b84"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/is-there-an-easy-way-to-perform-two-years-worth-of-missed-prayers/",
+      "title": "Darul Ifta Birmingham: Easy way to perform two years of missed prayers",
+      "supports": "Pray only fardh of a missed prayer after each daily prayer, or set half an hour or an hour daily for five missed prayers; consistency completes them.",
+      "checked_at": "2026-12-11T06:10:29.578Z",
+      "content_sha256": "b94a0fc15e7ded498ae0345f9a5934bf43773e63dbaef3bb03ff9dcd16a87147"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/qadha-of-prayers-that-were-missed-during-travel/",
+      "title": "Darul Ifta Birmingham: Qadha of prayers missed during travel",
+      "supports": "Hanafi: Dhuhr, Asr and Isha missed while travelling are made up as two rakats even after reaching home; Fajr, Maghrib and witr unchanged.",
+      "checked_at": "2026-12-11T06:10:31.225Z",
+      "content_sha256": "ab7b2b18e11136de1e78b379986f590ce1b41940c7f5d2952c864b4c55d5e69f"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/calculating-missed-prayers-and-menstruation/",
+      "title": "Darul Ifta Birmingham: Calculating missed prayers and menstruation",
+      "supports": "Salah missed during menses is exempted, while qaza is required for salah missed during non-menses bleeding (istihada).",
+      "checked_at": "2026-12-11T06:10:32.594Z",
+      "content_sha256": "dbf53ffe41b45d9dfd4175a48dd6bc34d96f1b2ce092ba623f7d0cc7e05bf861"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Update rewrites the body around the assigned question (how to pray qaza salah) for the existing target, preserving title, date, author, tags and hero. All rulings were compared with Darul Ifta Birmingham captures, hadith with sunnah.com and Quran translations with quran.com, fetched 11 December 2026. Changes from the previous version: the four-madhhab table on order and the Maliki, Shafi'i and Hanbali specifics were removed because no captured approved source states them (aliftaa.jo is not an approved domain in this publisher); the article now presents the Hanafi rules explicitly as Hanafi via Darul Ifta Birmingham and tells readers to follow their own school where it differs. The islamqa.info link was removed (not an approved source domain). Bukhari 597 returned HTTP 403, so the hadith is cited from Sahih Muslim 684a and paraphrased rather than quoted, since the sunnah.com translation contains a typo. The unsourced claim about reciting aloud or silently in qada, the Ibn Hazm attribution and the 'estimate your count' ruling were removed. New: sahib al-tartib rule and its exceptions, witr qada, travel and menstruation cases, prayer at disliked times, the two backlog methods and a worked example. No app CTA; links to /prayer-times and related guides.",
+    "claim_checks": [
+      {
+        "claim": "Whoever forgets a prayer should pray it when he remembers it, with no expiation except that.",
+        "source_url": "https://sunnah.com/muslim:684a",
+        "explanation": "Captured English translation of Sahih Muslim 684a states this from Anas.",
+        "supported": true
+      },
+      {
+        "claim": "In the Hanafi school, with five or fewer missed prayers you pray them in order before the current prayer, excused if time is running out or you forgot; with more than five no sequence is required.",
+        "source_url": "https://daruliftabirmingham.co.uk/how-to-make-up-my-missed-prayers/",
+        "explanation": "The fatwa states exactly these conditions and exceptions.",
+        "supported": true
+      },
+      {
+        "claim": "Six or more missed prayers, not counting witr, ends the order requirement; a person regains sahib al-tartib after catching up.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/can-you-do-qadha-of-missed-fajr-before-current-isha/",
+        "explanation": "The answer says the sixth prayer, not counting witr, excuses the order; regaining tartib is stated in the make-up fatwa.",
+        "supported": true
+      },
+      {
+        "claim": "Only the fard is made up, except Fajr sunnah before zawal the same day; missed witr must be made up; fard counts 2, 4, 4, 3, 4 and witr 3.",
+        "source_url": "https://daruliftabirmingham.co.uk/how-to-do-qadha-of-the-five-daily-prayers/",
+        "explanation": "The answer lists the fard counts, three rakats witr, and these qadha rules.",
+        "supported": true
+      },
+      {
+        "claim": "Optional prayers do not replace missed fard prayers.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/would-the-sunnah-and-nafl-prayers-compensate-the-fardh-prayers-which-were-missed/",
+        "explanation": "States an optional salah cannot compensate; the hadith refers to deficiencies in prayers performed.",
+        "supported": true
+      },
+      {
+        "claim": "Intention identifies the specific prayer; qada may be prayed at prohibited times; it is not obligatory to spend all free time on qada.",
+        "source_url": "https://daruliftabirmingham.co.uk/making-up-missed-prayers-qada-and-managing-stress-from-waswasa/",
+        "explanation": "The answer states each of these points.",
+        "supported": true
+      },
+      {
+        "claim": "Backlog methods: one missed fardh after each daily prayer, or half an hour to an hour daily for five missed prayers.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/is-there-an-easy-way-to-perform-two-years-worth-of-missed-prayers/",
+        "explanation": "Both methods are stated in the answer.",
+        "supported": true
+      },
+      {
+        "claim": "Travel prayers of Dhuhr, Asr and Isha are made up as two rakats; Fajr, Maghrib and witr unchanged.",
+        "source_url": "https://daruliftabirmingham.co.uk/qadha-of-prayers-that-were-missed-during-travel/",
+        "explanation": "Stated as the Hanafi ruling.",
+        "supported": true
+      },
+      {
+        "claim": "Prayers missed during menstruation are exempt; prayers missed during istihada bleeding are made up.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/calculating-missed-prayers-and-menstruation/",
+        "explanation": "The answer states salah missed during menses is exempted while qaza is required for non-menses bleeding.",
+        "supported": true
+      },
+      {
+        "claim": "At the Trench, Asr was prayed after sunset, then Maghrib.",
+        "source_url": "https://sunnah.com/bukhari:596",
+        "explanation": "Captured narration from Jabir.",
+        "supported": true
+      },
+      {
+        "claim": "Prayer is a duty on the believers at the appointed times.",
+        "source_url": "https://quran.com/4/103",
+        "explanation": "Quoted from the captured translation.",
+        "supported": true
+      },
+      {
+        "claim": "Do not lose hope in Allah's mercy, for Allah certainly forgives all sins.",
+        "source_url": "https://quran.com/39/53",
+        "explanation": "Quoted from the captured translation.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "ab04c9313136b8d40585944f4e00926ee2275440ae54e5bac8fced05d77e7243"
+  },
+  "prepared_at": "2026-12-11T06:13:29.016Z",
+  "state": "awaiting_release"
+}

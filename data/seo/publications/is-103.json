@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "id": "is-103",
+  "action": "new_article",
+  "target_path": "/blog/how-many-rakats-in-each-prayer",
+  "source_file": "data/blog/en/how-many-rakats-in-each-prayer.mdx",
+  "assignment_sha256": "5714777c3e1ee80f9a068d69e1454db307631a8c6da751e960a53ca8558959a6",
+  "baseline_sha256": null,
+  "content_sha256": "5633d41d929da1bf05b7e7ec2baaad75752ebebe834326abde5fd3043b47bb9c",
+  "marker": "46d00dd76114d1ee666e4c93",
+  "hero": {
+    "src": "/static/images/blog/how-many-rakats-in-each-prayer.webp",
+    "alt": "How Many Rakats in Each Prayer? title card on a green background",
+    "sha256": "329921afc340d8ab3bb863120db86b8c76cd854e8a53a42261631b7788a3784d"
+  },
+  "sources": [
+    {
+      "url": "https://daruliftabirmingham.co.uk/how-to-do-qadha-of-the-five-daily-prayers/",
+      "title": "Darul Ifta Birmingham: How to do qadha of the five daily prayers",
+      "supports": "Lists the Hanafi rakats of each prayer: Fajr 2 sunnah muakkadah and 2 fardh; Zuhr 4 SM, 4 fardh, 2 SM, 2 nafl; Asr 4 sunnat ghair muakkadah and 4 fardh; Maghrib 3 fardh, 2 SM, 2 nafl; Isha 4 SGM, 4 fardh, 2 SM, 2 nafl, 3 witr, 2 nafl.",
+      "checked_at": "2026-12-11T06:13:58.168Z",
+      "content_sha256": "3ce21c3362cd6c2af4fc184604aec019c5ac214fb4a34a4772676f2d82e6c4ef"
+    },
+    {
+      "url": "https://sunnah.com/muslim:685a",
+      "title": "Sahih Muslim 685a: prayer first prescribed as two rakats",
+      "supports": "Aisha: prayer was prescribed as two rak'ahs at home and on journey; the travel prayer remained and an addition was made at residence.",
+      "checked_at": "2026-12-11T06:14:03.526Z",
+      "content_sha256": "0a8c07c42427909512c419d37045ec25b7d4dec13a8233dc07e245361c3453d6"
+    },
+    {
+      "url": "https://sunnah.com/muslim:687a",
+      "title": "Sahih Muslim 687a: four when resident, two when travelling",
+      "supports": "Ibn Abbas: Allah prescribed prayer as four rak'ahs when resident, two when travelling and one when danger is present.",
+      "checked_at": "2026-12-11T06:14:04.893Z",
+      "content_sha256": "57c7e82668ba720b986f9af582698fdc61909c1cce020d0597527f76c5892786"
+    },
+    {
+      "url": "https://sunnah.com/muslim:728a",
+      "title": "Sahih Muslim 728a: twelve rak'ahs and a house in Paradise",
+      "supports": "Umm Habiba: a house will be built in Paradise for anyone who prays twelve rak'ahs in a day and night.",
+      "checked_at": "2026-12-11T06:14:03.899Z",
+      "content_sha256": "38a7e009665d703aa08a869fbb6bb251777fb2479406d8e64993505f18165484"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1180",
+      "title": "Sahih al-Bukhari 1180: ten rak'ahs remembered by Ibn Umar",
+      "supports": "Ibn Umar: two before Zuhr and two after, two after Maghrib, two after Isha, two before Fajr.",
+      "checked_at": "2026-12-11T06:14:04.251Z",
+      "content_sha256": "bbc36e9602b2a10dde4016796398fe9377b255a69db0373eb70516c2c3f49f99"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1172",
+      "title": "Sahih al-Bukhari 1172: two rak'ahs after Jumu'ah",
+      "supports": "Ibn Umar prayed with the Prophet two rak'ahs after Zuhr, Maghrib, Isha and the Jumua prayers.",
+      "checked_at": "2026-12-11T06:14:04.443Z",
+      "content_sha256": "92e972df501669645973b7a4dbc0d89e5d29184880b7352ddc23d9ec93ac5336"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/explaining-differences-between-hanafi-and-shafii-positions-in-common-acts-of-worship/",
+      "title": "Darul Ifta Birmingham: Hanafi and Shafi'i positions in common acts of worship",
+      "supports": "Hanafis follow Aisha's hadith of four emphasised sunnah before Dhuhr because she saw his home prayers; there are numerous opinions on how witr is performed.",
+      "checked_at": "2026-12-11T06:14:02.179Z",
+      "content_sha256": "10eed8f6890f508691c65c41ac1151b00e0c59db869c8ba4774c1ba4975dcb1d"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/witr-salah/",
+      "title": "Darul Ifta Birmingham: Witr salah",
+      "supports": "Witr is wajib; three rakats with qunoot in the third and one salam; prayed after Isha; there is qadha for witr.",
+      "checked_at": "2026-12-11T06:14:08.646Z",
+      "content_sha256": "f3cc696bdf22fe46a015001e9314773171e4fd4e16c5e42751e086f0c0af060e"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/jumuah-salah/",
+      "title": "Darul Ifta Birmingham: Jumu'ah salah",
+      "supports": "Total rakats for Friday prayer is twelve: four sunnah muakkadah before the fardh and six sunnahs (four muakkadah) after it.",
+      "checked_at": "2026-12-11T06:13:59.389Z",
+      "content_sha256": "748ec2016bc4f125cf39d970976a6d21c907dff038d46eb9b8690a91d3c8fb44"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/the-2-rakaats-sunnah-after-4-sunnah-of-jumuah/",
+      "title": "Darul Ifta Birmingham: The 2 rakats after the 4 sunnah of Jumu'ah",
+      "supports": "Hanafi: the four rak'ahs after Jumu'ah fard are sunnah mu'akkadah; the two after them are ghayr mu'akkadah.",
+      "checked_at": "2026-12-11T06:14:00.268Z",
+      "content_sha256": "14a1991e806737d44dac0c45fc4594d78416fbb79d4eb3c38e1ca6a512ab36eb"
+    },
+    {
+      "url": "https://quran.com/4/101",
+      "title": "Quran 4:101: shortening prayer when travelling",
+      "supports": "Translation: When you travel through the land, it is permissible for you to shorten the prayer.",
+      "checked_at": "2026-12-11T06:14:06.476Z",
+      "content_sha256": "81d9d03742131f759a1dca76750e6517fa88bb0341a236f427da3005c023c785"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/qadha-of-prayers-that-were-missed-during-travel/",
+      "title": "Darul Ifta Birmingham: prayers during travel",
+      "supports": "During travel the obligatory rakahs of Dhuhr, Asr and Isha are reduced to two; Fajr, Maghrib and witr remain unchanged.",
+      "checked_at": "2026-12-11T06:14:00.909Z",
+      "content_sha256": "ab7b2b18e11136de1e78b379986f590ce1b41940c7f5d2952c864b4c55d5e69f"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "New article for the assigned question how many rakats in each prayer, at the assigned target. Fard counts and the full Hanafi breakdown were compared with Darul Ifta Birmingham's five-daily-prayers answer; hadith with sunnah.com captures and Quran 4:101 with quran.com, fetched 11 December 2026. Sunnah counts are explicitly labelled Hanafi and readers of other schools are told to ask a scholar of their school, since no approved captured source gives the Shafi'i, Maliki or Hanbali tables. The Jumu'ah fard of two rakats follows from Darul Ifta Birmingham's stated total of twelve with four before and six after. Bukhari 350 returned HTTP 403, so the 'originally two rakats' report is cited from Sahih Muslim 685a. An uncited 'recited aloud' column was dropped from the first draft. The article does not claim which twelve rak'ahs Muslim 728a refers to. Hero is the local generator's meadow title card, inspected; not AI-generated. No app CTA; links to /prayer-times and the five prayer guides.",
+    "claim_checks": [
+      {
+        "claim": "Fard rakats: Fajr 2, Dhuhr 4, Asr 4, Maghrib 3, Isha 4; full Hanafi breakdown including sunnah, nafl and witr as tabulated.",
+        "source_url": "https://daruliftabirmingham.co.uk/how-to-do-qadha-of-the-five-daily-prayers/",
+        "explanation": "The answer lists each prayer's sunnah, fardh, nafl and witr rakats exactly as in the table.",
+        "supported": true
+      },
+      {
+        "claim": "Prayer was prescribed as two rakats; the travel prayer remained and residence prayer was increased.",
+        "source_url": "https://sunnah.com/muslim:685a",
+        "explanation": "Aisha's report in the captured translation says this.",
+        "supported": true
+      },
+      {
+        "claim": "Four rakats for the resident, two for the traveller, one in danger.",
+        "source_url": "https://sunnah.com/muslim:687a",
+        "explanation": "Ibn Abbas' report in the captured translation says this.",
+        "supported": true
+      },
+      {
+        "claim": "A house in Paradise for twelve voluntary rakats in a day and night.",
+        "source_url": "https://sunnah.com/muslim:728a",
+        "explanation": "Umm Habiba's report in the captured translation says this.",
+        "supported": true
+      },
+      {
+        "claim": "Ibn Umar remembered ten rakats: two before and after Dhuhr, two after Maghrib, two after Isha, two before Fajr.",
+        "source_url": "https://sunnah.com/bukhari:1180",
+        "explanation": "Stated in the captured translation.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafis pray four before Dhuhr following Aisha's report because she saw his prayers at home; numerous opinions on witr.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/explaining-differences-between-hanafi-and-shafii-positions-in-common-acts-of-worship/",
+        "explanation": "The answer gives this reasoning and notes numerous opinions on witr.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafi witr is three rakats with one salam and qunoot in the third, wajib, and made up if missed.",
+        "source_url": "https://daruliftabirmingham.co.uk/witr-salah/",
+        "explanation": "Stated in the witr answer from Darul Ifta Birmingham.",
+        "supported": true
+      },
+      {
+        "claim": "Jumu'ah totals twelve rakats: four emphasised before the fard and six after, of which four are emphasised.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/jumuah-salah/",
+        "explanation": "Stated; the two-rakat fard is the remainder of the twelve.",
+        "supported": true
+      },
+      {
+        "claim": "The four after Jumu'ah are emphasised; the last two are not.",
+        "source_url": "https://daruliftabirmingham.co.uk/the-2-rakaats-sunnah-after-4-sunnah-of-jumuah/",
+        "explanation": "Stated in the Hanafi answer with Radd al-Muhtar reference.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet prayed two rakats after Jumu'ah.",
+        "source_url": "https://sunnah.com/bukhari:1172",
+        "explanation": "Ibn Umar's report in the captured translation.",
+        "supported": true
+      },
+      {
+        "claim": "Shortening prayer is permitted when travelling.",
+        "source_url": "https://quran.com/4/101",
+        "explanation": "The captured translation of 4:101 states this permission.",
+        "supported": true
+      },
+      {
+        "claim": "On travel Dhuhr, Asr and Isha become two; Fajr, Maghrib and witr unchanged (Hanafi).",
+        "source_url": "https://daruliftabirmingham.co.uk/qadha-of-prayers-that-were-missed-during-travel/",
+        "explanation": "Stated in the answer as the Hanafi ruling.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "d1de7200a319863d76db99ba31bcb3ae7fa4fdf005ed158e7902bd4311b8d1ca"
+  },
+  "prepared_at": "2026-12-11T06:16:29.295Z",
+  "state": "awaiting_release"
+}
