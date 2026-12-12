@@ -7536,7 +7536,7 @@
       "target_path": "/blog/where-can-a-muslim-pray",
       "source_file": "data/blog/en/where-can-a-muslim-pray.mdx",
       "action": "new_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer where can a muslim pray. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/prayer-times",
@@ -7555,7 +7555,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -7585,7 +7585,17 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "842fe8e527aded3e7cb7f77aec9daa719b6c1ec6496a93382f70d1882a86cb03",
+        "marker": "7ccec0967418da3ac0795848",
+        "audit_file": "data/seo/publications/is-104.json",
+        "hero": {
+          "src": "/static/images/blog/where-can-a-muslim-pray.webp",
+          "alt": "Where Can a Muslim Pray? title card on a green background",
+          "sha256": "73f6d4ffc99db61e5dd0c4067fffa769fe5d03129ea37b8f30878ad68b22c839"
+        }
+      }
     },
     {
       "id": "is-105",
@@ -7597,7 +7607,7 @@
       "target_path": "/blog/why-is-salah-important",
       "source_file": "data/blog/en/why-is-salah-important.mdx",
       "action": "new_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer why is salah important. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/prayer-times",
@@ -7628,7 +7638,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -7658,7 +7668,17 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "d0b86c945f0c85d12ef8ffecda5f14912a7b1a99019e292d9a5ea56f4a51e548",
+        "marker": "6d838570782aacad0fe8571b",
+        "audit_file": "data/seo/publications/is-105.json",
+        "hero": {
+          "src": "/static/images/blog/why-is-salah-important.webp",
+          "alt": "Why Is Salah Important? title card on a soft cream and green background",
+          "sha256": "f985fab77be54413d593fbb80a35846d27fa894e5221c12b51ddea9176a0fc90"
+        }
+      }
     },
     {
       "id": "is-106",

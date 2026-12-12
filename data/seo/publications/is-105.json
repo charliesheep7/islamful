@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "is-105",
+  "action": "new_article",
+  "target_path": "/blog/why-is-salah-important",
+  "source_file": "data/blog/en/why-is-salah-important.mdx",
+  "assignment_sha256": "482ac1dbaf8235287b2bc4a4ecc25f27f01e76a4e015e2e787018af4e41b201f",
+  "baseline_sha256": null,
+  "content_sha256": "d0b86c945f0c85d12ef8ffecda5f14912a7b1a99019e292d9a5ea56f4a51e548",
+  "marker": "6d838570782aacad0fe8571b",
+  "hero": {
+    "src": "/static/images/blog/why-is-salah-important.webp",
+    "alt": "Why Is Salah Important? title card on a soft cream and green background",
+    "sha256": "f985fab77be54413d593fbb80a35846d27fa894e5221c12b51ddea9176a0fc90"
+  },
+  "sources": [
+    {
+      "url": "https://quran.com/4/103",
+      "title": "Quran 4:103",
+      "supports": "Performing prayers is a duty on the believers at the appointed times.",
+      "checked_at": "2026-12-12T02:08:06.917Z",
+      "content_sha256": "f97156db69a6fc3790084a624e2ef6596e64800407813f01f01985009e79c5c1"
+    },
+    {
+      "url": "https://quran.com/20/14",
+      "title": "Quran 20:14",
+      "supports": "Worship Me alone and establish prayer for My remembrance; context of revelation to Musa in Ibn Kathir.",
+      "checked_at": "2026-12-12T02:08:05.887Z",
+      "content_sha256": "685f8ade716e519969af22cbd98183b5fa254a95c853762c5e59656a5854e13c"
+    },
+    {
+      "url": "https://quran.com/29/45",
+      "title": "Quran 29:45",
+      "supports": "Genuine prayer should deter from indecency and wickedness.",
+      "checked_at": "2026-12-12T02:08:04.884Z",
+      "content_sha256": "0fc0b1ab7e5c2fe9c0cfb32f9b9e70f14f0821e8e12d9bee847ecfdaa52a7016"
+    },
+    {
+      "url": "https://quran.com/2/45",
+      "title": "Quran 2:45",
+      "supports": "Seek help through patience and prayer; it is a burden except for the humble.",
+      "checked_at": "2026-12-12T02:08:07.938Z",
+      "content_sha256": "f6e3f9212e7e8fb2dd3302164530c4066ff6b8f90eafcdbffae77ee65f3e35bb"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:528",
+      "title": "Sahih al-Bukhari 528",
+      "supports": "River parable: the five prayers blot out evil deeds.",
+      "checked_at": "2026-12-12T02:08:10.029Z",
+      "content_sha256": "9ee7d85a062322783eff1ab3c410070ed57725ca463c13a49242e755cadd82aa"
+    },
+    {
+      "url": "https://sunnah.com/muslim:233a",
+      "title": "Sahih Muslim 233a",
+      "supports": "Five prayers and Friday to Friday expiate what is between them if major sins are not committed.",
+      "checked_at": "2026-12-12T02:08:10.960Z",
+      "content_sha256": "ec281412b73eafdbde56e8dc58d51327cad52bf399c43210b9962b7ef74c9405"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:413",
+      "title": "Jami at-Tirmidhi 413",
+      "supports": "First deed called to account is salah; deficiencies completed from voluntary prayers; Darussalam grade sahih.",
+      "checked_at": "2026-12-12T02:08:09.966Z",
+      "content_sha256": "ef6f2ad01bd413b4372040ac2c098438dc8ed134764117040d7f179da2ef6799"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:527",
+      "title": "Sahih al-Bukhari 527",
+      "supports": "Dearest deed to Allah is prayer at its early fixed time, then dutifulness to parents.",
+      "checked_at": "2026-12-12T02:08:11.886Z",
+      "content_sha256": "b5e07083252c4b7b8d25d9549d1503109f33a96efc54e7fa413621dcb18daf9b"
+    },
+    {
+      "url": "https://sunnah.com/muslim:82",
+      "title": "Sahih Muslim 82a",
+      "supports": "Between man and polytheism and unbelief is the negligence of prayer.",
+      "checked_at": "2026-12-12T02:08:09.020Z",
+      "content_sha256": "ffdb34ab74a815b09fcae72b8a0227a50d7cceeba625a9f769a06402268f5b9a"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "New article for the assigned question why is salah important at the assigned target. Every quotation was compared with quran.com and sunnah.com captures fetched 12 December 2026. Bukhari 8 and Muslim 16a (Islam built on five) returned HTTP 403, so the pillars point is only an internal link to the existing five pillars guide with no quoted hadith. The Muslim 82 warning is quoted exactly and the article declines to rule on how it applies to individuals, leaving that to scholars. The Muslim 233a condition about major sins is kept. Tirmidhi 413's grade is stated as shown on sunnah.com. The statement that 20:14 was addressed to Musa follows the quran.com capture's Ibn Kathir heading 'The First Revelation to Musa'. Hero is the local generator's dawn title card, inspected; not AI-generated. No app CTA; links to /prayer-times, /qibla-finder and existing prayer guides.",
+    "claim_checks": [
+      {
+        "claim": "Prayer is a duty on the believers at the appointed times.",
+        "source_url": "https://quran.com/4/103",
+        "explanation": "Quoted translation matches capture.",
+        "supported": true
+      },
+      {
+        "claim": "Establish prayer for My remembrance, said to Musa.",
+        "source_url": "https://quran.com/20/14",
+        "explanation": "Translation matches; capture's tafsir heading is 'The First Revelation to Musa'.",
+        "supported": true
+      },
+      {
+        "claim": "Genuine prayer should deter from indecency and wickedness.",
+        "source_url": "https://quran.com/29/45",
+        "explanation": "Exact translation in capture.",
+        "supported": true
+      },
+      {
+        "claim": "Seek help through patience and prayer; a burden except for the humble.",
+        "source_url": "https://quran.com/2/45",
+        "explanation": "Exact translation in capture.",
+        "supported": true
+      },
+      {
+        "claim": "River parable for the five prayers blotting out evil deeds.",
+        "source_url": "https://sunnah.com/bukhari:528",
+        "explanation": "Narration and quoted sentence match capture.",
+        "supported": true
+      },
+      {
+        "claim": "Five prayers and Friday to Friday expiate if major sins are not committed.",
+        "source_url": "https://sunnah.com/muslim:233a",
+        "explanation": "Capture contains this text.",
+        "supported": true
+      },
+      {
+        "claim": "First deed judged is salah; deficiencies completed from voluntary prayers; sahih per Darussalam.",
+        "source_url": "https://sunnah.com/tirmidhi:413",
+        "explanation": "Text and Grade Sahih (Darussalam) in capture.",
+        "supported": true
+      },
+      {
+        "claim": "Dearest deed is prayer at its early fixed time, then dutifulness to parents, asked by Abdullah.",
+        "source_url": "https://sunnah.com/bukhari:527",
+        "explanation": "Capture narrated by Abdullah with these answers.",
+        "supported": true
+      },
+      {
+        "claim": "Between man and polytheism and unbelief is the negligence of prayer.",
+        "source_url": "https://sunnah.com/muslim:82",
+        "explanation": "Exact translation in capture.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "8093008b9ebc21b0c79b5299c2dbb37df82f5f031eaae3f3bcf63cb4f5361f39"
+  },
+  "prepared_at": "2026-12-12T02:11:24.441Z",
+  "state": "awaiting_release"
+}

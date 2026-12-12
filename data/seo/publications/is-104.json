@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "id": "is-104",
+  "action": "new_article",
+  "target_path": "/blog/where-can-a-muslim-pray",
+  "source_file": "data/blog/en/where-can-a-muslim-pray.mdx",
+  "assignment_sha256": "c0ebfd2a6734ddd24d9541c06751f93dfc2f74b8fd02041d1663c35dbc98eff1",
+  "baseline_sha256": null,
+  "content_sha256": "842fe8e527aded3e7cb7f77aec9daa719b6c1ec6496a93382f70d1882a86cb03",
+  "marker": "7ccec0967418da3ac0795848",
+  "hero": {
+    "src": "/static/images/blog/where-can-a-muslim-pray.webp",
+    "alt": "Where Can a Muslim Pray? title card on a green background",
+    "sha256": "73f6d4ffc99db61e5dd0c4067fffa769fe5d03129ea37b8f30878ad68b22c839"
+  },
+  "sources": [
+    {
+      "url": "https://sunnah.com/muslim:521",
+      "title": "Sahih Muslim 521",
+      "supports": "The earth has been made pure and a mosque for the Prophet, so whenever the time of prayer comes one should pray wherever he is.",
+      "checked_at": "2026-12-12T02:07:55.343Z",
+      "content_sha256": "86719f562b2efe91434cdabb461cf0be233ae93b33b031c541b0246bd15c987b"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:317",
+      "title": "Jami at-Tirmidhi 317",
+      "supports": "All of the earth is a masjid except the graveyard and the washroom; Darussalam grade sahih; al-Tirmidhi notes idtirab in its narration.",
+      "checked_at": "2026-12-12T02:07:56.235Z",
+      "content_sha256": "143911295d7dfda32f4fc8cd62cd03df34b045510f10f76e39e96147df8562b3"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:346",
+      "title": "Jami at-Tirmidhi 346",
+      "supports": "Ibn Umar: prohibition of prayer in seven places; graded hasan by Darussalam.",
+      "checked_at": "2026-12-12T02:07:57.172Z",
+      "content_sha256": "91ee2aed8c6a50fc8550cbcf61471f2d36cb91030a8738969104ce0736f176ae"
+    },
+    {
+      "url": "https://sunnah.com/muslim:972",
+      "title": "Sahih Muslim 972a",
+      "supports": "Do not sit on graves and do not pray facing them.",
+      "checked_at": "2026-12-12T02:07:57.940Z",
+      "content_sha256": "29e7aa3d1018919fc97ede77042b3f2344e29ed868c2bf800739c798b2b1e2b2"
+    },
+    {
+      "url": "https://sunnah.com/muslim:360",
+      "title": "Sahih Muslim 360a",
+      "supports": "Prayer in sheepfolds permitted; not where camels lie down.",
+      "checked_at": "2026-12-12T02:07:58.728Z",
+      "content_sha256": "e2680d46b81143f4baf1f32a88481c157c6c9ee627b4f3cf597c15ccc8130566"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:432",
+      "title": "Sahih al-Bukhari 432",
+      "supports": "Offer some of your nawafil prayers at home and do not take houses as graves.",
+      "checked_at": "2026-12-12T02:07:59.510Z",
+      "content_sha256": "7dc617a01ff6cb09f9cf647858a8583a1a1db90f47aec07f6a3992b4a5c9b8a5"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:567",
+      "title": "Sunan Abi Dawud 567",
+      "supports": "Do not prevent women from the mosque, but their houses are better for them.",
+      "checked_at": "2026-12-12T02:08:00.303Z",
+      "content_sha256": "9a16e2766ae36f8cf5da0ed493a923d0fc9e86b1da92ccc0b9cdd7f97399f66a"
+    },
+    {
+      "url": "https://quran.com/2/144",
+      "title": "Quran 2:144",
+      "supports": "Turn your faces towards the Sacred Mosque wherever you are.",
+      "checked_at": "2026-12-12T02:08:02.651Z",
+      "content_sha256": "f561e2ee6205372b83704c06b963a4471ff8037515825fe247d6185ef5e0351b"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1100",
+      "title": "Sahih al-Bukhari 1100",
+      "supports": "Anas prayed voluntary prayer riding a donkey facing away from the qibla, following the Prophet.",
+      "checked_at": "2026-12-12T02:08:03.421Z",
+      "content_sha256": "b54654053420b8ca66eea66b85e30f649302c553dbd873186cb0a7ba6bc02978"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/can-one-pray-in-the-bathroom/",
+      "title": "Darul Ifta Birmingham: Can one pray in the bathroom?",
+      "supports": "A place free of impurity is a condition of salah; public bathrooms not permissible; ask a teacher or dean for a prayer room; institutions are usually happy to comply.",
+      "checked_at": "2026-12-12T02:08:58.539Z",
+      "content_sha256": "c2d8e7dec041750274068d6d8faf8f865ff2c05c9ad95bbeb93a0b98b2fd4c1e"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/what-is-the-minimum-valid-way-to-perform-salah-when-facing-difficulties-due-to-cold-weather-and-work-environment/",
+      "title": "Darul Ifta Birmingham: Minimum valid way to perform salah with cold weather and work difficulties",
+      "supports": "Healthy person not in a moving vehicle may not pray seated; in a moving vehicle seek to pray standing first, otherwise seated facing qibla and repeat at home; seek workplace concessions; cites Radd al-Muhtar.",
+      "checked_at": "2026-12-12T02:09:00.045Z",
+      "content_sha256": "69d931375fd9c13dd1291f8cf72d81434a94b7d13b0c1ec2b4edabeaddbb7bb2"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "New article for the assigned question where can a muslim pray at the assigned target. Every hadith and verse was compared with sunnah.com and quran.com captures fetched 12 December 2026; Bukhari 335 returned HTTP 403 so the 'earth made a mosque' report is cited from Sahih Muslim 521. Grades are stated only as shown on sunnah.com (Darussalam), and al-Tirmidhi's own note on inconsistency in 317 is reported from the captured Arabic. Practical rulings on bathrooms, seated prayer and workplaces are attributed to Darul Ifta Birmingham and labelled as citing Hanafi works, with readers told other schools may differ; the bathroom fatwa's verse citation was not reproduced because its reference appeared mislabelled. No claim is made about praying in churches or other places not covered by captured sources. Hero is the local generator's garden title card, inspected; not AI-generated. No app CTA; links to /prayer-times, /qibla-finder and existing prayer guides.",
+    "claim_checks": [
+      {
+        "claim": "The earth was made pure and a mosque for the Prophet, so one prays wherever he is when the time comes.",
+        "source_url": "https://sunnah.com/muslim:521",
+        "explanation": "Quoted translation matches the captured text.",
+        "supported": true
+      },
+      {
+        "claim": "All of the earth is a masjid except the graveyard and the washroom; Darussalam sahih; al-Tirmidhi noted inconsistency in its chain.",
+        "source_url": "https://sunnah.com/tirmidhi:317",
+        "explanation": "Capture contains the English text, Grade Sahih (Darussalam) and al-Tirmidhi's remark that the hadith has idtirab.",
+        "supported": true
+      },
+      {
+        "claim": "Prohibition of prayer in seven places listed, graded hasan by Darussalam.",
+        "source_url": "https://sunnah.com/tirmidhi:346",
+        "explanation": "List and grade match the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Do not sit on graves and do not pray facing them.",
+        "source_url": "https://sunnah.com/muslim:972",
+        "explanation": "Exact translation in capture.",
+        "supported": true
+      },
+      {
+        "claim": "Prayer in sheepfolds yes, where camels lie down no.",
+        "source_url": "https://sunnah.com/muslim:360",
+        "explanation": "Capture contains both questions and answers.",
+        "supported": true
+      },
+      {
+        "claim": "Face the Sacred Mosque wherever you are.",
+        "source_url": "https://quran.com/2/144",
+        "explanation": "Quoted phrase matches the captured translation.",
+        "supported": true
+      },
+      {
+        "claim": "Anas prayed riding a donkey facing away from the qibla and said he followed the Prophet; this concerns voluntary prayer.",
+        "source_url": "https://sunnah.com/bukhari:1100",
+        "explanation": "Capture's chapter is 'To offer the Nawafil while riding a donkey' with the narration.",
+        "supported": true
+      },
+      {
+        "claim": "A place free of impurity is a condition of salah; public bathrooms not permissible; ask teacher, dean or manager for a room; institutions usually happy to comply.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/can-one-pray-in-the-bathroom/",
+        "explanation": "All points stated in the fatwa answer.",
+        "supported": true
+      },
+      {
+        "claim": "Healthy person not in a moving vehicle may not pray seated; moving vehicle exception with repetition at home; seek workplace concessions or alternative work; cites Radd al-Muhtar.",
+        "source_url": "https://daruliftabirmingham.co.uk/what-is-the-minimum-valid-way-to-perform-salah-when-facing-difficulties-due-to-cold-weather-and-work-environment/",
+        "explanation": "Answer text states each point and its references include Radd Al-Muhtaar.",
+        "supported": true
+      },
+      {
+        "claim": "Offer some nawafil at home and do not make houses graves.",
+        "source_url": "https://sunnah.com/bukhari:432",
+        "explanation": "Exact quoted translation.",
+        "supported": true
+      },
+      {
+        "claim": "Do not prevent women from the mosque but their houses are better for them.",
+        "source_url": "https://sunnah.com/abudawud:567",
+        "explanation": "Exact quoted translation.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "125fbb42e28f51f6fba5be17d09aa175ccb166f7921152b8a8647c144e7fb338"
+  },
+  "prepared_at": "2026-12-12T02:10:39.002Z",
+  "state": "awaiting_release"
+}
