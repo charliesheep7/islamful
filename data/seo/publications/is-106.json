@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "is-106",
+  "action": "update_article",
+  "target_path": "/blog/how-to-calculate-zakat",
+  "source_file": "data/blog/en/how-to-calculate-zakat.mdx",
+  "assignment_sha256": "930ad5916470856e8d12d9b1cac63c050ce1d5540837cc5b7ea66899e664b878",
+  "baseline_sha256": "4d3c0d8e4c3e5d0bf9286834ec2cd87a5f750f4b881eec9c1ff2d9157265eef9",
+  "content_sha256": "576ceb600eb8047afbe432023360199463289179f8666a44bab209f1d137e5f7",
+  "marker": "7ae375b415af0e45e49fe055",
+  "sources": [
+    {
+      "url": "https://quran.com/2/43",
+      "title": "Quran 2:43 (Clear Quran translation)",
+      "supports": "Command to establish prayer and pay alms-tax (zakat).",
+      "checked_at": "2026-12-13T03:33:18.370Z",
+      "content_sha256": "7706b916192c1729e2ec00fc96a1d8686c4251b55418ddd398d2750906a1e90c"
+    },
+    {
+      "url": "https://sunnah.com/muslim:16a",
+      "title": "Sahih Muslim 16a: Islam is built on five",
+      "supports": "Payment of zakat is one of the five pillars Islam is raised on.",
+      "checked_at": "2026-12-13T03:33:19.749Z",
+      "content_sha256": "494a5120fca9a4d697e124914fb5e942fee556f845ce895f13f2c9b8dfb15816"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1395",
+      "title": "Sahih al-Bukhari 1395: Mu'adh sent to Yemen",
+      "supports": "Zakat is obligatory, taken from the wealthy and given to the poor.",
+      "checked_at": "2026-12-13T03:33:19.118Z",
+      "content_sha256": "ac32a41671ae8f7d3c5344e80c3f4f5c2ab0a55d83ab99803d44b54fc76c3e1d"
+    },
+    {
+      "url": "https://quran.com/9/103",
+      "title": "Quran 9:103 (Clear Quran translation)",
+      "supports": "Charity taken from wealth to purify and bless the givers.",
+      "checked_at": "2026-12-13T03:33:17.206Z",
+      "content_sha256": "6dab196c62fd26ee59f4b4e07cb34ea085d984b49aecccc57d3781e152717509"
+    },
+    {
+      "url": "https://quran.com/9/60",
+      "title": "Quran 9:60 (Clear Quran translation)",
+      "supports": "The eight categories of zakat recipients; an obligation from Allah.",
+      "checked_at": "2026-12-13T03:33:16.003Z",
+      "content_sha256": "62536bb2da948dd854c05cd91da109be2995679ff94d60660d2fa52cc1114372"
+    },
+    {
+      "url": "https://sunnah.com/muslim:979a",
+      "title": "Sahih Muslim 979a: no zakat below five uqiyas of silver",
+      "supports": "Silver threshold of five uqiyas.",
+      "checked_at": "2026-12-13T03:33:37.993Z",
+      "content_sha256": "490dbb053505aa30835fa348af732e7dcb181121562cb821c816f8cd2cac095d"
+    },
+    {
+      "url": "https://www.zakat.org/what-is-zakat",
+      "title": "Zakat Foundation of America: What Is Zakat?",
+      "supports": "2.5% after a year; hawl begins at nisab; 85 g gold nisab; types of zakatable wealth; zakat al-mal vs zakat al-fitr paid before Eid prayer with no threshold.",
+      "checked_at": "2026-12-13T03:33:35.484Z",
+      "content_sha256": "04d7d7f5d39cff22d1ca1a713870b57152ba34721fb835a1b71cc33044f1a9d8"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "Update adds a direct answer to 'what is zakat' (definition, pillar status, purpose, eight recipients, zakat al-mal vs al-fitr) to the existing calculation guide, preserving title, date, author, tags and hero. Sources captured 13 December 2026. Earlier links to National Zakat Foundation, Islamic Relief and IslamQA were removed because those domains are outside the approved source list or returned HTTP 403, so they could not be re-checked; the school-specific statements that depended on them (lunar-year treatment of mid-year acquisitions, jewellery positions, share and debt rules) were replaced with neutral directions to consult the reader's authority. The 87.48/612.36 and 85/595 gram figures are described only as the calculator's built-in options (verified in components/tools/ZakatCalculator.tsx), not as sourced rulings; the 85 g gold nisab is attributed to Zakat Foundation of America. The 'purification and growth' gloss of the word zakat is linguistic background tied to 9:103 (tuzakkihim). Quran quotations are the Clear Quran (Khattab) wording from quran.com captures; hadith wording from sunnah.com captures. sunnah.com/bukhari:8 returned HTTP 403, so Muslim 16a is used for the five pillars. Worked example figures are labelled illustrative.",
+    "claim_checks": [
+      {
+        "claim": "Quran 2:43 commands establishing prayer and paying alms-tax.",
+        "source_url": "https://quran.com/2/43",
+        "explanation": "Capture text: 'Establish prayer, pay alms-tax, and bow down with those who bow down.'",
+        "supported": true
+      },
+      {
+        "claim": "Payment of zakat is one of the five things Islam is built on.",
+        "source_url": "https://sunnah.com/muslim:16a",
+        "explanation": "Capture lists oneness of Allah, prayer, payment of Zakat, fast of Ramadan, Pilgrimage.",
+        "supported": true
+      },
+      {
+        "claim": "Zakat is taken from the wealthy and given to the poor.",
+        "source_url": "https://sunnah.com/bukhari:1395",
+        "explanation": "Capture quotes 'it is to be taken from the wealthy among them and given to the poor.'",
+        "supported": true
+      },
+      {
+        "claim": "Quran 9:103 describes charity taken from wealth to purify and bless.",
+        "source_url": "https://quran.com/9/103",
+        "explanation": "Capture: 'Take from their wealth ˹O Prophet˺ charity to purify and bless them'.",
+        "supported": true
+      },
+      {
+        "claim": "Quran 9:60 names eight categories of recipients and calls it an obligation from Allah.",
+        "source_url": "https://quran.com/9/60",
+        "explanation": "Capture lists poor, needy, administrators, hearts attracted, slaves, debtors, Allah's cause, travellers; '˹This is˺ an obligation from Allah.'",
+        "supported": true
+      },
+      {
+        "claim": "No zakat on less than five uqiyas of silver.",
+        "source_url": "https://sunnah.com/muslim:979a",
+        "explanation": "Capture: 'on less than five uqiyas (of silver).'",
+        "supported": true
+      },
+      {
+        "claim": "Zakat is 2.5% after a year; the hawl begins when wealth reaches nisab of 85 g gold; zakatable wealth types; zakat al-fitr is per household member, before Eid prayer, no threshold.",
+        "source_url": "https://www.zakat.org/what-is-zakat",
+        "explanation": "Capture states each of these points in the How Much Is Zakat's Payment, What Wealth and Zakat Al-Mal and Zakat Al-Fitr sections.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "29b4fdde7813722cd718f723890c524660ffca79ee49211d43951d44cb967f59"
+  },
+  "prepared_at": "2026-12-13T03:35:08.239Z",
+  "state": "awaiting_release"
+}

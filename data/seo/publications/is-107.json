@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "id": "is-107",
+  "action": "new_article",
+  "target_path": "/blog/who-is-eligible-for-zakat",
+  "source_file": "data/blog/en/who-is-eligible-for-zakat.mdx",
+  "assignment_sha256": "0e3a4414ae9f361ebf3ca8ebf10fc61041a0c29960523032e9e43a31b5b428ef",
+  "baseline_sha256": null,
+  "content_sha256": "a389250a09b7af1ff1252ee4f37c0de7808237036867d6e3a48cde8bd7f05448",
+  "marker": "240dbbd73ea38b8c861ae696",
+  "hero": {
+    "src": "/static/images/blog/who-is-eligible-for-zakat.webp",
+    "alt": "Who Is Eligible for Zakat? title card on a soft green background",
+    "sha256": "4b0d705b0800c09c9f8b0be78179b40c60493bb653a013a245ea209ab42e1b69"
+  },
+  "sources": [
+    {
+      "url": "https://quran.com/9/60",
+      "title": "Quran 9:60",
+      "supports": "The eight categories of zakat recipients.",
+      "checked_at": "2026-12-13T03:35:33.040Z",
+      "content_sha256": "631af8d30840ca498ee2f0b88b1bde708f84451bdfdfa574014cb89fbf782ee1"
+    },
+    {
+      "url": "https://quran.com/2/273",
+      "title": "Quran 2:273",
+      "supports": "Needy people who do not beg may be thought not in need.",
+      "checked_at": "2026-12-13T03:35:34.241Z",
+      "content_sha256": "ae7013a123edaa001e5727b3bec24ab26ddbf0799899bd5547a47f56185c4239"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1479",
+      "title": "Sahih al-Bukhari 1479",
+      "supports": "Definition of the poor person who lacks enough for his needs and does not beg.",
+      "checked_at": "2026-12-13T03:35:37.757Z",
+      "content_sha256": "0529d208f6d85022cf985656cee7517200a0fee2751a67a123020762f7eddc87"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1633",
+      "title": "Sunan Abi Dawud 1633",
+      "supports": "No share in sadaqah for a rich man or one strong and able to earn.",
+      "checked_at": "2026-12-13T03:35:35.980Z",
+      "content_sha256": "1f30a924e58e2a0f9d5bd3e616a93f5c95d5ac02013e6663fd4b4eb59505cf22"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1634",
+      "title": "Sunan Abi Dawud 1634",
+      "supports": "Sadaqah may not be given to a rich man or one strong and sound in limbs.",
+      "checked_at": "2026-12-13T03:35:37.207Z",
+      "content_sha256": "8c4122b814231efbedb3bdc4987708afa01e379a7ffb7ff9cc0ec41ac79c0659"
+    },
+    {
+      "url": "https://sunnah.com/nasai:2598",
+      "title": "Sunan an-Nasa'i 2598",
+      "supports": "Parallel narration: no share for the rich or strong able to earn.",
+      "checked_at": "2026-12-13T03:35:36.319Z",
+      "content_sha256": "e8dcac656e9349166289e39bc7acb62ea1fe11caf993074840ef21d5249ad3dd"
+    },
+    {
+      "url": "https://sunnah.com/muslim:1044",
+      "title": "Sahih Muslim 1044",
+      "supports": "Man in debt told to wait for sadaqa to be given to him.",
+      "checked_at": "2026-12-13T03:35:36.859Z",
+      "content_sha256": "21d4766e2f8e0857fec82fb55b1f2a9a9aa87e5ab039b3433a2503010c5a1ca6"
+    },
+    {
+      "url": "https://sunnah.com/muslim:1069a",
+      "title": "Sahih Muslim 1069a",
+      "supports": "The Prophet's family do not eat sadaqa; chapter names Banu Hashim and Banu al-Muttalib.",
+      "checked_at": "2026-12-13T03:35:35.138Z",
+      "content_sha256": "53ee4ae14485da14ad9d903deaf7f04504bc661ab24dc9fd103d6d20532f0edd"
+    },
+    {
+      "url": "https://sunnah.com/muslim:1072a",
+      "title": "Sahih Muslim 1072a",
+      "supports": "Collectors get a share; sadaqat do not become the family of Muhammad.",
+      "checked_at": "2026-12-13T03:35:35.785Z",
+      "content_sha256": "472cbc26dd9244d2d07e697700857db2af7041a5d8786f11a2a11400ea898b08"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1466",
+      "title": "Sahih al-Bukhari 1466",
+      "supports": "Zainab giving zakat to her husband and orphans; double reward; chapter title.",
+      "checked_at": "2026-12-13T03:35:36.669Z",
+      "content_sha256": "cf619770955954edf4a1645071485570910cbfa007baa614eca902b2e1b5e2d9"
+    },
+    {
+      "url": "https://sunnah.com/muslim:1000a",
+      "title": "Sahih Muslim 1000a",
+      "supports": "Muslim's narration of the Zainab incident uses sadaqa; chapter on charity to relatives even if idolaters.",
+      "checked_at": "2026-12-13T03:35:37.585Z",
+      "content_sha256": "e3abb1a81117b6ef99e1bbe6dbf9d10e84b02d0f70c05b190ccc07ea02e9d48b"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/can-i-give-zakat-to-my-parents-who-are-in-financial-need/",
+      "title": "Darul Ifta Birmingham: Can I give zakat to my parents who are in financial need?",
+      "supports": "Zakat to parents is not valid; support them from your own wealth or gifts.",
+      "checked_at": "2026-12-13T03:35:53.419Z",
+      "content_sha256": "aa1a1909a7eb61b7404f199c7a7a8b1961f2e21e9234370c5b9df6cf2d920a44"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/can-a-person-give-zakat-to-his-mother-in-law/",
+      "title": "Darul Ifta Birmingham: Can a person give zakat to his mother in law?",
+      "supports": "No zakat to relatives by birth or marriage (Durr al-Mukhtar); mother-in-law allowed; items allowed with ownership.",
+      "checked_at": "2026-12-13T03:35:55.351Z",
+      "content_sha256": "874bd5df18ad44cc668bc353ba36b6b04a9a74ce6eca882bfa5e23cb6900ff28"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/can-i-give-zakat-to-a-woman-or-widow-who-is-poor-but-sons-are-rich/",
+      "title": "Darul Ifta Birmingham: Zakat to a poor widow whose sons are rich",
+      "supports": "Recipient must not own nisab beyond basic needs (Quduri); widow supported by sons still eligible.",
+      "checked_at": "2026-12-13T03:35:56.019Z",
+      "content_sha256": "16b23eb77dc7c47b8cd00c5b3a3410adf1423a4783867ae1608aa72553dfc3dc"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/it-is-permissible-to-give-zakat-to-my-fathers-brothers-children/",
+      "title": "Darul Ifta Birmingham: Zakat to my father's brother's children",
+      "supports": "Relatives order of priority (Hindiyya); cousins eligible if not dependent; tamlik definition to a poor Muslim except Banu Hashim.",
+      "checked_at": "2026-12-13T03:35:54.643Z",
+      "content_sha256": "82802d03e1ca6dfde5272f6c79f8ef7f9e6a895cdffb65e6f69dbf86a95181ae"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "New article for is-107 (who is eligible / not eligible for zakat) at the assigned target. Every quotation was compared with quran.com, sunnah.com and Darul Ifta Birmingham captures fetched 13 December 2026. School-specific rulings (nisab test for recipients, parents/children/spouse exclusion, Muslim-recipient requirement, tamlik) are labelled Hanafi and attributed to Darul Ifta Birmingham; no positions of other schools are stated. The Zainab hadith is presented as reported: Bukhari 1466 says Zakat and its chapter title names the husband, Muslim 1000a uses sadaqa, and the article leaves wife-to-husband zakat to the reader's scholar. Banu al-Muttalib is attributed only to Muslim's chapter heading. Quran 2:273 is used only for hidden need, not for non-Muslim recipients. Nisab gram figures are omitted; readers are sent to the zakat calculator. The worked example is illustrative and applies only the cited rules. Fatwa text containing HTML entities is paraphrased with attribution rather than quoted. Hero is the local generator's green title card, inspected; not AI-generated. No app CTA; links to /zakat-calculator, /blog/how-to-calculate-zakat and /blog/five-pillars-of-islam.",
+    "claim_checks": [
+      {
+        "claim": "Zakat is only for eight named groups.",
+        "source_url": "https://quran.com/9/60",
+        "explanation": "Quoted translation matches the capture exactly.",
+        "supported": true
+      },
+      {
+        "claim": "The poor is one who has not enough to satisfy his needs and does not beg.",
+        "source_url": "https://sunnah.com/bukhari:1479",
+        "explanation": "Quoted phrase matches capture.",
+        "supported": true
+      },
+      {
+        "claim": "Those unfamiliar think they are not in need because they do not beg.",
+        "source_url": "https://quran.com/2/273",
+        "explanation": "Quoted translation matches capture.",
+        "supported": true
+      },
+      {
+        "claim": "Nothing spare in it for a rich man or one strong and able to earn.",
+        "source_url": "https://sunnah.com/abudawud:1633",
+        "explanation": "Exact quote in capture, Farewell Pilgrimage context.",
+        "supported": true
+      },
+      {
+        "claim": "Parallel narration in an-Nasa'i.",
+        "source_url": "https://sunnah.com/nasai:2598",
+        "explanation": "Same incident and wording about rich and strong.",
+        "supported": true
+      },
+      {
+        "claim": "Sadaqah may not be given to a rich man or one strong and sound in limbs.",
+        "source_url": "https://sunnah.com/abudawud:1634",
+        "explanation": "Exact quote in capture.",
+        "supported": true
+      },
+      {
+        "claim": "Debtor told to wait until sadaqa arrives so it can be given to him.",
+        "source_url": "https://sunnah.com/muslim:1044",
+        "explanation": "Capture: 'Wait till we receive Sadaqa, so that we order that to be given to you.'",
+        "supported": true
+      },
+      {
+        "claim": "Collectors would get our share as others get it; sadaqat do not become the family of Muhammad.",
+        "source_url": "https://sunnah.com/muslim:1072a",
+        "explanation": "Both quoted phrases appear in capture.",
+        "supported": true
+      },
+      {
+        "claim": "Leave it, throw it; we do not eat the sadaqa; chapter names Banu Hashim and Banu al-Muttalib.",
+        "source_url": "https://sunnah.com/muslim:1069a",
+        "explanation": "Quote and chapter heading match capture.",
+        "supported": true
+      },
+      {
+        "claim": "Zainab: double reward, one for helping relatives and one for giving Zakat; chapter title on husband and orphans.",
+        "source_url": "https://sunnah.com/bukhari:1466",
+        "explanation": "Quote and chapter title match capture.",
+        "supported": true
+      },
+      {
+        "claim": "Muslim's narration uses sadaqa; chapter on charity to relatives even if idolaters.",
+        "source_url": "https://sunnah.com/muslim:1000a",
+        "explanation": "Capture shows sadaqa wording and chapter heading.",
+        "supported": true
+      },
+      {
+        "claim": "Zakat to parents is not valid; support them, give gifts; cannot give zakat to those you must maintain.",
+        "source_url": "https://daruliftabirmingham.co.uk/can-i-give-zakat-to-my-parents-who-are-in-financial-need/",
+        "explanation": "Paraphrase of fatwa dated 31 October 2026.",
+        "supported": true
+      },
+      {
+        "claim": "No zakat to relatives by birth or marriage per Durr al-Mukhtar; mother-in-law allowed; items with ownership allowed.",
+        "source_url": "https://daruliftabirmingham.co.uk/can-a-person-give-zakat-to-his-mother-in-law/",
+        "explanation": "Paraphrase matches fatwa text.",
+        "supported": true
+      },
+      {
+        "claim": "Recipient must not own nisab beyond basic needs; widow with rich sons still eligible.",
+        "source_url": "https://daruliftabirmingham.co.uk/can-i-give-zakat-to-a-woman-or-widow-who-is-poor-but-sons-are-rich/",
+        "explanation": "Paraphrase cites Mukhtasar al-Quduri as the fatwa does.",
+        "supported": true
+      },
+      {
+        "claim": "Priority to siblings, their children, then relatives; cousins eligible if not dependent; tamlik to a poor Muslim except Banu Hashim.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/it-is-permissible-to-give-zakat-to-my-fathers-brothers-children/",
+        "explanation": "Paraphrase of Hindiyya and Radd al-Muhtar quotations in the fatwa.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "8400d2e41244619de6e3b973892551b156e57cc4349b46355f682ea514ea3581"
+  },
+  "prepared_at": "2026-12-13T06:11:27.445Z",
+  "state": "awaiting_release"
+}

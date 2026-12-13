@@ -7690,7 +7690,7 @@
       "target_path": "/blog/how-to-calculate-zakat",
       "source_file": "data/blog/en/how-to-calculate-zakat.mdx",
       "action": "update_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer what is zakat. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Verify financial assumptions, current entry rules or health requirements against the relevant primary authority; date changeable facts. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/zakat-calculator",
@@ -7727,7 +7727,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -7757,7 +7757,12 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "576ceb600eb8047afbe432023360199463289179f8666a44bab209f1d137e5f7",
+        "marker": "7ae375b415af0e45e49fe055",
+        "audit_file": "data/seo/publications/is-106.json"
+      }
     },
     {
       "id": "is-107",
@@ -7769,7 +7774,7 @@
       "target_path": "/blog/who-is-eligible-for-zakat",
       "source_file": "data/blog/en/who-is-eligible-for-zakat.mdx",
       "action": "new_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer who is eligible for zakat; who is not eligible for zakat. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Verify financial assumptions, current entry rules or health requirements against the relevant primary authority; date changeable facts. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/zakat-calculator",
@@ -7812,7 +7817,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -7845,7 +7850,17 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "a389250a09b7af1ff1252ee4f37c0de7808237036867d6e3a48cde8bd7f05448",
+        "marker": "240dbbd73ea38b8c861ae696",
+        "audit_file": "data/seo/publications/is-107.json",
+        "hero": {
+          "src": "/static/images/blog/who-is-eligible-for-zakat.webp",
+          "alt": "Who Is Eligible for Zakat? title card on a soft green background",
+          "sha256": "4b0d705b0800c09c9f8b0be78179b40c60493bb653a013a245ea209ab42e1b69"
+        }
+      }
     },
     {
       "id": "is-108",
