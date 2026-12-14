@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "id": "is-108",
+  "action": "new_article",
+  "target_path": "/blog/how-to-pay-zakat",
+  "source_file": "data/blog/en/how-to-pay-zakat.mdx",
+  "assignment_sha256": "04962d555011a8e3ee7d9f551d542a1db28214d231eaca86c94e38c211b76906",
+  "baseline_sha256": null,
+  "content_sha256": "3e355f5c66de394e8f1634ce5909705cb3d353247ec9c8b8ab8e46b113183fa9",
+  "marker": "d083bacff5b51837a08c6684",
+  "hero": {
+    "src": "/static/images/blog/how-to-pay-zakat.webp",
+    "alt": "How to Pay Zakat title card on a soft green background",
+    "sha256": "194aa6615ee595036bda98ea9fe4675b31793d1bde5c159312c427c0c6f1c87b"
+  },
+  "sources": [
+    {
+      "url": "https://quran.com/9/60",
+      "title": "Quran 9:60",
+      "supports": "The eight groups who may receive zakat.",
+      "checked_at": "2026-12-14T02:08:34.017Z",
+      "content_sha256": "3ff2b7ced9ad948f8ea0acc1001fc87dafa0a0587d068691cb586efaa4c07230"
+    },
+    {
+      "url": "https://quran.com/9/103",
+      "title": "Quran 9:103",
+      "supports": "Zakat taken from wealth purifies and blesses the giver.",
+      "checked_at": "2026-12-14T02:08:34.916Z",
+      "content_sha256": "41fe39ee28a242899aac651edf46a43a313ccb612cfde7f4c0626710f40ca8d6"
+    },
+    {
+      "url": "https://quran.com/2/271",
+      "title": "Quran 2:271",
+      "supports": "Giving to the poor privately is better than giving publicly.",
+      "checked_at": "2026-12-14T02:08:36.088Z",
+      "content_sha256": "c15bf431f7ff33a34158d2c7e46a181a666e510cad42d7c470c636b2cde90f04"
+    },
+    {
+      "url": "https://quran.com/2/264",
+      "title": "Quran 2:264",
+      "supports": "Charity is wasted by reminders of generosity or hurtful words.",
+      "checked_at": "2026-12-14T02:08:37.249Z",
+      "content_sha256": "bce8e3b17d593eed601c39d59be8bc78651142cda39c3d00827e87615a8a1202"
+    },
+    {
+      "url": "https://quran.com/2/267",
+      "title": "Quran 2:267",
+      "supports": "Give from good wealth, not worthless things.",
+      "checked_at": "2026-12-14T02:08:38.204Z",
+      "content_sha256": "318c2ce2ffbefa1ba81cfb97b255ca2a3e7c02b361eb2efc2cbcefad0d9005e5"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1395",
+      "title": "Sahih al-Bukhari 1395",
+      "supports": "Zakat is obligatory, taken from the wealthy and given to the poor.",
+      "checked_at": "2026-12-14T02:08:38.928Z",
+      "content_sha256": "95f1721193b32ccf9429bdf62892226c97d92d7424edd66164765c5b2998edae"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1573",
+      "title": "Sunan Abi Dawud 1573",
+      "supports": "Nisab of 200 dirhams / 20 dinars, rate of five dirhams / half a dinar, after one year.",
+      "checked_at": "2026-12-14T02:08:59.962Z",
+      "content_sha256": "7b82d26f50aff17923606ad3911b3f2bbce4ea5f7e145bbc2a803a770b85d92d"
+    },
+    {
+      "url": "https://sunnah.com/ibnmajah:1792",
+      "title": "Sunan Ibn Majah 1792",
+      "supports": "No zakat on wealth until a lunar year has passed.",
+      "checked_at": "2026-12-14T02:09:00.465Z",
+      "content_sha256": "9264853ffa3d2fa2d13ddb7f9691b92d67a345c08abd645b90ee93235ff3ebf8"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/advice-on-zakat/",
+      "title": "Darul Ifta Birmingham: Advice on Zakat",
+      "supports": "Hanafi tamleek condition, no zakat for mosques/schools/hospitals, collectors as the payer's representatives.",
+      "checked_at": "2026-12-14T02:08:40.501Z",
+      "content_sha256": "21e8769f53604ad2fe51d769da550cc4ad886c6b3c4920c25b80008a73a12e65"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/i-gave-my-zakah-to-a-contractor-to-build-a-house-for-a-poor-lady-is-it-valid/",
+      "title": "Darul Ifta Birmingham: Zakah given to a contractor",
+      "supports": "Advance payment valid if nisab owned; paying a contractor instead of the poor person is not valid zakat.",
+      "checked_at": "2026-12-14T02:08:43.173Z",
+      "content_sha256": "e8c3437e1845cd69e6bdea0048dffadf65702d2a53c447319a540cd6d08a7d9a"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/zakat-to-a-debtor/",
+      "title": "Darul Ifta Birmingham: Zakat to a debtor",
+      "supports": "Zakat to people unable to pay their debts; intention of zakat when giving to a relative described as a loan.",
+      "checked_at": "2026-12-14T02:08:44.340Z",
+      "content_sha256": "a19405b70f80e3eba17631bd3d6ed69f8e38f51526f3b9ec2969e296925af2ee"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "New article for is-108 (how to pay zakat) at the assigned target. Every quotation was compared against quran.com, sunnah.com and Darul Ifta Birmingham captures fetched 14 December 2026 (02:08-02:09 UTC). School-specific rulings (tamleek, no zakat for mosques/schools/hospitals, contractor case, advance payment, loan-then-forgive) are labelled Hanafi and attributed to Darul Ifta Birmingham; no other school's position is asserted. The 2.5% rate is derived arithmetically from Abu Dawud 1573 (5/200 and 1/2 of 20 = 1/40). Nisab money values change and are deliberately not given; readers are sent to /zakat-calculator. The worked example is illustrative arithmetic only. Charity due-diligence questions are labelled as practical, not rulings. Fatwa text with HTML entities is paraphrased with attribution apart from the short exact phrase 'the intention of zakat'. Hero is the local generator's green title card, inspected; not AI-generated. No app CTA; links to /zakat-calculator, /blog/how-to-calculate-zakat, /blog/who-is-eligible-for-zakat and /blog/five-pillars-of-islam.",
+    "claim_checks": [
+      {
+        "claim": "Zakat is taken from the wealthy and given to the poor.",
+        "source_url": "https://sunnah.com/bukhari:1395",
+        "explanation": "Quoted phrase matches the capture of the Mu'adh hadith exactly.",
+        "supported": true
+      },
+      {
+        "claim": "Nisab is two hundred dirhams or twenty dinars; five dirhams or half a dinar is due after a year.",
+        "source_url": "https://sunnah.com/abudawud:1573",
+        "explanation": "Quoted sentence and amounts match the capture; 2.5% is the arithmetic equivalent.",
+        "supported": true
+      },
+      {
+        "claim": "There is no zakat on wealth until a lunar year has passed.",
+        "source_url": "https://sunnah.com/ibnmajah:1792",
+        "explanation": "Quotation matches the capture, graded Hasan (Darussalam).",
+        "supported": true
+      },
+      {
+        "claim": "Zakat is only for the eight named groups.",
+        "source_url": "https://quran.com/9/60",
+        "explanation": "Quoted translation matches the capture, including the curly apostrophe and brackets.",
+        "supported": true
+      },
+      {
+        "claim": "Zakat may be given to a debtor who cannot pay; some scholars exclude debt for impermissible things; a relative may be given zakat as a loan that is later forgiven, with the intention of zakat.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/zakat-to-a-debtor/",
+        "explanation": "Paraphrase matches the fatwa text; the phrase 'the intention of zakat' is exact.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafi: zakat requires transfer of ownership; cannot fund mosques, schools or hospitals; orphanages giving meals and clothes as owned may receive it; collectors are the payer's representatives and should be trusted.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/advice-on-zakat/",
+        "explanation": "Paraphrase matches the fatwa's tamleek explanation, Maariful Qur'an and Ahsanul Fatawa citations.",
+        "supported": true
+      },
+      {
+        "claim": "Paying a contractor to rebuild a poor woman's house was not valid zakat, though rewarded as sadaqah; early payment is valid if the payer owns nisab.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/i-gave-my-zakah-to-a-contractor-to-build-a-house-for-a-poor-lady-is-it-valid/",
+        "explanation": "Paraphrase matches both points of the answer.",
+        "supported": true
+      },
+      {
+        "claim": "Giving privately to the poor is better.",
+        "source_url": "https://quran.com/2/271",
+        "explanation": "Quotation matches the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Charity is wasted by reminders or hurtful words.",
+        "source_url": "https://quran.com/2/264",
+        "explanation": "Quotation matches the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Do not give worthless things in charity.",
+        "source_url": "https://quran.com/2/267",
+        "explanation": "Quotation matches the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Charity taken from wealth purifies and blesses.",
+        "source_url": "https://quran.com/9/103",
+        "explanation": "Quotation matches the capture.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "5f7eeafb2b3aa352dfd5fb68f3a2be0fc636611bebc5980afb4ed911e062ec68"
+  },
+  "prepared_at": "2026-12-14T06:10:27.937Z",
+  "state": "awaiting_release"
+}

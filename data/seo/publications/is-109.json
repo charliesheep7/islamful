@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "is-109",
+  "action": "new_article",
+  "target_path": "/blog/when-to-pay-zakat",
+  "source_file": "data/blog/en/when-to-pay-zakat.mdx",
+  "assignment_sha256": "4506012a275b3f63d5c277d14ec8218489f1750d4a6fa70f3acce06f294788ff",
+  "baseline_sha256": null,
+  "content_sha256": "9a9530978512f212eede03dca1d2ff1375cef17fcf5f66f9239bc36c620fa63a",
+  "marker": "e1a8ddfdb66678b82e999135",
+  "hero": {
+    "src": "/static/images/blog/when-to-pay-zakat.webp",
+    "alt": "When to Pay Zakat title card on a dark green background",
+    "sha256": "c025acdd4588b908ee33108fe2896af4dff28b494e52b11e00977187aec84f89"
+  },
+  "sources": [
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/how-to-calculate-the-annual-zakat/",
+      "title": "Darul Ifta Birmingham: How to calculate the annual zakat",
+      "supports": "Zakat is due one lunar year after nisab is possessed; nisab needed at start and end of year even if wealth dipped.",
+      "checked_at": "2026-12-14T02:08:52.831Z",
+      "content_sha256": "300acbba430b8b218a70ad42f097065c308705b43db2ced493c293073efa48db"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/paying-zakat-in-advance/",
+      "title": "Darul Ifta Birmingham: Paying zakat in advance",
+      "supports": "Advance payment permitted with intention, recalculation on due date including prepaid money; majority view against Imam Malik.",
+      "checked_at": "2026-12-14T02:08:49.209Z",
+      "content_sha256": "7a91af5fedf07a014dbb421bdab6f84785a66775d8e86f68a8cb8987e001e1cb"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/zakat-on-investments-and-giving-it-in-advance/",
+      "title": "Darul Ifta Birmingham: Zakat on investments and giving it in advance",
+      "supports": "Invested money due after a lunar year; three Hanafi conditions for paying early.",
+      "checked_at": "2026-12-14T02:08:50.654Z",
+      "content_sha256": "af12c5eec8d86118bce795400588d2a74a1664cd79e71182fd65af8251f45cc5"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/home/calculating-zakat-for-the-one-who-became-baaligh/",
+      "title": "Darul Ifta Birmingham: Calculating zakat for the one who became baaligh",
+      "supports": "Paying in Ramadan in advance and recalculating at the actual zakat date; do not delay.",
+      "checked_at": "2026-12-14T02:08:54.166Z",
+      "content_sha256": "26dd6db568606223c73876526ba6340f91e205655568aae1d6e33754822fcadc"
+    },
+    {
+      "url": "https://daruliftabirmingham.co.uk/calculating-zakat-on-rental-income-and-paying-missed-zakat/",
+      "title": "Darul Ifta Birmingham: Zakat on rental income and paying missed zakat",
+      "supports": "Rental income counted on zakat date; delay is sinful; missed years must be calculated or estimated and paid.",
+      "checked_at": "2026-12-14T02:08:51.512Z",
+      "content_sha256": "681a37dd17fc951d173b1980ac52e7fd2c821c9fbf2b72799fb4bff86c880d68"
+    },
+    {
+      "url": "https://sunnah.com/abudawud:1624",
+      "title": "Sunan Abi Dawud 1624",
+      "supports": "Al-Abbas given permission to pay zakat early; graded Hasan (Al-Albani).",
+      "checked_at": "2026-12-14T02:08:45.572Z",
+      "content_sha256": "a476103894a7c9309b73befe8af1e7f98e2670313631c06e1c9f436ea1036cbb"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:678",
+      "title": "Jami at-Tirmidhi 678",
+      "supports": "Same report of early payment, graded Da'if (Darussalam).",
+      "checked_at": "2026-12-14T02:08:46.077Z",
+      "content_sha256": "3bf9e9041822623759eb7376a6df5f079ff2ed33bf2b1f856aef5b68fce41d5b"
+    },
+    {
+      "url": "https://quran.com/6/141",
+      "title": "Quran 6:141",
+      "supports": "Dues on produce are paid at harvest.",
+      "checked_at": "2026-12-14T02:08:48.206Z",
+      "content_sha256": "e3f1e6c03b603b326de084adef91fa24de9dfc850c830c6140333e8fd749f8ab"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1503",
+      "title": "Sahih al-Bukhari 1503",
+      "supports": "Zakat al-fitr on every Muslim, paid before the Eid prayer.",
+      "checked_at": "2026-12-14T02:08:46.269Z",
+      "content_sha256": "72ee41b080c1f2d2a9ae0eae9486da0893ca77fda668fca79d3a6a0ace6abd6c"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1509",
+      "title": "Sahih al-Bukhari 1509",
+      "supports": "Zakat al-fitr ordered before going to the Eid prayer.",
+      "checked_at": "2026-12-14T02:08:46.620Z",
+      "content_sha256": "cd5c27acc8d01e4da4cd178d0cd9f19a50e15e4093f68f908bf1ac038227b63a"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "New article for is-109 (when to pay zakat) at the assigned target. Quotations were compared against Darul Ifta Birmingham, sunnah.com and quran.com captures fetched 14 December 2026 (02:08 UTC), including curly apostrophes. Fiqh positions (lunar-year due date, dip during year, three conditions for early payment, Ramadan advance with recalculation, sin of delay, missed-year estimation, rental income) are labelled Hanafi and attributed to Darul Ifta Birmingham. The majority-versus-Imam-Malik statement is attributed to the classical Hanafi reference quoted in the 'Paying zakat in advance' answer (Arabic text: 'yajuzu ta'jil al-zakat 'inda 'ammat al-'ulama khilafan li-Malik'). The al-Abbas hadith grading difference is shown as displayed on sunnah.com (Hasan, Al-Albani for Abu Dawud 1624; Da'if, Darussalam for Tirmidhi 678). Zakat al-fitr hadith text containing a backtick is paraphrased, not quoted. The worked example uses illustrative Hijri dates and arithmetic only; no nisab money value is given and readers are sent to /zakat-calculator. Hero generated locally with the existing generator (forest palette) and inspected; not AI-generated. No app CTA; links to /zakat-calculator, /blog/how-to-calculate-zakat and /blog/how-to-pay-zakat.",
+    "claim_checks": [
+      {
+        "claim": "Zakat is paid one Islamic lunar year after the nisab comes into possession.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/how-to-calculate-the-annual-zakat/",
+        "explanation": "Quotation matches the capture exactly.",
+        "supported": true
+      },
+      {
+        "claim": "Holding nisab at the beginning and end of the year suffices even if wealth dipped.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/how-to-calculate-the-annual-zakat/",
+        "explanation": "Paraphrases the same answer's second paragraph.",
+        "supported": true
+      },
+      {
+        "claim": "Advance payment is permissible with the intention of zakat and must be recalculated on the due date including prepaid money; most scholars allow it against Malik.",
+        "source_url": "https://daruliftabirmingham.co.uk/paying-zakat-in-advance/",
+        "explanation": "Quotation matches; majority/Malik statement is in the quoted Arabic reference.",
+        "supported": true
+      },
+      {
+        "claim": "Three Hanafi conditions for early payment; invested money due after a lunar year.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/zakat-on-investments-and-giving-it-in-advance/",
+        "explanation": "Paraphrase of the three listed conditions and the lunar-year statement.",
+        "supported": true
+      },
+      {
+        "claim": "One may pay in Ramadan in advance and recalculate at the real date; do not delay; no blame for paying early.",
+        "source_url": "https://daruliftabirmingham.co.uk/home/calculating-zakat-for-the-one-who-became-baaligh/",
+        "explanation": "Quoted sentences match the capture with curly apostrophe.",
+        "supported": true
+      },
+      {
+        "claim": "Delay without excuse is not allowed and more than a year makes one sinful; missed years must be paid or estimated generously; rental income is added to zakatable assets.",
+        "source_url": "https://daruliftabirmingham.co.uk/calculating-zakat-on-rental-income-and-paying-missed-zakat/",
+        "explanation": "Short quote matches; remainder paraphrased.",
+        "supported": true
+      },
+      {
+        "claim": "Al-Abbas was permitted to pay zakat early; graded Hasan by al-Albani.",
+        "source_url": "https://sunnah.com/abudawud:1624",
+        "explanation": "Quotation and grade match the capture.",
+        "supported": true
+      },
+      {
+        "claim": "The same report in Tirmidhi is graded Da'if by Darussalam.",
+        "source_url": "https://sunnah.com/tirmidhi:678",
+        "explanation": "Grade shown in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Dues on produce are paid at harvest.",
+        "source_url": "https://quran.com/6/141",
+        "explanation": "Quotation matches the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Zakat al-fitr is due on every Muslim, young or old, before the Eid prayer.",
+        "source_url": "https://sunnah.com/bukhari:1503",
+        "explanation": "Paraphrase of the hadith text.",
+        "supported": true
+      },
+      {
+        "claim": "The Prophet ordered zakat al-fitr paid before going to the Eid prayer.",
+        "source_url": "https://sunnah.com/bukhari:1509",
+        "explanation": "Paraphrase of the hadith text.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "ab4915a08d2f8e01d9b6cab59649ec073b8ff314c66c4e49d091b6ce2d7a360e"
+  },
+  "prepared_at": "2026-12-14T06:12:10.642Z",
+  "state": "awaiting_release"
+}
