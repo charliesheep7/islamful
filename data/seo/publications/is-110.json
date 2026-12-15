@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "is-110",
+  "action": "new_article",
+  "target_path": "/blog/how-to-calculate-zakat-on-salary",
+  "source_file": "data/blog/en/how-to-calculate-zakat-on-salary.mdx",
+  "assignment_sha256": "b7b100712e7d016f2960a593b4f1905ea9a9534b5a150f3d713161e983e7ea63",
+  "baseline_sha256": null,
+  "content_sha256": "16d2937072bfc130f789abb331a4575e9d4ca1a1cad64b0833220363edb9b37a",
+  "marker": "2c182fb95b0539a9c927a277",
+  "hero": {
+    "src": "/static/images/blog/how-to-calculate-zakat-on-salary.webp",
+    "alt": "Zakat on Your Salary title card on a green background",
+    "sha256": "74b455a4cd598dc640680d6e1a88768ab3449a46f13b1af6b87c7b19ac5cee51"
+  },
+  "sources": [
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/7740/paying-zakat-on-my-salary",
+      "title": "Dar al-Ifta al-Misriyyah: Paying zakat on my salary (fatwa 7740)",
+      "supports": "Paying zakat in advance from salary is permissible; reconcile on the zakat date; paying 2.5% of salary is more than needed if salary is one's only wealth.",
+      "checked_at": "2026-12-15T02:08:57.583Z",
+      "content_sha256": "9d1e3d93025203e26f3a995d838aa0c232a0827bcf44df9bd5416ecacb6c42b0"
+    },
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/7706/i-have-some-money-saved-in-a-bank-account-but-the-interest-on-it-is-less-than-1",
+      "title": "Dar al-Ifta al-Misriyyah: Zakat on money saved in a bank (fatwa 7706)",
+      "supports": "2.5% due on bank money that reaches nisab (85 g of 21 carat gold), after a lunar year, free of debt and exceeding basic needs.",
+      "checked_at": "2026-12-15T02:09:06.650Z",
+      "content_sha256": "4d9798e4506e8df74f7d14443967baee72c0f14efde80cdd3aadff114044fefb"
+    },
+    {
+      "url": "https://www.zakat.org/pay-zakat-on-income-or-savings",
+      "title": "Zakat Foundation of America: Do You Pay Zakat on Income or Savings?",
+      "supports": "Companions differed on a year passing on earned income; contemporary view of zakat on income when received after essential expenses and immediate debts; no double zakat in one year; end-of-year option.",
+      "checked_at": "2026-12-15T02:08:59.104Z",
+      "content_sha256": "287370b020146f68d452c7143e8fcd484cd8698e9c1933d2a4eac3d61b89acbf"
+    },
+    {
+      "url": "https://www.zakat.org/resource-center/conditions-and-calculations",
+      "title": "Zakat Foundation of America: Zakat Conditions and Calculations",
+      "supports": "If all earnings are spent on basic needs no zakat is due at year end; saved portion is zakatable if it reaches nisab.",
+      "checked_at": "2026-12-15T02:09:03.824Z",
+      "content_sha256": "4a8946da2db7cf620ee647b7b6cf573cb18208dd4c01d40f674c4eddcdf26227"
+    },
+    {
+      "url": "https://sunnah.com/ibnmajah:1792",
+      "title": "Sunan Ibn Majah 1792 (sunnah.com)",
+      "supports": "Hadith: no zakat on wealth until a year has passed; graded Hasan (Darussalam) on sunnah.com.",
+      "checked_at": "2026-12-15T02:08:21.802Z",
+      "content_sha256": "edfa89e499e7f5c5471f174f0cdf0e12be4ab488dbca3721726579ccaf02c60d"
+    },
+    {
+      "url": "https://sunnah.com/tirmidhi:632",
+      "title": "Jami at-Tirmidhi 632 (sunnah.com)",
+      "supports": "Ibn Umar report on acquired wealth and the hawl; al-Tirmidhi notes Malik, al-Shafi'i, Ahmad and Ishaq hold this, while Sufyan al-Thawri and the people of Kufa add new money to existing zakatable wealth.",
+      "checked_at": "2026-12-15T02:08:26.886Z",
+      "content_sha256": "07759ac3460d3e02dbd51d068a8f1d5131fbf7b93b71c6eef7a0a119bdf6878d"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "New article for is-110 (how to calculate zakat on salary) at the assigned target. Sources were retrieved on 15 December 2026 (02:08-02:09 UTC) by the earlier same-day prepare step and re-read in this run; Dar al-Ifta and zakat.org captures were moved from src2/ into src/ unchanged so the bundle helper can read them. Quotations from Ibn Majah 1792 and Dar al-Ifta 7740 were compared verbatim against the captures. Al-Tirmidhi's commentary after hadith 632 exists only in Arabic on sunnah.com and is paraphrased with attribution, not quoted. The Hanafi link to the Kufan view is general fiqh knowledge stated without a direct quote. Contemporary pay-as-you-earn view is attributed to Zakat Foundation of America, not presented as consensus. The worked example uses illustrative figures only and does not state a currency nisab value; readers are sent to /zakat-calculator for a dated nisab. Hero was generated locally by the earlier same-day run and inspected in this run (1200x630 title card); not AI-generated. No app CTA; internal links to /zakat-calculator, /islamic-calendar and related zakat guides.",
+    "claim_checks": [
+      {
+        "claim": "Zakat on bank money is 2.5% once it reaches nisab, a lunar year passes, it is free of debt and exceeds basic needs; nisab is 85 g of 21 carat gold per Dar al-Ifta.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/7706/i-have-some-money-saved-in-a-bank-account-but-the-interest-on-it-is-less-than-1",
+        "explanation": "Fatwa 7706 lists exactly these four conditions, the quarter-tenth rate and the 85 grams of 21 carat gold nisab.",
+        "supported": true
+      },
+      {
+        "claim": "Ibn Majah 1792: 'There is not Zakat on wealth until Hawl (one year) has passed', graded Hasan (Darussalam).",
+        "source_url": "https://sunnah.com/ibnmajah:1792",
+        "explanation": "The capture shows this English text from Aishah and 'Grade : Hasan (Darussalam)'.",
+        "supported": true
+      },
+      {
+        "claim": "Al-Tirmidhi notes Malik, al-Shafi'i, Ahmad and Ishaq hold no zakat on acquired wealth until a year passes; Sufyan al-Thawri and the people of Kufa zakat new money with existing zakatable wealth.",
+        "source_url": "https://sunnah.com/tirmidhi:632",
+        "explanation": "The Arabic commentary after hadith 632 says 'wa bihi yaqulu Malik ibn Anas wa al-Shafi'i wa Ahmad wa Ishaq' and attributes the adding-to-existing-wealth view to Sufyan al-Thawri and ahl al-Kufa.",
+        "supported": true
+      },
+      {
+        "claim": "If all earnings are spent on basic needs no zakat is due at year end; any saved part reaching nisab is zakatable.",
+        "source_url": "https://www.zakat.org/resource-center/conditions-and-calculations",
+        "explanation": "The 'What is Nisab?' answer states this directly, excluding necessities such as residence, vehicle, food and clothes.",
+        "supported": true
+      },
+      {
+        "claim": "Companions differed: Abu Bakr, Aisha, Ali and Ibn Umar required a year on earned income; Ibn Abbas and Ibn Mas'ud did not. Zakat Foundation recommends paying on income when received after essential expenses and immediate debts, allows end-of-year payment, and never twice in one year.",
+        "source_url": "https://www.zakat.org/pay-zakat-on-income-or-savings",
+        "explanation": "The article states each of these points, including the crops analogy and that wages did not exist in the classical jurists' time.",
+        "supported": true
+      },
+      {
+        "claim": "Dar al-Ifta: 'It is permissible to pay zakat in advance'; reconcile on the zakat date, excess is sadaqah, and 2.5% of salary is more than needed if salary is all one has.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/7740/paying-zakat-on-my-salary",
+        "explanation": "Fatwa 7740 answers a question about setting aside 2.5% of salary with exactly these statements.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "abdd70ed36d5b1b718146c9e4c101fbb44d69337dbb149bf8f94b80dba1aebe8"
+  },
+  "prepared_at": "2026-12-15T06:09:42.473Z",
+  "state": "awaiting_release"
+}

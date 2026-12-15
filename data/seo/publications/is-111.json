@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "is-111",
+  "action": "new_article",
+  "target_path": "/blog/zakat-on-cash-and-savings",
+  "source_file": "data/blog/en/zakat-on-cash-and-savings.mdx",
+  "assignment_sha256": "af1d98ee0770fa45666d41c84f608f3422937311417cb9e987f46dfb8eed3415",
+  "baseline_sha256": null,
+  "content_sha256": "e4c91b990094bb21dd2453cf18a5bc19ca20784ff374977db075761d83deecbf",
+  "marker": "0f4977b6b016ae08dda686cd",
+  "hero": {
+    "src": "/static/images/blog/zakat-on-cash-and-savings.webp",
+    "alt": "Zakat on Cash and Savings title card on a green background",
+    "sha256": "8839ac13598eb1d7d9117daee870a04728c792f304e94137fd84bf71c09cb4fb"
+  },
+  "sources": [
+    {
+      "url": "https://www.zakat.org/how-to-calculate-zakat-cash",
+      "title": "Zakat Foundation of America: How to Calculate Zakat on Cash",
+      "supports": "Cash is zakatable at 2.5%; definition of cash in all holding places; adding other money-like wealth; nisab example dated 20 Oct 2022.",
+      "checked_at": "2026-12-15T06:09:55.242Z",
+      "content_sha256": "95d1d6ab5cd664f7387ee1958a82df0ed59780e1735498811de01048d924ebc5"
+    },
+    {
+      "url": "https://www.zakat.org/resource-center/conditions-and-calculations",
+      "title": "Zakat Foundation of America: Zakat Conditions and Calculations",
+      "supports": "Nisab for money is 85 g of gold; Abu Hanifah vs other schools on nisab during the year; additions counted on the due date (majority); spending on basic needs means no zakat on that money.",
+      "checked_at": "2026-12-15T06:09:55.677Z",
+      "content_sha256": "869e6fa38afcea25df3770f67a922def93a1b48cbc9deab2c71ac52c03bcb06d"
+    },
+    {
+      "url": "https://www.zakat.org/pay-zakat-on-income-or-savings",
+      "title": "Zakat Foundation of America: Do You Pay Zakat on Income or Savings?",
+      "supports": "Deduct immediate debts only, such as the month's mortgage payment rather than the whole mortgage.",
+      "checked_at": "2026-12-15T06:10:05.112Z",
+      "content_sha256": "ee51bc284d08b24ce63e1856a40c9b885bfdecd0de2e87bdea357f64afe9d54b"
+    },
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/7706/i-have-some-money-saved-in-a-bank-account-but-the-interest-on-it-is-less-than-1",
+      "title": "Dar al-Ifta al-Misriyyah: Zakat on money saved in a bank (fatwa 7706)",
+      "supports": "2.5% due on bank money that reaches nisab (85 g of 21 carat gold), after a lunar year, free of debt and exceeding basic needs.",
+      "checked_at": "2026-12-15T06:09:58.048Z",
+      "content_sha256": "4d9798e4506e8df74f7d14443967baee72c0f14efde80cdd3aadff114044fefb"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1405",
+      "title": "Sahih al-Bukhari 1405 (sunnah.com)",
+      "supports": "Hadith: no zakat on property less than five uqiyas of silver.",
+      "checked_at": "2026-12-15T06:09:59.306Z",
+      "content_sha256": "ef370afdb38f1bd40ed32145d74dab9241cdd1abdd1ac9a377740f34c38a5201"
+    },
+    {
+      "url": "https://sunnah.com/ibnmajah:1792",
+      "title": "Sunan Ibn Majah 1792 (sunnah.com)",
+      "supports": "Hadith: no zakat on wealth until a year has passed; graded Hasan (Darussalam) on sunnah.com.",
+      "checked_at": "2026-12-15T06:09:59.812Z",
+      "content_sha256": "46e1ebd9995f457a51230507f4c06a71675702054911fd8f1ce2ab42327a1897"
+    },
+    {
+      "url": "https://quran.com/9/34",
+      "title": "Quran 9:34 (quran.com, Clear Quran translation)",
+      "supports": "Warning to those who hoard gold and silver and do not spend it in Allah's cause.",
+      "checked_at": "2026-12-15T06:10:02.843Z",
+      "content_sha256": "8782789a33da6d779d32513d0ec9b7f865d4e2ca5b28377719132b6f034d4f9c"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "New article for is-111 (how to calculate zakat on cash) at the assigned target zakat-on-cash-and-savings. All seven sources were fetched in this run on 15 December 2026 through the repository readSource function and read before writing; sunnah.com muslim:979a returned HTTP 403 and was not used. Quotations from Quran 9:34, Bukhari 1405 (including its 'mounting' wording), Ibn Majah 1792 and Zakat Foundation's cash definition were compared verbatim with the captures, including the curly apostrophe in Allah’s. School positions on the hawl are attributed to Zakat Foundation of America; debt deduction is presented as a difference of opinion. No current nisab money value is stated; the 2022 date of the charity's example is flagged and readers are sent to /zakat-calculator. The worked example is illustrative arithmetic. Interest-bearing accounts are not discussed to avoid unsupported rulings. Hero generated locally with the existing generator (meadow palette) and inspected; not AI-generated. No app CTA.",
+    "claim_checks": [
+      {
+        "claim": "Quran 9:34 warns those who hoard gold and silver and do not spend it in Allah's cause.",
+        "source_url": "https://quran.com/9/34",
+        "explanation": "The capture shows this exact English text from the Clear Quran translation on quran.com.",
+        "supported": true
+      },
+      {
+        "claim": "Cash includes money on your person, in a bank, at home, at your place of business, in a coin jar, car or elsewhere; other money-like wealth is added; rate 2.5%; nisab example dated October 2022.",
+        "source_url": "https://www.zakat.org/how-to-calculate-zakat-cash",
+        "explanation": "The Zakat on cash page states each point and dates its nisab figures 20 Oct 2022.",
+        "supported": true
+      },
+      {
+        "claim": "Dar al-Ifta lists nisab, a lunar year, freedom from debt and exceeding basic needs as conditions for 2.5% zakat on bank money, with nisab of 85 g of 21 carat gold.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/7706/i-have-some-money-saved-in-a-bank-account-but-the-interest-on-it-is-less-than-1",
+        "explanation": "Fatwa 7706 lists these four conditions and the gold measure.",
+        "supported": true
+      },
+      {
+        "claim": "Zakat Foundation deducts only immediate debts, such as that month's mortgage payment, not the entire mortgage.",
+        "source_url": "https://www.zakat.org/pay-zakat-on-income-or-savings",
+        "explanation": "The 'Total Accumulation' definition says to deduct that month's mortgage payment but not the entire mortgage debt.",
+        "supported": true
+      },
+      {
+        "claim": "No zakat is due on property less than five uqiyas of silver.",
+        "source_url": "https://sunnah.com/bukhari:1405",
+        "explanation": "Bukhari 1405 English text on sunnah.com contains this wording.",
+        "supported": true
+      },
+      {
+        "claim": "No zakat on wealth until a year has passed, graded Hasan (Darussalam).",
+        "source_url": "https://sunnah.com/ibnmajah:1792",
+        "explanation": "Ibn Majah 1792 capture shows the text and grade.",
+        "supported": true
+      },
+      {
+        "claim": "Nisab on money is 85 g gold; Abu Hanifah requires nisab at the start and end of the year while the other three schools require it throughout; additions during the year are counted on the due date (majority); money spent on basic needs owes no zakat.",
+        "source_url": "https://www.zakat.org/resource-center/conditions-and-calculations",
+        "explanation": "The conditions and calculations page states all of these points.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "841d8eefab2c6f30d46285d9041d65fc9dd21a11d46851507a2f9ef761f216b8"
+  },
+  "prepared_at": "2026-12-15T06:11:19.504Z",
+  "state": "awaiting_release"
+}
