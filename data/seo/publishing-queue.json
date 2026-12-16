@@ -8192,7 +8192,7 @@
       "target_path": "/blog/what-is-zakat-al-fitr",
       "source_file": "data/blog/en/what-is-zakat-al-fitr.mdx",
       "action": "new_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer what is zakat al fitr; how much is zakat al fitr. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Verify financial assumptions, current entry rules or health requirements against the relevant primary authority; date changeable facts. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/zakat-calculator",
@@ -8235,7 +8235,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -8268,7 +8268,17 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "3871e7d3a212e269cc45afc85d2f520c750c154cc1fba74d1b37cc21f9059d22",
+        "marker": "3a1855311c5a41172ba420f5",
+        "audit_file": "data/seo/publications/is-112.json",
+        "hero": {
+          "src": "/static/images/blog/what-is-zakat-al-fitr.webp",
+          "alt": "What Is Zakat al-Fitr title card on a green background",
+          "sha256": "21d5e559c6c827afe9bf9ef2a2441aca5b600c302bf8eea6c5bdbda693041a78"
+        }
+      }
     },
     {
       "id": "is-113",
@@ -8280,7 +8290,7 @@
       "target_path": "/blog/can-you-give-zakat-to-family",
       "source_file": "data/blog/en/can-you-give-zakat-to-family.mdx",
       "action": "new_article",
-      "status": "queued",
+      "status": "awaiting_release",
       "brief": "Answer can you give zakat to family; does giving money to parents count as zakat. Source named scholarly views and applicable evidence; distinguish disagreement, context and exceptions. Verify every quotation. No universal fatwa inferred from a keyword. Verify financial assumptions, current entry rules or health requirements against the relevant primary authority; date changeable facts. Lead to the relevant usable website tool; do not show an app-download CTA.",
       "next_step": "Research and verify primary sources for the assigned questions; write or update only the chosen target. Validate content, links and build, deploy, then record verified live URL and commit.",
       "conversion_or_tool_path": "/zakat-calculator",
@@ -8311,7 +8321,7 @@
           "source": "SEMrush visible keyword table"
         }
       ],
-      "source_review_status": "required_before_publication",
+      "source_review_status": "agent_source_review",
       "publishing_policy": "Retain existing URL, title, date, author and image on updates. Do not overwrite another destination or invent missing search metrics.",
       "admission_batch": "semrush-scale-2026-10-13",
       "research_additions": [
@@ -8347,7 +8357,17 @@
             "Do not create separate pages for these combined keyword variants."
           ]
         }
-      ]
+      ],
+      "publication": {
+        "content_sha256": "06a503452e13b762cdfdf29cc40287fbb3dc0690c00986bf29278d42431c9501",
+        "marker": "381c255d671a8e0d3115259d",
+        "audit_file": "data/seo/publications/is-113.json",
+        "hero": {
+          "src": "/static/images/blog/can-you-give-zakat-to-family.webp",
+          "alt": "Can You Give Zakat to Family title card on a green background",
+          "sha256": "03375859e82b6f632b8f13bc54e8f2332117ee1736abd25750be38702c592a68"
+        }
+      }
     },
     {
       "id": "is-114",

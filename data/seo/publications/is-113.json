@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "id": "is-113",
+  "action": "new_article",
+  "target_path": "/blog/can-you-give-zakat-to-family",
+  "source_file": "data/blog/en/can-you-give-zakat-to-family.mdx",
+  "assignment_sha256": "162a724604fbaa424ebb9ba0a2024b591ceb321cccd4978bb61f2f1a6012333e",
+  "baseline_sha256": null,
+  "content_sha256": "06a503452e13b762cdfdf29cc40287fbb3dc0690c00986bf29278d42431c9501",
+  "marker": "381c255d671a8e0d3115259d",
+  "hero": {
+    "src": "/static/images/blog/can-you-give-zakat-to-family.webp",
+    "alt": "Can You Give Zakat to Family title card on a green background",
+    "sha256": "03375859e82b6f632b8f13bc54e8f2332117ee1736abd25750be38702c592a68"
+  },
+  "sources": [
+    {
+      "url": "https://quran.com/9/60",
+      "title": "Quran 9:60 (Quran.com, The Clear Quran)",
+      "supports": "The eight categories of zakat recipients, including the poor, the needy and those in debt.",
+      "checked_at": "2026-12-16T02:14:40.572Z",
+      "content_sha256": "835c2605441eef783b37a4f6ddd824570d78c4212bec421185e3cec62e3a8465"
+    },
+    {
+      "url": "https://www.zakat.org/can-zakat-be-given-to-family",
+      "title": "Zakat Foundation of America: Can Zakat be given to family?",
+      "supports": "Unanimous bar on parents, wife and dependent children; other eligible relatives allowed; school positions on dependants; no leading school bars siblings, aunts or uncles; wife may give to husband per most scholars; agency route; early scholars favour needy relatives.",
+      "checked_at": "2026-12-16T02:14:35.426Z",
+      "content_sha256": "f914a0185fb8af97f883036b800b2f67eef41e1fbb44c6ed3a60c45919bd082a"
+    },
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/21918/covering-granddaughter%E2%80%99s-marriage-expenses-from-zakat-money",
+      "title": "Dar al-Ifta: Covering granddaughter's marriage expenses from zakat money",
+      "supports": "Impermissible to give zakat to ascendants or descendants whose maintenance is obligatory because the benefit returns to the giver; permissible where maintenance is not obligatory, citing al-Nawawi.",
+      "checked_at": "2026-12-16T02:14:38.520Z",
+      "content_sha256": "5791e951e251f05b571200bc47aa42319667b8280227e098ec04909747940aeb"
+    },
+    {
+      "url": "https://sunnah.com/nasai:2582",
+      "title": "Sunan an-Nasa'i 2582 (Sunnah.com)",
+      "supports": "Charity to a relative is both charity and upholding kinship ties.",
+      "checked_at": "2026-12-16T02:14:41.460Z",
+      "content_sha256": "bd9c44aaf089ae93aac50807096f64bf7d6d4b9db8072503e0c89350b11b58e1"
+    },
+    {
+      "url": "https://www.zakat.org/can-i-give-sadaqah-to-my-family",
+      "title": "Zakat Foundation of America: Can I give sadaqah to my family?",
+      "supports": "Obligatory support of dependants comes first; what is given beyond that becomes sadaqah.",
+      "checked_at": "2026-12-16T02:14:36.300Z",
+      "content_sha256": "159ff741e1f787133f8efb108b0913308026bd65965206a615414fa71acb3370"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "New article for is-113 (can you give zakat to family; does giving money to parents count as zakat) at the assigned target. Five sources were fetched in this run on 16 December 2026 through the repository readSource function and read before writing. islamic-relief.org.uk returned HTTP 403 and sunnah.com bukhari:1466 returned 403; neither was used. Quotations from Quran 9:60, an-Nasa'i 2582 and Zakat Foundation's 'unanimously concur' sentence were compared verbatim with captures. School positions (Shafi'i, Maliki, Hanbali via Ibn Qudama) and the wife-to-husband view are attributed to Zakat Foundation of America; Dar al-Ifta's reasoning and the al-Nawawi nuance are paraphrased and attributed. The parents answer is framed as the general rule with an attributed exception and a recommendation to ask a scholar. The note that one need not tell the recipient it is zakat and the intention reminder are general practice statements kept brief; the 'give outright so it becomes theirs' line reflects Zakat Foundation's complete-ownership condition. The worked example is illustrative and states no money values. Hero generated locally with the existing generator (meadow palette) and inspected; not AI-generated. Tool link: /zakat-calculator. No app CTA.",
+    "claim_checks": [
+      {
+        "claim": "Zakat is only for the poor, the needy, administrators, those whose hearts are attracted, freeing slaves, those in debt, Allah's cause and needy travellers.",
+        "source_url": "https://quran.com/9/60",
+        "explanation": "Quoted verbatim from The Clear Quran translation in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Scholars unanimously concur that a man cannot pay zakat to his parents, wife or dependent children; other qualifying close relatives may receive it.",
+        "source_url": "https://www.zakat.org/can-zakat-be-given-to-family",
+        "explanation": "Quoted verbatim from the short answer in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Giving zakat to ascendants or descendants whose maintenance is obligatory frees the giver from an obligatory expense; if not obligated, it is permissible; al-Nawawi allows it where maintenance is not obligatory.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/21918/covering-granddaughter%E2%80%99s-marriage-expenses-from-zakat-money",
+        "explanation": "Capture states both rules and quotes al-Nawawi's Al-Majmu'.",
+        "supported": true
+      },
+      {
+        "claim": "Charity to a relative is both charity and upholding ties of kinship.",
+        "source_url": "https://sunnah.com/nasai:2582",
+        "explanation": "Quoted verbatim from the capture.",
+        "supported": true
+      },
+      {
+        "claim": "No leading school forbids zakat to needy siblings, aunts or uncles; early scholars gave needy relatives priority.",
+        "source_url": "https://www.zakat.org/can-zakat-be-given-to-family",
+        "explanation": "Capture: 'none of the scholars of leading juristic schools ... prohibit sisters or brothers, or aunts or uncles' and quotes Dahhak and Mujahid on priority.",
+        "supported": true
+      },
+      {
+        "claim": "Shafi'i adds grandparents and grandchildren; Malik limits to sons until puberty, daughters until marriage, parents and wife; Ahmad held support due to heirs, with Ibn Qudama reporting zakat still allowed to them except the agreed close relatives.",
+        "source_url": "https://www.zakat.org/can-zakat-be-given-to-family",
+        "explanation": "Capture states each school position in these terms.",
+        "supported": true
+      },
+      {
+        "claim": "Most scholars, including Abu Hanifa's two leading students, allow a wife's zakat to her poor husband, citing Zaynab and Abdullah ibn Mas'ud; a wife has no duty to support her husband.",
+        "source_url": "https://www.zakat.org/can-zakat-be-given-to-family",
+        "explanation": "Capture discusses the hadith, the view of most scholars including Abu Hanifa's two students, and that a wife has no responsibility to support her husband.",
+        "supported": true
+      },
+      {
+        "claim": "A relative found eligible by a zakat agency you pay into may receive from it.",
+        "source_url": "https://www.zakat.org/can-zakat-be-given-to-family",
+        "explanation": "Capture's agency section states this.",
+        "supported": true
+      },
+      {
+        "claim": "Support owed to dependants comes first and giving beyond it becomes sadaqah.",
+        "source_url": "https://www.zakat.org/can-i-give-sadaqah-to-my-family",
+        "explanation": "Capture: 'Only after you have fulfilled your duty of providing necessary support to your dependents does what you give them beyond this become a sadaqah'.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "076cf61eda002ac2ed566ebd318b99d54b45028d5d0494c67eddc25f0e4ec6bf"
+  },
+  "prepared_at": "2026-12-16T02:15:50.709Z",
+  "state": "awaiting_release"
+}

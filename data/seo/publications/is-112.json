@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "id": "is-112",
+  "action": "new_article",
+  "target_path": "/blog/what-is-zakat-al-fitr",
+  "source_file": "data/blog/en/what-is-zakat-al-fitr.mdx",
+  "assignment_sha256": "43fc09f8dd9f0644f74912bcb75bd3563018b60db5c63e92f9c7a5a7648f8fd8",
+  "baseline_sha256": null,
+  "content_sha256": "3871e7d3a212e269cc45afc85d2f520c750c154cc1fba74d1b37cc21f9059d22",
+  "marker": "3a1855311c5a41172ba420f5",
+  "hero": {
+    "src": "/static/images/blog/what-is-zakat-al-fitr.webp",
+    "alt": "What Is Zakat al-Fitr title card on a green background",
+    "sha256": "21d5e559c6c827afe9bf9ef2a2441aca5b600c302bf8eea6c5bdbda693041a78"
+  },
+  "sources": [
+    {
+      "url": "https://sunnah.com/abudawud:1609",
+      "title": "Sunan Abi Dawud 1609 (Sunnah.com)",
+      "supports": "Purpose of zakat al-Fitr as purification for the fasting person and food for the poor; paid before the Eid prayer it is accepted as zakat, after it is ordinary sadaqah.",
+      "checked_at": "2026-12-16T02:09:01.092Z",
+      "content_sha256": "c29720213395a14b716fce2655b460933787d861248d06e37b46e22b24b66320"
+    },
+    {
+      "url": "https://sunnah.com/nasai:2504",
+      "title": "Sunan an-Nasa'i 2504 (Sunnah.com)",
+      "supports": "Prophet enjoined a sa' of dates or barley on every Muslim, free or slave, male or female, young or old; commanded it be given before the prayer.",
+      "checked_at": "2026-12-16T02:09:39.300Z",
+      "content_sha256": "da930eee62d6ab88a879d7dd8d1433cbe438f776854c170869a8de88d2d9d5af"
+    },
+    {
+      "url": "https://sunnah.com/bukhari:1506",
+      "title": "Sahih al-Bukhari 1506 (Sunnah.com)",
+      "supports": "Companions gave one sa' of meal, barley, dates, cottage cheese or raisins as zakat al-Fitr.",
+      "checked_at": "2026-12-16T02:09:00.671Z",
+      "content_sha256": "c3a197251dd34166b1bac0861c82b5048c6c6983e2c9eb7b59583ff2cb6e5bc4"
+    },
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/22487/the-wisdom-behind-the-legislation-of-zakat-of-%E2%80%98eid-al-fitr",
+      "title": "Dar al-Ifta: The wisdom behind the legislation of zakat of Eid al-Fitr",
+      "supports": "Obligatory on every Muslim; one sa' of dates, barley or staple food; one sa' about 2.04 kg per majority; wisdom of purification and relieving the poor on Eid.",
+      "checked_at": "2026-12-16T02:09:37.368Z",
+      "content_sha256": "d7f4b79d2224541adb6d94295fd3964f89e9b50a32fb408e6b1442e651af4c52"
+    },
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/6389/calculating-half-a-sa-in-grams-for-zakat-al-fitr",
+      "title": "Dar al-Ifta fatwa 6389: Calculating half a sa' in grams for zakat al-Fitr",
+      "supports": "Hanafi amount half a sa' of wheat, flour or raisins, or one sa' of dates or barley; Hanafi half sa' 1.625 kg and sa' 3.25 kg.",
+      "checked_at": "2026-12-16T02:09:36.318Z",
+      "content_sha256": "8667ffdba5a843832092dcd17b4fe2856fdaa0318ff529e973bae284d1af0405"
+    },
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/3528/paying-zakat-ul-fitr-in-cash-instead-of-grains",
+      "title": "Dar al-Ifta fatwa 2852: Paying zakat-ul-fitr in cash instead of grains",
+      "supports": "School positions on when it becomes due and early payment; Hanafi permission to pay value, al-Sarkhasi's reasoning, al-Shafi'i's opposite view, and the caution versus benefit preferences.",
+      "checked_at": "2026-12-16T02:09:35.431Z",
+      "content_sha256": "1e271770673fd81e26aa53eea55d3375f8457cde0aedc5786902b040111592dc"
+    },
+    {
+      "url": "https://www.dar-alifta.org/en/fatwa/details/6406/giving-out-zakat-ul-fitr-in-money-format",
+      "title": "Dar al-Ifta fatwa 6406: Giving out zakat ul-fitr in money format",
+      "supports": "Dar al-Ifta gives preference to the Hanafi view permitting money; reasoning that money better serves the poor today.",
+      "checked_at": "2026-12-16T02:09:34.429Z",
+      "content_sha256": "d77670e5ef73df10d75293458fd3e68bfde60e9259fdafa447a9f467b1bd435f"
+    }
+  ],
+  "review": {
+    "method": "agent_source_review",
+    "passed": true,
+    "issues": [],
+    "notes": "New article for is-112 (what is zakat al fitr; how much is zakat al fitr) at the assigned target. All seven sources were fetched in this run on 16 December 2026 through the repository readSource function and read before writing. sunnah.com bukhari:1503, bukhari:1509 and muslim:984a returned HTTP 403 and were not used; zakat.org/zakat-al-fitr returned 404; an islamqa.info URL was refused as outside the approved domains; a guessed Dar al-Ifta URL (6075) turned out to be an unrelated custody fatwa and was discarded. Quotations from Abu Dawud 1609, an-Nasa'i 2504 and Bukhari 1506 were compared verbatim with the captures (an-Nasa'i quoted only up to 'among the Muslims' to avoid the page's typographic error). Dar al-Ifta fatwas are paraphrased and attributed, not quoted. The cash question is presented as a disagreement with both sides attributed. No current money value is stated; readers are told to check this year's local figure. The family worked example is illustrative arithmetic. The statement that schools set their own conditions on paying for dependants is a hedge, not a ruling. Hero generated locally with the existing generator (meadow palette) and inspected; not AI-generated. Tool links: /zakat-calculator, /ramadan-calendar, /islamic-calendar. No app CTA.",
+    "claim_checks": [
+      {
+        "claim": "The Prophet prescribed it as a purification of the fasting person from empty and obscene talk and as food for the poor.",
+        "source_url": "https://sunnah.com/abudawud:1609",
+        "explanation": "Quoted verbatim from the English translation in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "Paid before the Eid prayer it is accepted as zakat; after the prayer it is ordinary sadaqah.",
+        "source_url": "https://sunnah.com/abudawud:1609",
+        "explanation": "Quoted verbatim from the capture.",
+        "supported": true
+      },
+      {
+        "claim": "It is enjoined as a sa' of dates or barley upon every Muslim, free or slave, male and female, young and old.",
+        "source_url": "https://sunnah.com/nasai:2504",
+        "explanation": "Quoted verbatim from the capture up to 'among the Muslims'.",
+        "supported": true
+      },
+      {
+        "claim": "Companions gave one sa' of meal, barley, dates, cottage cheese or raisins.",
+        "source_url": "https://sunnah.com/bukhari:1506",
+        "explanation": "Quoted verbatim from Abu Sa'id al-Khudri's narration in the capture.",
+        "supported": true
+      },
+      {
+        "claim": "By the majority of scholars one sa' is about 2.04 kg, of dates, barley or the staple food of the land; wisdom is purification and relieving the poor on Eid.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/22487/the-wisdom-behind-the-legislation-of-zakat-of-%E2%80%98eid-al-fitr",
+        "explanation": "Capture states one sa' is approximately 2.04 kilograms according to the majority, of dates, barley or staple food, and describes purification and sparing the poor from begging on Eid.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafis require half a sa' of wheat, flour or raisins or one sa' of dates or barley; half a sa' is 1.625 kg and one sa' 3.25 kg by their measure.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/6389/calculating-half-a-sa-in-grams-for-zakat-al-fitr",
+        "explanation": "Capture gives these amounts and the 1.625 kg and 3.250 kg results.",
+        "supported": true
+      },
+      {
+        "claim": "Hanafis allow paying the value; al-Sarkhasi reasoned that needs are met by cash; al-Shafi'i held it impermissible; some preferred grain for caution, others money for the poor's benefit.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/3528/paying-zakat-ul-fitr-in-cash-instead-of-grains",
+        "explanation": "Capture quotes al-Sarkhasi's Al-Mabsut, al-Shafi'i's position, Abu Bakr al-A'mash's caution and Abu Ja'far's preference for value.",
+        "supported": true
+      },
+      {
+        "claim": "Due at dawn of Eid for Hanafis, at sunset of the last day of Ramadan for Shafi'is and Hanbalis; Malikis and Hanbalis allow one or two days early; established Shafi'i and preferred Hanafi view allow from the start of Ramadan.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/3528/paying-zakat-ul-fitr-in-cash-instead-of-grains",
+        "explanation": "Capture's timing section states each of these positions.",
+        "supported": true
+      },
+      {
+        "claim": "Dar al-Ifta gives preference to the Hanafi view permitting money, arguing it better serves the poor today who may need clothes rather than a food.",
+        "source_url": "https://www.dar-alifta.org/en/fatwa/details/6406/giving-out-zakat-ul-fitr-in-money-format",
+        "explanation": "Capture concludes 'we give preference to the Hanafi opinion' and gives the clothes example.",
+        "supported": true
+      }
+    ],
+    "article_sha256": "e1d21ac301a2dec34c52b29a166210ab7b5fac254966bd3da83e7060ea482ce4"
+  },
+  "prepared_at": "2026-12-16T02:11:11.957Z",
+  "state": "awaiting_release"
+}
